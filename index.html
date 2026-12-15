@@ -3,134 +3,334 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Owed | Find class action settlement money you can claim</title>
-<meta name="description" content="A live list of open class action settlements with payouts, deadlines and direct links to the official claim forms. See what you qualify for in under a minute.">
-<meta property="og:title" content="Owed: settlement money you can claim right now">
-<meta property="og:description" content="Open class action settlements, payouts, deadlines and official claim links in one place.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2300c26e'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='900' text-anchor='middle' fill='%23fff' font-family='Arial'%3E$%3C/text%3E%3C/svg%3E">
+<title>Owed | Claim the settlement money companies owe you</title>
+<meta name="description" content="Companies pay out millions in class action settlements and most people never claim. See every open settlement, what it pays and the official claim form, in 60 seconds.">
+<meta property="og:title" content="Owed: companies settled. You might be owed.">
+<meta property="og:description" content="Open class action settlements, payouts up to $6,000, deadlines and official claim links in one place.">
+<meta name="theme-color" content="#060807">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2329f08a'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='900' text-anchor='middle' fill='%23060807' font-family='Arial'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f5f6f2; --card:#ffffff; --ink:#10140f; --mute:#5d665c; --line:#e2e5dc;
-    --green:#00a35c; --green-d:#007a45; --mint:#e3f7ec; --amber:#b86a00; --amber-bg:#fff1d9; --red:#c8321f; --red-bg:#fde6e2;
-    --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --bg:#060807; --bg2:#0b0f0d; --card:#0f1512; --card2:#141c18; --line:#1f2a24; --line2:#2b3a32;
+    --text:#f1f6f2; --mute:#93a299; --dim:#5f6e66;
+    --green:#29f08a; --lime:#c8ff3d; --ink:#04130b; --amber:#ffb53d; --red:#ff5d4d; --blue:#5db8ff; --violet:#b08cff; --pink:#ff7ac3;
+    --display:"Bricolage Grotesque","Arial Black","Segoe UI",system-ui,sans-serif;
+    --sans:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   button{font:inherit;cursor:pointer;color:inherit}
   a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .grad{background:linear-gradient(92deg,var(--green),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-  header{background:var(--ink);color:#fff}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{font-weight:900;font-size:1.3rem;letter-spacing:-.03em;display:flex;align-items:center;gap:9px}
-  .brand i{width:28px;height:28px;border-radius:8px;background:var(--green);display:grid;place-items:center;font-style:normal;font-size:1rem}
-  .upd{font-size:.8rem;color:#aab3a8}
-  .hero{background:var(--ink);color:#fff;padding:34px 0 58px}
-  .hero h1{font-size:clamp(2rem,5.4vw,3.5rem);line-height:1.04;letter-spacing:-.035em;font-weight:900;max-width:17ch}
-  .hero h1 em{font-style:normal;color:#3ee08f}
-  .hero p{color:#c3cbc1;font-size:1.08rem;max-width:54ch;margin-top:14px}
-  .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .stat{background:#1c221b;border:1px solid #2c342b;border-radius:14px;padding:12px 18px}
-  .stat b{display:block;font-size:1.5rem;letter-spacing:-.02em}
-  .stat span{font-size:.8rem;color:#aab3a8}
+  /* top strip */
+  .strip{background:linear-gradient(90deg,var(--green),var(--lime));color:var(--ink);font-weight:700;font-size:.86rem;text-align:center;padding:9px 14px}
+  .strip b{font-variant-numeric:tabular-nums}
 
-  .tools{margin-top:-30px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 20px 40px -30px rgba(16,20,15,.5);position:relative;z-index:2}
-  .search{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-size:1rem;background:var(--bg)}
-  .search:focus{outline:none;border-color:var(--green);background:#fff}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-  .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600;color:var(--mute);transition:all .12s}
-  .chip:hover{border-color:#b9c0b3}
-  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .sortrow{display:flex;justify-content:space-between;align-items:center;margin:26px 0 12px;font-size:.9rem;color:var(--mute);gap:12px;flex-wrap:wrap}
-  select{font:inherit;font-size:.88rem;padding:7px 10px;border-radius:9px;border:1.5px solid var(--line);background:#fff}
+  header{position:sticky;top:0;z-index:40;background:rgba(6,8,7,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:-.04em;display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--green),var(--lime));color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:1.1rem;font-weight:900;box-shadow:0 0 24px -4px var(--green)}
+  .navr{display:flex;align-items:center;gap:22px;font-size:.92rem;font-weight:500}
+  .navr a{color:var(--mute);text-decoration:none;transition:color .15s}
+  .navr a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(92deg,var(--green),var(--lime));color:var(--ink);font-weight:800;border:0;border-radius:14px;padding:14px 24px;text-decoration:none;font-size:1rem;transition:transform .15s, box-shadow .15s;box-shadow:0 10px 34px -12px var(--green)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px var(--green)}
+  .btn.sm{padding:9px 16px;font-size:.88rem;border-radius:11px}
+  .btn.ghost{background:transparent;color:var(--text);border:1.5px solid var(--line2);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--green);box-shadow:none}
 
-  .list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;position:relative;transition:transform .15s, box-shadow .15s}
-  .item:hover{transform:translateY(-2px);box-shadow:0 18px 34px -26px rgba(16,20,15,.55)}
-  .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-  .item h3{font-size:1.06rem;line-height:1.25;letter-spacing:-.01em}
-  .pay{font-size:1.3rem;font-weight:900;color:var(--green-d);white-space:nowrap;letter-spacing:-.02em;text-align:right}
-  .who{color:var(--mute);font-size:.93rem}
-  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-  .tag{font-size:.76rem;font-weight:700;padding:4px 10px;border-radius:999px;background:#eef0ea;color:var(--mute)}
-  .tag.np{background:var(--mint);color:var(--green-d)}
-  .tag.pr{background:var(--amber-bg);color:var(--amber)}
-  .tag.soon{background:var(--red-bg);color:var(--red)}
-  .go{margin-top:auto;display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:800;padding:12px;border-radius:12px;transition:background .12s;border:0;width:100%}
-  .go:hover{background:var(--green-d)}
-  .item.locked .who,.item.locked .tags{filter:blur(5px);user-select:none;pointer-events:none}
-  .item.locked .go{background:var(--ink)}
-  .empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:50px 0}
+  /* hero */
+  .hero{position:relative;padding:64px 0 40px;overflow:hidden}
+  .glow{position:absolute;border-radius:50%;filter:blur(110px);opacity:.34;pointer-events:none}
+  .g1{width:560px;height:560px;background:var(--green);top:-240px;left:-160px}
+  .g2{width:460px;height:460px;background:#1f7bff;top:40px;right:-200px;opacity:.2}
+  .heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
+  .kicker{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);background:rgba(41,240,138,.09);border:1px solid rgba(41,240,138,.28);padding:7px 14px;border-radius:999px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(41,240,138,.7);animation:pulse 1.8s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(41,240,138,0)}100%{box-shadow:0 0 0 0 rgba(41,240,138,0)}}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(2.7rem,6.6vw,5.1rem);line-height:.96;letter-spacing:-.045em;margin:20px 0 20px}
+  .lede{font-size:1.16rem;color:var(--mute);max-width:50ch}
+  .lede b{color:var(--text);font-weight:600}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:.88rem;color:var(--mute)}
+  .trust span::before{content:"✓";color:var(--green);font-weight:800;margin-right:7px}
 
-  .note{background:#fff;border:1px solid var(--line);border-left:5px solid var(--green);border-radius:14px;padding:18px 20px;margin:44px 0 0;font-size:.93rem;color:var(--mute)}
-  .note b{color:var(--ink)}
-  section{padding:56px 0 0}
-  h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.025em;margin-bottom:16px}
-  details{border-bottom:1px solid var(--line);padding:15px 0;max-width:760px}
-  summary{font-weight:700;cursor:pointer}
-  details p{color:var(--mute);margin-top:8px;font-size:.95rem}
-  footer{padding:40px 0;color:var(--mute);font-size:.84rem;margin-top:50px;border-top:1px solid var(--line)}
+  /* floating checks */
+  .stack{position:relative;height:400px}
+  .check{position:absolute;width:300px;background:linear-gradient(160deg,#17211c,#0d1310);border:1px solid var(--line2);border-radius:20px;padding:20px;box-shadow:0 30px 60px -30px #000, inset 0 1px 0 rgba(255,255,255,.05);animation:float 6s ease-in-out infinite}
+  .check small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-weight:700}
+  .check strong{display:block;font-family:var(--display);font-size:2.5rem;letter-spacing:-.04em;line-height:1.1;margin:6px 0 4px}
+  .check p{font-size:.9rem;color:var(--mute)}
+  .check .bar{height:5px;border-radius:9px;background:var(--line);margin-top:14px;overflow:hidden}
+  .check .bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--green),var(--lime))}
+  .c1{top:0;right:20px;transform:rotate(4deg);z-index:3}
+  .c2{top:128px;left:0;transform:rotate(-5deg);z-index:2;animation-delay:-2s}
+  .c3{top:252px;right:0;transform:rotate(2deg);z-index:1;animation-delay:-4s}
+  @keyframes float{50%{translate:0 -12px}}
 
-  .modal{position:fixed;inset:0;background:rgba(16,20,15,.6);display:none;place-items:center;z-index:50;padding:20px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px;position:relative}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .stat b{display:block;font-family:var(--display);font-size:2.3rem;letter-spacing:-.04em;line-height:1}
+  .stat span{font-size:.85rem;color:var(--mute);display:block;margin-top:6px}
+
+  /* marquee */
+  .marq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;margin-top:46px;padding:14px 0}
+  .track{display:flex;gap:38px;width:max-content;animation:scroll 70s linear infinite;white-space:nowrap;font-weight:600;font-size:.95rem;color:var(--mute)}
+  .track b{color:var(--green);margin-left:8px}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  /* sections */
+  section{padding:84px 0 0}
+  .eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:700}
+  h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.04em;line-height:1.02;margin:10px 0 12px}
+  .sub{color:var(--mute);max-width:58ch;font-size:1.04rem}
+
+  /* quiz */
+  .quiz{background:linear-gradient(160deg,#111a15,#0b100d);border:1px solid var(--line2);border-radius:26px;padding:30px;margin-top:28px;position:relative;overflow:hidden}
+  .qs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .q{border:1.5px solid var(--line2);background:var(--card);border-radius:14px;padding:12px 16px;font-weight:600;font-size:.95rem;transition:all .14s;display:flex;align-items:center;gap:9px}
+  .q:hover{border-color:var(--green);transform:translateY(-1px)}
+  .q.on{background:var(--green);border-color:var(--green);color:var(--ink)}
+  .result{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px dashed var(--line2);padding-top:20px}
+  .result .big{font-family:var(--display);font-size:1.7rem;letter-spacing:-.03em;font-weight:800}
+  .result p{color:var(--mute);font-size:.92rem}
+
+  /* tools + list */
+  .tools{display:grid;gap:12px;margin-top:26px}
+  .search{width:100%;padding:16px 18px;border-radius:15px;border:1.5px solid var(--line2);font:inherit;font-size:1rem;background:var(--card);color:var(--text)}
+  .search::placeholder{color:var(--dim)}
+  .search:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px rgba(41,240,138,.12)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1.5px solid var(--line2);background:transparent;border-radius:999px;padding:8px 15px;font-size:.88rem;font-weight:600;color:var(--mute);transition:all .12s}
+  .chip:hover{color:var(--text);border-color:var(--dim)}
+  .chip.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+  .sortrow{display:flex;justify-content:space-between;align-items:center;margin:22px 0 14px;font-size:.9rem;color:var(--mute);gap:12px;flex-wrap:wrap}
+  select{font:inherit;font-size:.88rem;padding:8px 11px;border-radius:10px;border:1.5px solid var(--line2);background:var(--card);color:var(--text)}
+
+  .list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:transform .18s, border-color .18s, box-shadow .18s}
+  .item::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--acc,var(--green));opacity:.9}
+  .item:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 26px 50px -30px #000}
+  .item.match{border-color:var(--green);box-shadow:0 0 0 1px var(--green), 0 20px 50px -30px var(--green)}
+  .ihead{display:flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc,var(--green))}
+  .ico{width:34px;height:34px;border-radius:11px;background:color-mix(in srgb,var(--acc,var(--green)) 16%,transparent);display:grid;place-items:center;font-size:1.05rem}
+  .pay{font-family:var(--display);font-size:2.1rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+  .item h3{font-size:1.02rem;line-height:1.3;font-weight:700}
+  .who{color:var(--mute);font-size:.9rem;min-height:3.9em}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.74rem;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--card2);color:var(--mute);border:1px solid var(--line)}
+  .tag.np{color:var(--green);border-color:rgba(41,240,138,.3);background:rgba(41,240,138,.08)}
+  .tag.pr{color:var(--amber);border-color:rgba(255,181,61,.3);background:rgba(255,181,61,.08)}
+  .tag.soon{color:var(--red);border-color:rgba(255,93,77,.35);background:rgba(255,93,77,.1)}
+  .time{height:4px;border-radius:9px;background:var(--line);overflow:hidden}
+  .time i{display:block;height:100%;background:var(--acc,var(--green));border-radius:9px}
+  .go{margin-top:auto;display:block;text-align:center;background:var(--text);color:var(--bg);text-decoration:none;font-weight:800;padding:13px;border-radius:13px;transition:all .14s;border:0;width:100%;font-size:.95rem}
+  .go:hover{background:var(--green);color:var(--ink)}
+  .item.locked .who,.item.locked .tags{filter:blur(6px);user-select:none;pointer-events:none}
+  .item.locked .go{background:transparent;color:var(--text);border:1.5px solid var(--line2)}
+  .item.locked .go:hover{border-color:var(--green);color:var(--green);background:transparent}
+  .lock{position:absolute;top:16px;right:16px;font-size:.72rem;font-weight:700;color:var(--dim);border:1px solid var(--line2);border-radius:999px;padding:4px 9px}
+  .empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:60px 0}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+  .step .n{font-family:var(--display);font-size:3rem;font-weight:800;letter-spacing:-.05em;line-height:1}
+  .step b{display:block;font-size:1.12rem;margin:12px 0 6px}
+  .step p{color:var(--mute);font-size:.95rem}
+
+  /* price */
+  .price{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px;align-items:stretch}
+  .pcard{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
+  .pcard.hot{background:linear-gradient(160deg,#12241a,#0b120e);border-color:var(--green);box-shadow:0 30px 80px -50px var(--green);position:relative}
+  .pcard .lab{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+  .pcard.hot .lab{color:var(--green)}
+  .pcard .amt{font-family:var(--display);font-size:4rem;font-weight:800;letter-spacing:-.05em;line-height:1;margin:10px 0 4px}
+  .pcard .amt small{font-family:var(--sans);font-size:1rem;color:var(--mute);font-weight:500;letter-spacing:0}
+  .pcard ul{list-style:none;display:grid;gap:10px;margin:20px 0 24px;color:var(--mute);font-size:.97rem}
+  .pcard li::before{content:"✓";color:var(--green);font-weight:800;margin-right:10px}
+  .pcard.dim li::before{content:"✕";color:var(--red)}
+  .strike{text-decoration:line-through;text-decoration-color:var(--red);color:var(--dim)}
+
+  .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:16px;padding:18px 20px;margin-top:40px;font-size:.93rem;color:var(--mute)}
+  .note b{color:var(--text)}
+  details{border-bottom:1px solid var(--line);padding:18px 0;max-width:800px}
+  summary{font-weight:700;cursor:pointer;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:14px}
+  summary::after{content:"+";color:var(--green);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--mute);margin-top:10px}
+
+  .final{margin:90px 0 0;background:linear-gradient(120deg,var(--green),var(--lime));color:var(--ink);border-radius:30px;padding:54px 30px;text-align:center}
+  .final h2{color:var(--ink)}
+  .final p{font-weight:600;max-width:46ch;margin:0 auto 24px;opacity:.8}
+  .final .btn{background:var(--ink);color:var(--text);box-shadow:none}
+  footer{padding:44px 0 110px;color:var(--dim);font-size:.84rem;margin-top:60px;border-top:1px solid var(--line)}
+
+  /* sticky bar, modal, toast */
+  .sticky{position:fixed;left:50%;bottom:18px;transform:translate(-50%,120px);z-index:45;background:rgba(15,21,18,.94);backdrop-filter:blur(12px);border:1px solid var(--line2);border-radius:18px;padding:10px 10px 10px 20px;display:flex;align-items:center;gap:16px;box-shadow:0 30px 60px -20px #000;transition:transform .35s;font-weight:600;font-size:.93rem;white-space:nowrap;max-width:calc(100vw - 24px)}
+  .sticky.show{transform:translate(-50%,0)}
+  .sticky span b{color:var(--green)}
+  .modal{position:fixed;inset:0;background:rgba(2,4,3,.78);backdrop-filter:blur(6px);display:none;place-items:center;z-index:60;padding:20px}
   .modal.show{display:grid}
-  .box{background:#fff;border-radius:20px;padding:30px;max-width:410px;text-align:center}
-  .box h3{font-size:1.4rem;letter-spacing:-.02em;margin-bottom:8px}
-  .box p{color:var(--mute);font-size:.94rem;margin-bottom:16px}
-  .box .price{font-size:2.6rem;font-weight:900;letter-spacing:-.03em;color:var(--green-d)}
-  .linkbtn{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:.85rem;margin-top:14px}
-  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--ink);color:#fff;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;z-index:60;font-size:.9rem;pointer-events:none}
+  .box{background:linear-gradient(160deg,#14201a,#0b110e);border:1px solid var(--green);border-radius:26px;padding:34px;max-width:430px;text-align:center;box-shadow:0 40px 100px -40px var(--green)}
+  .box h3{font-family:var(--display);font-size:1.9rem;letter-spacing:-.04em;line-height:1.05;margin-bottom:10px}
+  .box p{color:var(--mute);font-size:.96rem;margin-bottom:14px}
+  .box .amt{font-family:var(--display);font-size:4rem;font-weight:800;letter-spacing:-.05em;line-height:1}
+  .box .btn{width:100%;margin-top:8px}
+  .linkbtn{background:none;border:0;color:var(--dim);text-decoration:underline;font-size:.86rem;margin-top:16px}
+  .toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px);background:var(--text);color:var(--bg);font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;transition:all .25s;z-index:70;font-size:.9rem;pointer-events:none}
   .toast.show{opacity:1;transform:translate(-50%,0)}
-  @media (max-width:760px){ .list{grid-template-columns:1fr} .upd{display:none} }
+
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .6s, transform .6s}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} .rv{opacity:1;transform:none} }
+  @media (max-width:980px){
+    .heroGrid{grid-template-columns:1fr} .stack{display:none}
+    .list{grid-template-columns:repeat(2,1fr)} .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:640px){
+    .list,.steps,.price{grid-template-columns:1fr} .navr a{display:none}
+    .hero{padding-top:40px} .quiz{padding:22px} .who{min-height:0}
+    .sticky{font-size:.84rem;gap:10px;padding-left:14px}
+  }
 </style>
 </head>
 <body>
 
-<header><div class="wrap nav"><div class="brand"><i>$</i>Owed</div><div class="upd" id="upd"></div></div></header>
+<div class="strip" id="strip"></div>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>Companies settled. <em>You might be owed.</em></h1>
-    <p>Every open class action settlement we track, with the payout, the deadline and a direct link to the official claim form. Check what fits you in under a minute.</p>
-    <div class="stats">
-      <div class="stat"><b id="sOpen">0</b><span>open settlements</span></div>
-      <div class="stat"><b id="sNoProof">0</b><span>need no proof of purchase</span></div>
-      <div class="stat"><b id="sSoon">0</b><span>close within 30 days</span></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><i>$</i>Owed</a>
+    <div class="navr">
+      <a href="#match">Find my money</a><a href="#all">All settlements</a><a href="#pricing">Pricing</a>
+      <button class="btn sm unlockBtn">Unlock all</button>
     </div>
   </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div class="heroGrid">
+      <div>
+        <span class="kicker"><span class="dot"></span><span id="kick">open settlements right now</span></span>
+        <h1>They settled.<br><span class="grad">You get paid.</span></h1>
+        <p class="lede">Companies get sued, settle, and set aside money for people like you. <b>Most of it goes unclaimed because nobody tells you.</b> Owed shows every open settlement, what it pays and the official form to claim it.</p>
+        <div class="cta">
+          <a class="btn" href="#match">Find my money →</a>
+          <a class="btn ghost" href="#all">Browse all settlements</a>
+        </div>
+        <div class="trust"><span>Free to browse</span><span>Official claim forms only</span><span>We never take a cut</span></div>
+      </div>
+      <div class="stack" id="stack" aria-hidden="true"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b class="grad" data-n="open">0</b><span>open settlements tracked</span></div>
+      <div class="stat"><b data-n="noproof">0</b><span>need no receipt</span></div>
+      <div class="stat"><b data-n="top" data-pre="$">0</b><span>largest listed payout</span></div>
+      <div class="stat"><b data-n="soon">0</b><span>closing in the next 60 days</span></div>
+    </div>
+  </div>
+  <div class="marq"><div class="track" id="track"></div></div>
 </div>
 
 <div class="wrap">
-  <div class="tools">
-    <input class="search" id="q" type="search" placeholder="Search a company, product or state. Try iPhone, Toyota, data breach, California">
-    <div class="chips" id="chips"></div>
-  </div>
 
-  <div class="sortrow">
-    <span id="count"></span>
-    <label>Sort by <select id="sort"><option value="deadline">Closing soonest</option><option value="pay">Highest payout</option><option value="name">Name</option></select></label>
-  </div>
-  <div class="list" id="list"></div>
+  <section id="match" style="padding-top:70px">
+    <div class="eyebrow">60 second check</div>
+    <h2>Tap what's true for you.</h2>
+    <p class="sub">We match your answers against every open settlement and put your likely claims at the top.</p>
+    <div class="quiz rv">
+      <div class="qs" id="qs"></div>
+      <div class="result">
+        <div><div class="big" id="rBig">Tap anything above to start.</div><p id="rSub">Nothing is saved or sent anywhere. It all runs on your device.</p></div>
+        <a class="btn" href="#all" id="rBtn" style="display:none">Show my matches ↓</a>
+      </div>
+    </div>
+  </section>
 
-  <div class="note"><b>Only claim what you truly qualify for.</b> Claim forms are signed under penalty of perjury, and filing a false claim is fraud. Owed is a free-to-browse directory, not a law firm, and the money comes straight from the settlement administrator to you. We never take a cut.</div>
+  <section id="all">
+    <div class="eyebrow">Live list</div>
+    <h2>Every open settlement.</h2>
+    <div class="tools">
+      <input class="search" id="q" type="search" placeholder="Search a company, product or state. Try iPhone, Toyota, data breach, California">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="sortrow">
+      <span id="count"></span>
+      <label>Sort by <select id="sort"><option value="deadline">Closing soonest</option><option value="pay">Highest payout</option><option value="name">Name</option></select></label>
+    </div>
+    <div class="list" id="list"></div>
+    <div class="note"><b>Only claim what you truly qualify for.</b> Claim forms are signed under penalty of perjury and filing a false claim is fraud. Owed is a directory, not a law firm. Your money comes straight from the settlement administrator.</div>
+  </section>
 
   <section>
-    <h2>Questions people ask</h2>
-    <details><summary>Is this real money?</summary><p>Yes. When a company settles a class action lawsuit, a court-approved fund pays the people affected. You file a claim on the official settlement website and the administrator pays you after final approval.</p></details>
-    <details><summary>How long until I get paid?</summary><p>It varies. Payments go out after the court gives final approval and any appeals end, which can take months. The official settlement site lists the schedule.</p></details>
-    <details><summary>What does "no proof needed" mean?</summary><p>The claim form does not ask for a receipt. You still have to truthfully confirm that you qualify.</p></details>
-    <details><summary>Where does this list come from?</summary><p>Public court-approved settlement notices. Every button goes to the official claim website for that settlement.</p></details>
+    <div class="eyebrow">How it works</div>
+    <h2>Three taps to a claim.</h2>
+    <div class="steps">
+      <div class="step rv"><div class="n grad">1</div><b>Find what fits</b><p>Run the 60 second check or search for brands you use. Matches jump to the top.</p></div>
+      <div class="step rv"><div class="n grad">2</div><b>Open the official form</b><p>Every button goes to the court-approved settlement website. No middleman, no sign-up.</p></div>
+      <div class="step rv"><div class="n grad">3</div><b>Get paid directly</b><p>The settlement administrator pays you by check, PayPal, Venmo or card once the court signs off.</p></div>
+    </div>
   </section>
+
+  <section id="pricing">
+    <div class="eyebrow">Pricing</div>
+    <h2>Pay once. Claim forever.</h2>
+    <p class="sub">Settlement apps on the App Store charge up to $9.99 every week. Owed is five dollars, one time.</p>
+    <div class="price">
+      <div class="pcard dim rv">
+        <div class="lab">Typical settlement app</div>
+        <div class="amt strike">$9.99<small> / week</small></div>
+        <ul><li>Bills you every week</li><li>Needs an app download</li><li>Needs an account</li></ul>
+      </div>
+      <div class="pcard hot rv">
+        <div class="lab">Owed full access</div>
+        <div class="amt"><span class="grad">$5</span><small> once</small></div>
+        <ul><li>Every open settlement unlocked</li><li>Who qualifies and direct claim links</li><li>New settlements as they open</li><li>No subscription, no account</li></ul>
+        <button class="btn unlockBtn" style="width:100%">Unlock everything for $5</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Questions</div>
+    <h2>Straight answers.</h2>
+    <details><summary>Is this real money?</summary><p>Yes. When a company settles a class action lawsuit, a court-approved fund pays the people affected. You file on the official settlement website and the administrator pays you after final approval.</p></details>
+    <details><summary>How long until I get paid?</summary><p>It varies by settlement. Payments go out after the court gives final approval and any appeals end, which can take months. Each official site lists its schedule.</p></details>
+    <details><summary>What does "no receipt" mean?</summary><p>The claim form does not ask for proof of purchase. You still have to truthfully confirm that you qualify.</p></details>
+    <details><summary>Do you take a cut of my payout?</summary><p>No. We never touch your money. The administrator pays you directly.</p></details>
+    <details><summary>Where does the list come from?</summary><p>Public, court-approved settlement notices. Payout amounts are the amounts stated in each notice and can change with how many people file.</p></details>
+  </section>
+
+  <div class="final rv">
+    <h2>Your name could be on a check.</h2>
+    <p>The nearest deadline is days away. Checking takes a minute.</p>
+    <a class="btn" href="#match">Find my money →</a>
+    <button class="btn ghost" id="share" style="margin-left:8px;border-color:rgba(4,19,11,.35);color:var(--ink)">Send to a friend</button>
+  </div>
 </div>
 
-<footer><div class="wrap">Owed lists public settlement information and is not legal advice. Payout amounts are the amounts stated in each settlement notice and can change with the number of claims filed.</div></footer>
+<footer><div class="wrap">Owed lists public settlement information and is not legal advice or a law firm. <span id="upd"></span></div></footer>
+
+<div class="sticky" id="sticky"><span><b id="lockN">0</b> more settlements locked</span><button class="btn sm unlockBtn">Unlock all · $5</button></div>
 
 <div class="modal" id="pay">
   <div class="box">
     <h3>Unlock every settlement</h3>
-    <p>See all open settlements, who qualifies and the direct claim links. New settlements are added as they open.</p>
-    <div class="price">$5</div>
+    <p>All <span id="mN">0</span> open settlements, who qualifies and the direct claim links, plus new ones as they open.</p>
+    <div class="amt grad">$5</div>
     <p>one time, on this device</p>
-    <a class="go buy" href="#">Unlock the full list</a>
+    <a class="btn buy" href="#">Unlock the full list</a>
     <button class="linkbtn" id="closePay">Not now</button>
   </div>
 </div>
@@ -142,103 +342,182 @@ const FREE_VISIBLE = 12;                 // how many settlements are open to eve
 const PAYMENT_LINK = "";                 // checkout link; set its success page to this site with ?unlock=thanks
 const UPDATED = "2026-12-14";
 
-/* name | who qualifies | payout | deadline | proof (y/n/-) | official claim site | category */
+/* name | who qualifies | payout | deadline | proof (y/n/-) | official claim site | category | quiz keys */
 const DATA = [
-["iPhone Siri and Apple Intelligence","Bought an iPhone 15 Pro, 15 Pro Max or any iPhone 16 between June 10, 2024 and March 29, 2025","Up to $95","2026-12-21","n","https://www.smartphoneaisettlement.com/","Products"],
-["Ford Transit Trail","Owned or leased a new Ford Transit Trail bought or leased before June 1, 2024","$6,000","2027-01-15","y","https://www.fordtransittrailsettlement.com/","Auto"],
-["Winix Air Purifiers","Bought a Winix air purifier or filter marketed as HEPA between September 2020 and October 2026","Up to $12","2027-02-04","y","https://hepaairfiltersettlement.com/","Products"],
-["Toyota Airbag Control Units","Own or lease certain 2011 to 2019 Toyota vehicles","Varies","2028-12-11","y","https://www.airbagcontrolunitsettlement.com/","Auto"],
-["Toyota and Lexus Hybrid Connectors","Own, bought or lease certain Toyota or Lexus vehicles with hybrid power-cable connectors","Varies","2028-03-28","y","https://toyotaconnectorsettlement.com/","Auto"],
-["Breckenridge Duloxetine Refund Program","Had out-of-pocket costs returning recalled Breckenridge duloxetine after May 22, 2025","Varies","2028-01-01","y","https://www.breckenridgefuturerefundprogram.com/","Health"],
-["Providence Homeowners Association","Former Housing Choice Voucher head of household at the association as of May 31, 2022","$2,024","2027-11-12","n","https://www.providencehoasettlement.com/","Housing"],
-["Family Dollar Listed Prices","Bought anything at Family Dollar between January 1, 2023 and October 1, 2026","$5 gift card","2027-05-31","n","https://www.fdpricingsettlement.com/","Products"],
-["Chi-Chi's Margarita Malt Beverages","Bought Chi-Chi's malt margarita drinks in New York or Pennsylvania, March 2021 to October 2026","Varies","2027-05-12","n","https://maltbeveragemargaritasettlement.com/","Products"],
-["Natera Prenatal and Carrier Testing","Billed above set amounts for Natera prenatal or carrier screening, July 2019 to September 2026","Varies","2027-05-03","n","https://geneticscreeningtestsettlement.com/","Health"],
-["Hyundai and Kia Vehicle Theft","Own or lease certain 2011 to 2022 Hyundai or Kia vehicles stolen or nearly stolen after April 29, 2025","$375 to $4,500","2027-03-31","y","https://www.hkmultistateimmobilizersettlement.com/home","Auto"],
-["Hyundai and Kia Airbag Control Units","Owned or leased a listed Hyundai or Kia model as of April 14, 2025","Up to $150 to $350+","2027-03-29","y","https://www.acusettlement.com/hyundaikia","Auto"],
-["Merrill Lynch Retirement Accounts","Held a Merrill Edge retirement account between December 15, 2016 and March 15, 2020","Varies","2027-03-26","-","https://www.mlretirementaccountlitigation.com/","Money"],
-["Meridian Security Insurance (Texas)","Texas policyholder who filed a structural loss claim, November 2020 to November 2022","Varies","2027-03-17","y","https://meridiandepreciationsettlement.com/","Money"],
-["Tenet Healthcare Data Privacy","Used a Tenet website, patient portal or app between January 2017 and September 18, 2023","$16","2027-03-15","n","https://tenetpixelsettlement.com/","Privacy"],
-["Colibri Group Data Privacy","Bought or subscribed to listed Colibri products with prerecorded video, October 2022 to June 2026","$51 to $102","2027-03-12","n","https://cgvppaclassactionsettlement.com/","Privacy"],
-["LA County Men's Central Jail","Held in unit 2500 or 2700 on September 7, 2021 and put through a mass search","$5,000+","2027-03-02","n","https://lacountymcjmasssearchsettlement.com/?lang=en","Other"],
-["Non-Bank ATM Surcharges","Charged a surcharge at a non-bank ATM between October 24, 2007 and August 14, 2026","Varies","2027-02-27","n","https://www.nonbankatmsurchargesettlement.com/home","Money"],
-["Vanilla Prepaid Gift Cards (California)","Bought or received a non-reloadable Vanilla card in California, November 2019 to September 2024","Varies","2027-02-19","n","https://www.cagiftcardsettlement.com/","Money"],
-["Heritage Holdings Data Breach","Personal information affected by the September 2025 Heritage Holdings breach","$45 to $5,000","2027-02-16","n","https://hhdatasettlement.com/","Data breach"],
-["BuyAlerts Unwanted Texts","Got BuyAlerts texts after opting out or while on the Do Not Call list, 2022 to August 2026","Up to $42.16","2027-02-16","n","https://buyalertstcpasettlement.com/","Privacy"],
-["Adams Toyota EnviroGuard","Bought a vehicle with ResistAll or EnviroGuard from Adams Toyota since August 17, 2019","Varies","2027-02-11","n","https://adamsautosettlement.com/","Auto"],
-["The Coffee Bean & Tea Leaf Data Breach","Personal information compromised in the April to August 2024 breach","$25 to $5,075","2027-02-10","n","https://internationalcoffeesettlement.com/","Data breach"],
-["The Philly Pops Canceled Shows","Bought a ticket to a 2023 Philly Pops show that did not go on as scheduled","Varies","2027-02-09","n","https://www.phillypopsclassaction.com/default.aspx","Other"],
-["NCAA Tennis Prize Money","Division I tennis player with ineligible or forfeited prize money, March 2020 to November 2025","Varies","2027-02-08","y","https://www.ncaatennisprizemoneyclassaction.com/","Other"],
-["Bigelow Tea (California)","Bought certain Bigelow Tea products in California between October 2017 and July 2023","Up to $20","2027-02-08","n","https://www.teaclassaction.com/","Products"],
-["Progressive Total Loss (Colorado)","Had a vehicle totaled while insured by Progressive Direct or Progressive Preferred","Varies","2027-02-05","y","https://cototallossclaim.com/","Auto"],
-["Gunton Corporation Unwanted Calls","Got a prerecorded call or text from Gunton between October 24, 2021 and October 7, 2026","$35","2027-02-04","n","https://gccontractortcpasettlement.com/","Privacy"],
-["Quatrro Business Support Data Breach","Personal information potentially affected by the November 2025 breach","Up to $3,000","2027-02-03","n","https://quatrrodatasettlement.com/","Data breach"],
-["Bigfork Valley Hospital Data Breach","Personal information compromised in the November 2024 breach","Up to $2,500","2027-02-01","n","https://bigforkvalleydatasettlement.com/","Data breach"],
-["Yuma Regional Medical Center Data Breach","Personal information possibly affected by the April 2022 breach","Up to $4,000","2027-02-01","n","https://www.yumasettlement.com/","Data breach"],
-["Spokeo Name Search","Resident of one of 9 listed states whose name or address was shown in a Spokeo teaser profile","Varies","2027-02-01","n","https://www.namesearchclassaction.com/","Privacy"],
-["Johnson Controls Data Breach","Notified of the February to September 2023 Johnson Controls breach","$50 to $5,000","2027-02-01","n","https://johnsoncontrolsdatasettlement.com/","Data breach"],
-["Allstate Structural Damage (Arizona)","Arizona property insured by Allstate with a structural damage claim paid, 2017 to October 2026","Varies","2027-01-29","y","https://www.hernandezdepreciationsettlement.com/","Money"],
-["RealPage Rent Price-Fixing","Paid rent on a lease at a property using RealPage software, October 2018 to November 2025","Varies","2027-01-29","y","https://www.realpagerentalsettlement.com/","Housing"],
-["DotHouse Health Data Breach","Personal information exposed in the November 2022 breach","$40 to $2,000","2027-01-29","n","https://dothousedatasettlement.com/","Data breach"],
-["Lakeside Pediatric Data Breach","Notified of the October 2024 Lakeside Pediatric breach","Up to $2,500","2027-01-28","n","https://lakesidesettlement.com/","Data breach"],
-["Academy Mortgage Data Breach","Personal information possibly impacted by the March 2023 breach","Up to $3,000+","2027-01-27","n","https://academymortgagesettlement.com/","Data breach"],
-["DoorDash Delivery Workers (NYC)","Delivered for DoorDash in New York City between April 22, 2022 and June 28, 2026","Varies","2027-01-27","-","https://www.nycdoordashsettlement.com/?lang=en","Money"],
-["Doctors Imaging Group Data Breach","Personal information potentially exposed in the November 2024 breach","Up to $2,500","2027-01-26","n","https://digdatasettlement.com/","Data breach"]
-].map(r => ({ name: r[0], who: r[1], pay: r[2], deadline: r[3], proof: r[4], url: r[5], cat: r[6] }));
+["iPhone Siri and Apple Intelligence","Bought an iPhone 15 Pro, 15 Pro Max or any iPhone 16 between June 10, 2024 and March 29, 2025","Up to $95","2026-12-21","n","https://www.smartphoneaisettlement.com/","Products","iphone"],
+["Ford Transit Trail","Owned or leased a new Ford Transit Trail bought or leased before June 1, 2024","$6,000","2027-01-15","y","https://www.fordtransittrailsettlement.com/","Auto","car"],
+["Winix Air Purifiers","Bought a Winix air purifier or filter marketed as HEPA between September 2020 and October 2026","Up to $12","2027-02-04","y","https://hepaairfiltersettlement.com/","Products","purifier"],
+["Toyota Airbag Control Units","Own or lease certain 2011 to 2019 Toyota vehicles","Varies","2028-12-11","y","https://www.airbagcontrolunitsettlement.com/","Auto","car"],
+["Toyota and Lexus Hybrid Connectors","Own, bought or lease certain Toyota or Lexus vehicles with hybrid power-cable connectors","Varies","2028-03-28","y","https://toyotaconnectorsettlement.com/","Auto","car"],
+["Breckenridge Duloxetine Refund Program","Had out-of-pocket costs returning recalled Breckenridge duloxetine after May 22, 2025","Varies","2028-01-01","y","https://www.breckenridgefuturerefundprogram.com/","Health",""],
+["Providence Homeowners Association","Former Housing Choice Voucher head of household at the association as of May 31, 2022","$2,024","2027-11-12","n","https://www.providencehoasettlement.com/","Housing",""],
+["Family Dollar Listed Prices","Bought anything at Family Dollar between January 1, 2023 and October 1, 2026","$5 gift card","2027-05-31","n","https://www.fdpricingsettlement.com/","Products","familydollar"],
+["Chi-Chi's Margarita Malt Beverages","Bought Chi-Chi's malt margarita drinks in New York or Pennsylvania, March 2021 to October 2026","Varies","2027-05-12","n","https://maltbeveragemargaritasettlement.com/","Products","nypa"],
+["Natera Prenatal and Carrier Testing","Billed above set amounts for Natera prenatal or carrier screening, July 2019 to September 2026","Varies","2027-05-03","n","https://geneticscreeningtestsettlement.com/","Health",""],
+["Hyundai and Kia Vehicle Theft","Own or lease certain 2011 to 2022 Hyundai or Kia vehicles stolen or nearly stolen after April 29, 2025","$375 to $4,500","2027-03-31","y","https://www.hkmultistateimmobilizersettlement.com/home","Auto","car"],
+["Hyundai and Kia Airbag Control Units","Owned or leased a listed Hyundai or Kia model as of April 14, 2025","Up to $150 to $350+","2027-03-29","y","https://www.acusettlement.com/hyundaikia","Auto","car"],
+["Merrill Lynch Retirement Accounts","Held a Merrill Edge retirement account between December 15, 2016 and March 15, 2020","Varies","2027-03-26","-","https://www.mlretirementaccountlitigation.com/","Money",""],
+["Meridian Security Insurance (Texas)","Texas policyholder who filed a structural loss claim, November 2020 to November 2022","Varies","2027-03-17","y","https://meridiandepreciationsettlement.com/","Money",""],
+["Tenet Healthcare Data Privacy","Used a Tenet website, patient portal or app between January 2017 and September 18, 2023","$16","2027-03-15","n","https://tenetpixelsettlement.com/","Privacy",""],
+["Colibri Group Data Privacy","Bought or subscribed to listed Colibri products with prerecorded video, October 2022 to June 2026","$51 to $102","2027-03-12","n","https://cgvppaclassactionsettlement.com/","Privacy",""],
+["LA County Men's Central Jail","Held in unit 2500 or 2700 on September 7, 2021 and put through a mass search","$5,000+","2027-03-02","n","https://lacountymcjmasssearchsettlement.com/?lang=en","Other",""],
+["Non-Bank ATM Surcharges","Charged a surcharge at a non-bank ATM between October 24, 2007 and August 14, 2026","Varies","2027-02-27","n","https://www.nonbankatmsurchargesettlement.com/home","Money","atm"],
+["Vanilla Prepaid Gift Cards (California)","Bought or received a non-reloadable Vanilla card in California, November 2019 to September 2024","Varies","2027-02-19","n","https://www.cagiftcardsettlement.com/","Money","california"],
+["Heritage Holdings Data Breach","Personal information affected by the September 2025 Heritage Holdings breach","$45 to $5,000","2027-02-16","n","https://hhdatasettlement.com/","Data breach","breach"],
+["BuyAlerts Unwanted Texts","Got BuyAlerts texts after opting out or while on the Do Not Call list, 2022 to August 2026","Up to $42.16","2027-02-16","n","https://buyalertstcpasettlement.com/","Privacy",""],
+["Adams Toyota EnviroGuard","Bought a vehicle with ResistAll or EnviroGuard from Adams Toyota since August 17, 2019","Varies","2027-02-11","n","https://adamsautosettlement.com/","Auto","car"],
+["The Coffee Bean & Tea Leaf Data Breach","Personal information compromised in the April to August 2024 breach","$25 to $5,075","2027-02-10","n","https://internationalcoffeesettlement.com/","Data breach","breach"],
+["The Philly Pops Canceled Shows","Bought a ticket to a 2023 Philly Pops show that did not go on as scheduled","Varies","2027-02-09","n","https://www.phillypopsclassaction.com/default.aspx","Other","nypa"],
+["NCAA Tennis Prize Money","Division I tennis player with ineligible or forfeited prize money, March 2020 to November 2025","Varies","2027-02-08","y","https://www.ncaatennisprizemoneyclassaction.com/","Other",""],
+["Bigelow Tea (California)","Bought certain Bigelow Tea products in California between October 2017 and July 2023","Up to $20","2027-02-08","n","https://www.teaclassaction.com/","Products","california"],
+["Progressive Total Loss (Colorado)","Had a vehicle totaled while insured by Progressive Direct or Progressive Preferred","Varies","2027-02-05","y","https://cototallossclaim.com/","Auto",""],
+["Gunton Corporation Unwanted Calls","Got a prerecorded call or text from Gunton between October 24, 2021 and October 7, 2026","$35","2027-02-04","n","https://gccontractortcpasettlement.com/","Privacy",""],
+["Quatrro Business Support Data Breach","Personal information potentially affected by the November 2025 breach","Up to $3,000","2027-02-03","n","https://quatrrodatasettlement.com/","Data breach","breach"],
+["Bigfork Valley Hospital Data Breach","Personal information compromised in the November 2024 breach","Up to $2,500","2027-02-01","n","https://bigforkvalleydatasettlement.com/","Data breach","breach"],
+["Yuma Regional Medical Center Data Breach","Personal information possibly affected by the April 2022 breach","Up to $4,000","2027-02-01","n","https://www.yumasettlement.com/","Data breach","breach"],
+["Spokeo Name Search","Resident of one of 9 listed states whose name or address was shown in a Spokeo teaser profile","Varies","2027-02-01","n","https://www.namesearchclassaction.com/","Privacy",""],
+["Johnson Controls Data Breach","Notified of the February to September 2023 Johnson Controls breach","$50 to $5,000","2027-02-01","n","https://johnsoncontrolsdatasettlement.com/","Data breach","breach"],
+["Allstate Structural Damage (Arizona)","Arizona property insured by Allstate with a structural damage claim paid, 2017 to October 2026","Varies","2027-01-29","y","https://www.hernandezdepreciationsettlement.com/","Money",""],
+["RealPage Rent Price-Fixing","Paid rent on a lease at a property using RealPage software, October 2018 to November 2025","Varies","2027-01-29","y","https://www.realpagerentalsettlement.com/","Housing","rent"],
+["DotHouse Health Data Breach","Personal information exposed in the November 2022 breach","$40 to $2,000","2027-01-29","n","https://dothousedatasettlement.com/","Data breach","breach"],
+["Lakeside Pediatric Data Breach","Notified of the October 2024 Lakeside Pediatric breach","Up to $2,500","2027-01-28","n","https://lakesidesettlement.com/","Data breach","breach"],
+["Academy Mortgage Data Breach","Personal information possibly impacted by the March 2023 breach","Up to $3,000+","2027-01-27","n","https://academymortgagesettlement.com/","Data breach","breach"],
+["DoorDash Delivery Workers (NYC)","Delivered for DoorDash in New York City between April 22, 2022 and June 28, 2026","Varies","2027-01-27","-","https://www.nycdoordashsettlement.com/?lang=en","Money","dasher"],
+["Doctors Imaging Group Data Breach","Personal information potentially exposed in the November 2024 breach","Up to $2,500","2027-01-26","n","https://digdatasettlement.com/","Data breach","breach"]
+].map(r => ({ name: r[0], who: r[1], pay: r[2], deadline: r[3], proof: r[4], url: r[5], cat: r[6], key: r[7] }));
+
+const CAT = {
+  "Products":   { ico: "🛍️", acc: "#29f08a" }, "Auto":  { ico: "🚗", acc: "#5db8ff" }, "Data breach": { ico: "🔓", acc: "#ff7ac3" },
+  "Privacy":    { ico: "📵", acc: "#b08cff" }, "Money": { ico: "💳", acc: "#c8ff3d" }, "Health":      { ico: "💊", acc: "#ffb53d" },
+  "Housing":    { ico: "🏠", acc: "#ff9a5d" }, "Other": { ico: "⚖️", acc: "#9fb3a8" }
+};
+const QUIZ = [
+  ["iphone", "📱", "I bought an iPhone 15 Pro or iPhone 16"],
+  ["car", "🚗", "I drive a Toyota, Lexus, Hyundai, Kia or Ford"],
+  ["breach", "🔓", "I got a data breach notice letter"],
+  ["familydollar", "🛒", "I shop at Family Dollar"],
+  ["atm", "🏧", "I've paid a fee at a corner-store ATM"],
+  ["rent", "🏠", "I rent an apartment"],
+  ["california", "🌴", "I live in California"],
+  ["nypa", "🗽", "I live in New York or Pennsylvania"],
+  ["dasher", "🛵", "I've delivered for DoorDash in NYC"],
+  ["purifier", "💨", "I own a Winix air purifier"]
+];
 
 const $ = id => document.getElementById(id);
 const today = new Date(); today.setHours(0, 0, 0, 0);
 const daysLeft = d => Math.round((new Date(d + 'T00:00:00') - today) / 864e5);
 const maxPay = s => { const m = s.replace(/,/g, '').match(/\d+(\.\d+)?/g); return m ? Math.max(...m.map(Number)) : 0; };
 const open = DATA.filter(s => daysLeft(s.deadline) >= 0);
-const freeSet = new Set([...open].sort((a, b) => daysLeft(a.deadline) - daysLeft(b.deadline)).slice(0, FREE_VISIBLE).map(s => s.name));
+const bySoon = [...open].sort((a, b) => daysLeft(a.deadline) - daysLeft(b.deadline));
+const freeSet = new Set(bySoon.slice(0, FREE_VISIBLE).map(s => s.name));
 const unlocked = () => localStorage.getItem('owed_unlocked') === '1';
+const picked = new Set();
 let cat = 'All';
 
-function toast(t){ const e = $('toast'); e.textContent = t; e.classList.add('show'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('show'), 1800); }
+function toast(t){ const e = $('toast'); e.textContent = t; e.classList.add('show'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('show'), 1900); }
 function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+const showPay = () => $('pay').classList.add('show');
 
+/* ---- list ---- */
 function draw(){
   const q = $('q').value.trim().toLowerCase(), sort = $('sort').value;
   let rows = open.filter(s =>
-    (cat === 'All' || (cat === 'No proof needed' ? s.proof === 'n' : s.cat === cat)) &&
+    (cat === 'All' || (cat === 'No receipt needed' ? s.proof === 'n' : cat === 'My matches' ? picked.has(s.key) : s.cat === cat)) &&
     (!q || (s.name + ' ' + s.who + ' ' + s.cat).toLowerCase().includes(q)));
-  rows.sort(sort === 'pay' ? (a, b) => maxPay(b.pay) - maxPay(a.pay) : sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => daysLeft(a.deadline) - daysLeft(b.deadline));
+  const base = sort === 'pay' ? (a, b) => maxPay(b.pay) - maxPay(a.pay) : sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => daysLeft(a.deadline) - daysLeft(b.deadline);
+  rows.sort((a, b) => (picked.has(b.key) - picked.has(a.key)) || base(a, b));
   const list = $('list'); list.replaceChildren();
   $('count').textContent = rows.length + ' settlement' + (rows.length === 1 ? '' : 's') + ' shown';
-  if (!rows.length){ list.append(el('div', 'empty', 'Nothing matches that search. Try a shorter word.')); return; }
+  if (!rows.length){ list.append(el('div', 'empty', 'Nothing matches that. Try a shorter word or another filter.')); return; }
   for (const s of rows){
-    const locked = !unlocked() && !freeSet.has(s.name), d = daysLeft(s.deadline);
-    const card = el('div', 'item' + (locked ? ' locked' : ''));
-    const top = el('div', 'top'); top.append(el('h3', '', s.name), el('div', 'pay', s.pay));
+    const locked = !unlocked() && !freeSet.has(s.name), d = daysLeft(s.deadline), c = CAT[s.cat] || CAT.Other, match = picked.has(s.key);
+    const card = el('div', 'item' + (locked ? ' locked' : '') + (match ? ' match' : '')); card.style.setProperty('--acc', c.acc);
+    const head = el('div', 'ihead'); head.append(el('span', 'ico', c.ico), el('span', '', match ? 'May fit you' : s.cat));
     const tags = el('div', 'tags');
     tags.append(el('span', 'tag' + (d <= 30 ? ' soon' : ''), d === 0 ? 'Closes today' : d + ' days left'));
-    if (s.proof === 'n') tags.append(el('span', 'tag np', 'No proof needed'));
+    if (s.proof === 'n') tags.append(el('span', 'tag np', 'No receipt'));
     if (s.proof === 'y') tags.append(el('span', 'tag pr', 'Proof required'));
-    tags.append(el('span', 'tag', s.cat));
-    card.append(top, el('p', 'who', locked ? 'Unlock to see who qualifies and the official claim link for this one.' : s.who), tags);
-    if (locked){ const b = el('button', 'go', 'Unlock to claim'); b.onclick = () => $('pay').classList.add('show'); card.append(b); }
-    else { const a = el('a', 'go', 'Go to official claim form'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; card.append(a); }
+    const time = el('div', 'time'), bar = el('i'); bar.style.width = Math.max(6, Math.min(100, 100 - d / 3.65)) + '%'; time.append(bar);
+    card.append(head, el('div', 'pay', s.pay), el('h3', '', s.name),
+      el('p', 'who', locked ? 'Unlock to see exactly who qualifies and the official claim link for this settlement.' : s.who), tags, time);
+    if (locked){ card.append(el('span', 'lock', '🔒 Locked')); const b = el('button', 'go', 'Unlock to claim'); b.onclick = showPay; card.append(b); }
+    else { const a = el('a', 'go', 'Claim on official site →'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; card.append(a); }
     list.append(card);
   }
 }
-
-/* filters */
-['All', 'No proof needed', ...[...new Set(open.map(s => s.cat))].sort()].forEach(c => {
-  const b = el('button', 'chip' + (c === 'All' ? ' on' : ''), c);
-  b.onclick = () => { cat = c; document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); draw(); };
-  $('chips').append(b);
-});
+function chips(){
+  const box = $('chips'); box.replaceChildren();
+  const names = ['All', ...(picked.size ? ['My matches'] : []), 'No receipt needed', ...[...new Set(open.map(s => s.cat))].sort()];
+  if (!names.includes(cat)) cat = 'All';
+  for (const c of names){
+    const b = el('button', 'chip' + (c === cat ? ' on' : ''), c);
+    b.onclick = () => { cat = c; chips(); draw(); };
+    box.append(b);
+  }
+}
 $('q').oninput = draw; $('sort').onchange = draw;
 
-/* stats */
-$('sOpen').textContent = open.length;
-$('sNoProof').textContent = open.filter(s => s.proof === 'n').length;
-$('sSoon').textContent = open.filter(s => daysLeft(s.deadline) <= 30).length;
-$('upd').textContent = 'Updated ' + new Date(UPDATED + 'T00:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+/* ---- quiz ---- */
+for (const [key, ico, text] of QUIZ){
+  if (!open.some(s => s.key === key)) continue;
+  const b = el('button', 'q'); b.append(el('span', '', ico), el('span', '', text));
+  b.onclick = () => { picked.has(key) ? picked.delete(key) : picked.add(key); b.classList.toggle('on'); quizResult(); };
+  $('qs').append(b);
+}
+function quizResult(){
+  const hits = open.filter(s => picked.has(s.key)), top = Math.max(0, ...hits.map(s => maxPay(s.pay)));
+  if (!picked.size){ $('rBig').textContent = 'Tap anything above to start.'; $('rSub').textContent = 'Nothing is saved or sent anywhere. It all runs on your device.'; $('rBtn').style.display = 'none'; }
+  else {
+    $('rBig').innerHTML = '<span class="grad">' + hits.length + ' settlement' + (hits.length === 1 ? '' : 's') + '</span> may fit you.';
+    $('rSub').textContent = top ? 'The largest one lists a payout of up to $' + top.toLocaleString() + '. Read who qualifies before you file.' : 'Read who qualifies on each one before you file.';
+    $('rBtn').style.display = '';
+  }
+  cat = picked.size ? 'My matches' : 'All'; chips(); draw();
+}
 
-/* unlock */
+/* ---- hero bits ---- */
+const noProof = open.filter(s => s.proof === 'n').length, soon60 = open.filter(s => daysLeft(s.deadline) <= 60).length, topPay = Math.max(...open.map(s => maxPay(s.pay)));
+const NUMS = { open: open.length, noproof: noProof, top: topPay, soon: soon60 };
+function countUp(){
+  document.querySelectorAll('[data-n]').forEach(e => {
+    const end = NUMS[e.dataset.n], pre = e.dataset.pre || '', t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 1100), v = Math.round(end * (1 - Math.pow(1 - k, 3))); e.textContent = pre + v.toLocaleString(); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+}
+$('kick').textContent = open.length + ' open settlements right now';
+$('mN').textContent = open.length;
+const stackRows = [...open].filter(s => maxPay(s.pay) > 0).sort((a, b) => maxPay(b.pay) - maxPay(a.pay)).slice(0, 3);
+stackRows.forEach((s, i) => {
+  const c = el('div', 'check c' + (i + 1)); const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (92 - i * 22) + '%'; bar.append(fill);
+  const big = el('strong', 'grad', s.pay);
+  c.append(el('small', '', 'Listed payout'), big, el('p', '', s.name), bar); $('stack').append(c);
+});
+const marq = open.map(s => { const sp = el('span', '', s.name); sp.append(el('b', '', s.pay)); return sp; });
+[...marq, ...marq.map(n => n.cloneNode(true))].forEach(n => $('track').append(n));
+
+/* countdown to the nearest deadline */
+const next = bySoon[0];
+function tickStrip(){
+  if (!next){ $('strip').style.display = 'none'; return; }
+  const ms = new Date(next.deadline + 'T23:59:59') - new Date();
+  if (ms <= 0){ $('strip').textContent = next.name + ' closes today'; return; }
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+  $('strip').innerHTML = '⏳ ' + next.name + ' (' + next.pay + ') closes in <b>' + d + 'd ' + String(h).padStart(2, '0') + 'h ' + String(m).padStart(2, '0') + 'm ' + String(s).padStart(2, '0') + 's</b>';
+}
+tickStrip(); setInterval(tickStrip, 1000);
+
+/* ---- unlock, share, sticky ---- */
+function refreshLock(){
+  const n = unlocked() ? 0 : open.length - freeSet.size;
+  $('lockN').textContent = n;
+  document.querySelectorAll('.unlockBtn').forEach(b => { if (unlocked()){ b.textContent = 'Unlocked ✓'; b.disabled = true; } });
+  return n;
+}
+document.querySelectorAll('.unlockBtn').forEach(b => b.onclick = showPay);
 $('closePay').onclick = () => $('pay').classList.remove('show');
+$('pay').onclick = e => { if (e.target === $('pay')) $('pay').classList.remove('show'); };
 document.querySelectorAll('.buy').forEach(b => {
   if (PAYMENT_LINK) b.href = PAYMENT_LINK;
   else b.onclick = e => { e.preventDefault(); toast('Checkout opens soon'); };
@@ -246,7 +525,18 @@ document.querySelectorAll('.buy').forEach(b => {
 if (new URLSearchParams(location.search).get('unlock') === 'thanks'){
   localStorage.setItem('owed_unlocked', '1'); history.replaceState(null, '', location.pathname); setTimeout(() => toast('Full list unlocked'), 400);
 }
-draw();
+$('share').onclick = async () => {
+  const data = { title: 'Owed', text: 'Companies settled and you might be owed money. Check in a minute:', url: location.origin + location.pathname };
+  try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); toast('Link copied'); } } catch {}
+};
+window.addEventListener('scroll', () => {
+  $('sticky').classList.toggle('show', refreshLock() > 0 && scrollY > 700 && !$('pay').classList.contains('show'));
+}, { passive: true });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.rv').forEach(e => io.observe(e));
+$('upd').textContent = 'List updated ' + new Date(UPDATED + 'T00:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + '.';
+
+refreshLock(); chips(); draw(); countUp();
 </script>
 </body>
 </html>
