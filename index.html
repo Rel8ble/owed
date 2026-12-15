@@ -3,256 +3,244 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Owed | Claim the settlement money companies owe you</title>
-<meta name="description" content="Companies pay out millions in class action settlements and most people never claim. See every open settlement, what it pays and the official claim form, in 60 seconds.">
-<meta property="og:title" content="Owed: they settled. You get paid.">
-<meta property="og:description" content="The ledger of open class action settlements: payouts up to $6,000, deadlines and official claim links.">
+<title>Owed | A directory of open class action settlements you can claim</title>
+<meta name="description" content="Owed tracks open class action settlements, shows who qualifies and what each one pays, and links you to the official court-approved claim site. Free to browse.">
+<meta property="og:title" content="Owed: open class action settlements, in one list">
+<meta property="og:description" content="Who qualifies, what it pays, when it closes, and the official claim site for each one. Free to browse.">
 <meta name="theme-color" content="#f2eddf">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='24' font-size='22' font-weight='900' text-anchor='middle' fill='%23ffe94a' font-family='Arial'%3E$%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#f2eddf; --paper2:#e9e2cf; --white:#fffdf6; --ink:#111110; --soft:#55524a; --faint:#8d8878; --rule:#1111101f;
-    --green:#0a6b3b; --mint:#d9ecd6; --red:#d3301c; --hi:#ffe94a; --amber:#a35b00;
+    --paper:#f2eddf; --paper2:#e9e2cf; --white:#fffdf6; --ink:#111110; --soft:#4f4c45; --faint:#8d8878; --rule:#1111101f;
+    --green:#0a6b3b; --mint:#dcecd8; --red:#c2321f; --hi:#ffe94a; --amber:#96560a; --blue:#1d4f91;
     --poster:"Anton","Arial Narrow","Impact",sans-serif;
     --serif:"Instrument Serif","Georgia",serif;
     --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
     --sans:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
     --hand:"Caveat","Segoe Script",cursive;
-    --rail:46px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;overflow-x:clip}
-  body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;padding-left:var(--rail);
-    background-image:radial-gradient(#1111100d 1px,transparent 1px);background-size:22px 22px}
+  html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:84px}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
   button{font:inherit;cursor:pointer;color:inherit}
   a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-  .mono{font-family:var(--mono)}
-  mark{background:linear-gradient(transparent 12%,var(--hi) 12%,var(--hi) 88%,transparent 88%);color:inherit;padding:0 .12em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  mark{background:linear-gradient(transparent 14%,var(--hi) 14%,var(--hi) 88%,transparent 88%);color:inherit;padding:0 .1em}
 
-  /* side rail */
-  .rail{position:fixed;left:0;top:0;bottom:0;width:var(--rail);background:var(--ink);color:var(--paper);z-index:50;display:flex;align-items:center;justify-content:center}
-  .rail span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap}
-  .rail b{color:var(--hi);font-weight:600}
+  .topline{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:7px 0}
+  .topline .wrap{display:flex;gap:8px 26px;flex-wrap:wrap;justify-content:center}
+  .topline span::before{content:"✓ ";color:var(--hi)}
 
-  .strip{background:var(--hi);border-bottom:2px solid var(--ink);font-family:var(--mono);font-weight:600;font-size:.8rem;padding:8px 28px;letter-spacing:.02em}
-  .strip b{font-variant-numeric:tabular-nums}
-
-  header .wrap{display:flex;align-items:flex-end;justify-content:space-between;padding-top:22px;padding-bottom:14px;border-bottom:2px solid var(--ink);gap:20px}
-  .brand{font-family:var(--poster);font-size:2.5rem;line-height:.85;letter-spacing:.01em;text-decoration:none;text-transform:uppercase;display:flex;align-items:flex-start;gap:8px}
-  .brand sup{font-family:var(--mono);font-size:.62rem;font-weight:600;border:1.5px solid var(--ink);padding:2px 5px;letter-spacing:.08em;margin-top:2px}
-  nav{display:flex;gap:26px;font-family:var(--mono);font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;align-items:center}
-  nav a{text-decoration:none;border-bottom:1.5px solid transparent}
-  nav a:hover{border-color:var(--ink)}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);border:2px solid var(--ink);font-family:var(--mono);font-weight:600;font-size:.9rem;text-transform:uppercase;letter-spacing:.06em;padding:15px 22px;text-decoration:none;transition:transform .14s, box-shadow .14s, background .14s;box-shadow:5px 5px 0 var(--green)}
-  .btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--green)}
+  header{position:sticky;top:0;z-index:40;background:#f2eddff2;backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+  .brand{font-family:var(--poster);font-size:2rem;line-height:1;text-decoration:none;text-transform:uppercase;display:flex;align-items:baseline;gap:10px}
+  .brand small{font-family:var(--mono);font-size:.62rem;font-weight:500;letter-spacing:.08em;color:var(--soft);text-transform:uppercase}
+  nav{display:flex;gap:6px;align-items:center}
+  nav a{font-size:.92rem;font-weight:500;text-decoration:none;padding:8px 12px;border-radius:2px}
+  nav a:hover{background:var(--hi)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--paper);border:2px solid var(--ink);font-weight:600;font-size:.98rem;padding:13px 22px;text-decoration:none;transition:transform .14s, box-shadow .14s, background .14s;box-shadow:4px 4px 0 var(--green)}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--green)}
   .btn.line{background:transparent;color:var(--ink);box-shadow:none}
-  .btn.line:hover{background:var(--hi);box-shadow:none;transform:none}
-  .btn.sm{padding:9px 14px;font-size:.76rem;box-shadow:3px 3px 0 var(--green);white-space:nowrap}
+  .btn.line:hover{background:var(--hi);transform:none;box-shadow:none}
+  .btn.sm{padding:9px 14px;font-size:.86rem;box-shadow:3px 3px 0 var(--green);white-space:nowrap}
 
   /* hero */
-  .hero{position:relative;padding:38px 0 0}
-  .heroGrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:34px;align-items:start}
-  .fileno{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);display:flex;gap:16px;flex-wrap:wrap}
-  .fileno i{font-style:normal;color:var(--red);font-weight:700}
-  h1{font-family:var(--poster);text-transform:uppercase;font-weight:400;font-size:clamp(4.2rem,13.2vw,12.5rem);line-height:.84;letter-spacing:-.005em;margin:16px 0 0}
-  h1 .it{display:block;font-family:var(--serif);font-style:italic;text-transform:none;font-size:.6em;line-height:1;letter-spacing:-.02em;margin:.06em 0 0 .9em}
-  .under{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:40px;margin-top:34px;align-items:start}
-  .lede{font-size:1.1rem;color:var(--soft)}
+  .hero{padding:54px 0 0}
+  .heroGrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+  .label{font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:600}
+  h1{font-family:var(--poster);text-transform:uppercase;font-weight:400;font-size:clamp(2.9rem,6.3vw,5.3rem);line-height:.93;margin:14px 0 0}
+  h1 .it{display:block;font-family:var(--serif);font-style:italic;text-transform:none;font-size:.62em;line-height:1.05;letter-spacing:-.015em;margin-top:.16em}
+  .lede{font-size:1.1rem;color:var(--soft);margin-top:20px;max-width:52ch}
   .lede b{color:var(--ink)}
-  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
-  .ticks{margin-top:20px;font-family:var(--mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);display:grid;gap:5px}
-  .ticks span::before{content:"✓ ";color:var(--green);font-weight:700}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .facts{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border:2px solid var(--ink);background:var(--white);width:fit-content;max-width:100%}
+  .facts div{padding:10px 18px;border-right:1px solid var(--rule)}
+  .facts div:last-child{border-right:0}
+  .facts b{font-family:var(--mono);font-size:1.25rem;display:block;line-height:1.1}
+  .facts span{font-size:.76rem;color:var(--soft)}
 
-  /* the check */
-  .check{position:relative;background:var(--mint);border:2px solid var(--ink);padding:20px 22px 14px;transform:rotate(-3.2deg);box-shadow:10px 12px 0 #11111022;max-width:560px;margin-left:auto;
-    background-image:repeating-linear-gradient(115deg,#0a6b3b0d 0 2px,transparent 2px 9px)}
-  .check .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
-  .check .bank{font-family:var(--poster);font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
-  .check .lbl{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-  .check .to{margin-top:18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:end}
-  .check .name{font-family:var(--hand);font-size:2.3rem;line-height:.9;border-bottom:1.5px solid var(--ink);padding:0 8px 2px}
-  .check .amt{font-family:var(--mono);font-weight:700;font-size:1.45rem;border:2px solid var(--ink);background:var(--white);padding:4px 10px}
-  .check .words{font-family:var(--hand);font-size:1.5rem;border-bottom:1.5px solid var(--ink);margin-top:12px;padding:0 6px;line-height:1.1}
-  .check .memo{margin-top:14px;display:flex;justify-content:space-between;gap:16px;align-items:end}
-  .check .memo span{font-family:var(--hand);font-size:1.35rem;border-bottom:1.5px solid var(--ink);padding:0 6px;line-height:1.05}
-  .check .micr{font-family:var(--mono);font-size:.82rem;letter-spacing:.18em;margin-top:12px;color:var(--soft)}
-  .check .stampy{position:absolute;right:-18px;top:-22px;transform:rotate(11deg)}
-  .stamp{display:inline-block;font-family:var(--poster);text-transform:uppercase;color:var(--red);border:3px double var(--red);padding:4px 12px;font-size:1.15rem;letter-spacing:.06em;line-height:1.1;background:#f2eddfcc}
+  /* annotated example */
+  .example{position:relative;padding:34px 0 0 0}
+  .example .cap{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+  .sample{background:var(--white);border:2px solid var(--ink);box-shadow:8px 8px 0 #11111018;display:grid;grid-template-columns:84px 1fr}
+  .sample .d{border-right:1px dashed #11111040;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 6px}
+  .sample .d b{font-family:var(--poster);font-size:2.3rem;line-height:.9;font-weight:400}
+  .sample .d small{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .sample .b{padding:16px 18px}
+  .sample h3{font-size:1.08rem;line-height:1.25}
+  .sample p{color:var(--soft);font-size:.9rem;margin-top:4px}
+  .sample .r{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+  .sample .pay{font-family:var(--mono);font-weight:700;font-size:1.2rem}
+  .sample .site{font-family:var(--mono);font-size:.7rem;color:var(--blue);margin-top:10px;word-break:break-all}
+  .ann{font-family:var(--hand);font-size:1.3rem;line-height:1.05;color:var(--blue);position:absolute;max-width:170px}
+  .ann::before{content:"";position:absolute;border-top:1.5px solid var(--blue);width:30px;top:.55em}
+  .a1{left:-6px;top:0} .a1::before{display:none}
+  .a2{right:6px;top:2px;text-align:right} .a2::before{display:none}
+  .a3{position:static;display:block;max-width:none;margin:14px 0 0 96px} .a3::before{display:none}
 
-  /* receipt tape */
-  .tape{background:var(--white);font-family:var(--mono);font-size:.78rem;padding:18px 16px 22px;position:relative;transform:rotate(2.4deg);margin-top:-26px;box-shadow:6px 8px 0 #11111018;border-top:10px solid var(--ink)}
-  .tape::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(135deg,var(--white) 5px,transparent 0) 0 0/10px 10px,linear-gradient(225deg,var(--white) 5px,transparent 0) 0 0/10px 10px}
-  .tape h6{font-family:var(--poster);font-size:1.3rem;font-weight:400;text-align:center;letter-spacing:.04em;text-transform:uppercase}
-  .tape .c{text-align:center;color:var(--faint);font-size:.68rem;letter-spacing:.08em}
-  .tape hr{border:0;border-top:1.5px dashed var(--ink);margin:10px 0}
-  .tape .ln{display:flex;justify-content:space-between;gap:8px;padding:3px 0;text-transform:uppercase}
-  .tape .ln b{font-weight:700}
-  .tape .tot{font-size:1rem;font-weight:700}
-  .bars{height:38px;margin-top:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px,var(--ink) 9px 12px,transparent 12px 14px)}
+  /* three plain boxes */
+  .plain{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--white);margin-top:60px}
+  .plain div{padding:22px 24px;border-right:1px solid var(--rule)}
+  .plain div:last-child{border-right:0}
+  .plain h4{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+  .plain .y h4{color:var(--green)} .plain .n h4{color:var(--red)} .plain .c h4{color:var(--blue)}
+  .plain p{font-size:.96rem;color:var(--soft)}
+  .plain b{color:var(--ink)}
 
-  /* slanted ticker */
-  .band{background:var(--ink);color:var(--hi);transform:rotate(-1.6deg) scale(1.04);margin:70px 0 0;padding:13px 0;overflow:hidden;border-block:2px solid var(--ink)}
-  .track{display:flex;gap:44px;width:max-content;animation:scroll 80s linear infinite;white-space:nowrap;font-family:var(--mono);font-weight:500;font-size:.92rem;text-transform:uppercase;letter-spacing:.05em}
-  .track b{color:var(--white);margin-left:10px;font-weight:700}
-  .track span::after{content:"✦";margin-left:44px;color:#ffffff55}
-  @keyframes scroll{to{transform:translateX(-50%)}}
+  section{padding:88px 0 0}
+  .head{border-bottom:2px solid var(--ink);padding-bottom:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+  h2{font-family:var(--poster);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,4.4vw,3.4rem);line-height:.95}
+  h2 em{font-family:var(--serif);font-style:italic;text-transform:none;font-size:.78em;letter-spacing:-.015em}
+  .head p{color:var(--soft);font-size:.96rem;max-width:44ch}
 
-  section{padding:96px 0 0}
-  .head{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:14px}
-  .head .no{font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.12em;writing-mode:vertical-rl;transform:rotate(180deg);color:var(--red)}
-  h2{font-family:var(--poster);font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:.88}
-  h2 em{font-family:var(--serif);font-style:italic;text-transform:none;font-size:.74em;letter-spacing:-.02em}
-  .side{font-size:1rem;color:var(--soft);max-width:44ch;margin-top:14px}
-
-  /* eligibility form */
-  .form{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0;border:2px solid var(--ink);background:var(--white);margin-top:26px}
-  .form .top{grid-column:1/-1;display:flex;justify-content:space-between;gap:14px;border-bottom:2px solid var(--ink);padding:9px 16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;flex-wrap:wrap}
-  .qs{display:grid;grid-template-columns:1fr 1fr}
-  .q{display:flex;align-items:center;gap:13px;background:none;border:0;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);padding:15px 16px;text-align:left;font-size:.97rem;font-weight:500;transition:background .12s}
+  /* narrow it down */
+  .narrow{border:2px solid var(--ink);background:var(--white);margin-top:22px}
+  .narrow .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:10px 16px;font-size:.9rem}
+  .narrow .top b{font-weight:600}
+  .narrow .top span{color:var(--soft);font-size:.82rem}
+  .qs{display:grid;grid-template-columns:repeat(2,1fr)}
+  .q{display:flex;align-items:center;gap:12px;background:none;border:0;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);padding:12px 16px;text-align:left;font-size:.94rem;font-weight:500;transition:background .12s}
   .q:hover{background:#ffe94a55}
-  .q .bx{flex:none;width:24px;height:24px;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--hand);font-size:2rem;line-height:0;color:var(--green);background:var(--white)}
+  .q .bx{flex:none;width:22px;height:22px;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--hand);font-size:1.9rem;line-height:0;color:var(--green);background:var(--white)}
   .q.on{background:var(--hi)}
   .q.on .bx::after{content:"✓";transform:translate(2px,-4px) rotate(-8deg)}
-  .verdict{border-left:2px solid var(--ink);padding:20px 18px;display:flex;flex-direction:column;justify-content:center;gap:12px;background:var(--paper2)}
-  .verdict .stamp{font-size:2rem;transform:rotate(-6deg);align-self:flex-start;transition:all .2s}
-  .verdict .stamp.idle{color:var(--faint);border-color:var(--faint)}
-  .verdict p{font-size:.88rem;color:var(--soft)}
+  .verdict{padding:12px 16px;font-size:.93rem;display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;background:var(--paper2)}
+  .verdict b{font-family:var(--mono)}
 
-  /* ledger */
   .controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end;margin-top:26px}
-  .search{width:100%;border:0;border-bottom:2px solid var(--ink);background:transparent;font-family:var(--mono);font-size:1rem;padding:10px 2px;color:var(--ink)}
+  .search{width:100%;border:2px solid var(--ink);background:var(--white);font:inherit;font-size:1rem;padding:12px 14px;color:var(--ink)}
   .search::placeholder{color:var(--faint)}
-  .search:focus{outline:none;background:#ffe94a55}
-  select{font-family:var(--mono);font-size:.8rem;padding:9px 10px;border:2px solid var(--ink);background:var(--white);text-transform:uppercase}
-  .tabs{display:flex;flex-wrap:wrap;gap:0;margin-top:20px}
-  .tab{font-family:var(--mono);font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;border:2px solid var(--ink);border-bottom:0;margin-right:-2px;padding:9px 13px;background:var(--paper2);color:var(--soft)}
+  .search:focus{outline:3px solid var(--hi)}
+  select{font:inherit;font-size:.9rem;padding:11px 10px;border:2px solid var(--ink);background:var(--white)}
+  .tabs{display:flex;flex-wrap:wrap;margin-top:18px}
+  .tab{font-family:var(--mono);font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;border:2px solid var(--ink);border-bottom:0;margin-right:-2px;padding:9px 13px;background:var(--paper2);color:var(--soft)}
   .tab:hover{background:var(--hi);color:var(--ink)}
   .tab.on{background:var(--ink);color:var(--paper)}
   .ledger{border:2px solid var(--ink);background:var(--white)}
-  .lh,.lr{display:grid;grid-template-columns:96px minmax(0,1fr) 150px 190px 150px;align-items:center}
-  .lh{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:9px 0}
+  .freebar{padding:11px 16px;background:var(--mint);border-bottom:2px solid var(--ink);font-size:.92rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+  .lh,.lr{display:grid;grid-template-columns:92px minmax(0,1fr) 150px 180px 150px;align-items:center}
+  .lh{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:9px 0}
   .lh div{padding:0 16px}
-  .lr{border-top:1px solid var(--rule);transition:background .12s;position:relative}
+  .lr{border-top:1px solid var(--rule);transition:background .12s}
   .lr:nth-child(even){background:#11111006}
   .lr:hover{background:#ffe94a40}
   .lr.match{background:#ffe94a66}
   .lr>div{padding:16px}
   .days{text-align:center;border-right:1px dashed #11111040;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
-  .days b{font-family:var(--poster);font-size:2.3rem;line-height:.9;font-weight:400}
-  .days small{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .days b{font-family:var(--poster);font-size:2.1rem;line-height:.9;font-weight:400}
+  .days small{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
   .days.hot b,.days.hot small{color:var(--red)}
-  .nm{font-weight:700;font-size:1.04rem;line-height:1.25;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-  .nm .stamp{font-size:.72rem;padding:1px 7px;border-width:2px;border-style:solid;transform:rotate(-3deg)}
+  .nm{font-weight:700;font-size:1.02rem;line-height:1.25;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .pill{font-family:var(--mono);font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--green);color:var(--green);padding:1px 6px}
   .who{color:var(--soft);font-size:.9rem;margin-top:4px}
-  .redact{display:block;height:.95em;background:var(--ink);margin-top:6px;border-radius:1px}
-  .st{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;display:grid;gap:4px;color:var(--soft)}
+  .redact{display:block;height:.9em;background:#11111026;margin-top:6px}
+  .lockn{font-family:var(--mono);font-size:.68rem;color:var(--faint);text-transform:uppercase;letter-spacing:.06em;margin-top:6px;display:block}
+  .st{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;display:grid;gap:4px;color:var(--soft)}
   .st .ok{color:var(--green);font-weight:700}
   .st .pf{color:var(--amber);font-weight:700}
-  .pays{font-family:var(--mono);font-weight:700;font-size:1.22rem;letter-spacing:-.02em}
-  .act a,.act button{display:block;width:100%;text-align:center;font-family:var(--mono);font-weight:600;font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;padding:11px 8px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:all .12s}
+  .pays{font-family:var(--mono);font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+  .act a,.act button{display:block;width:100%;text-align:center;font-weight:600;font-size:.86rem;padding:10px 8px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:all .12s}
   .act a:hover{background:var(--green);border-color:var(--green)}
+  .act a small{display:block;font-family:var(--mono);font-size:.58rem;font-weight:400;opacity:.75;letter-spacing:.03em;word-break:break-all;margin-top:2px}
   .act button{background:transparent;color:var(--ink)}
   .act button:hover{background:var(--hi)}
-  .empty{padding:60px 20px;text-align:center;color:var(--soft);font-family:var(--mono)}
-  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin-top:10px}
-  .note{margin-top:30px;border:2px solid var(--ink);background:var(--white);padding:16px 18px;font-size:.93rem;color:var(--soft);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
-  .note .stamp{transform:rotate(-5deg);font-size:.95rem}
-  .note b{color:var(--ink)}
+  .empty{padding:60px 20px;text-align:center;color:var(--soft)}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--soft);margin-top:10px}
 
-  /* staircase */
-  .stairs{margin-top:34px;display:grid;gap:0}
-  .stair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;max-width:560px;padding:20px 0;border-top:2px solid var(--ink)}
-  .stair:nth-child(2){margin-left:22%}
-  .stair:nth-child(3){margin-left:44%}
-  .stair .n{font-family:var(--poster);font-size:6.4rem;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--ink)}
-  .stair:hover .n{color:var(--hi)}
-  .stair b{font-family:var(--serif);font-size:1.9rem;font-weight:400;line-height:1.05;display:block}
-  .stair p{color:var(--soft);font-size:.96rem;margin-top:6px}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);background:var(--white);margin-top:26px}
+  .step{padding:26px 24px;border-right:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;gap:16px}
+  .step:last-child{border-right:0}
+  .step .n{font-family:var(--poster);font-size:3.4rem;line-height:.85;color:transparent;-webkit-text-stroke:2px var(--ink)}
+  .step b{font-family:var(--serif);font-size:1.45rem;font-weight:400;line-height:1.1;display:block}
+  .step p{color:var(--soft);font-size:.94rem;margin-top:6px}
 
-  /* receipts */
-  .receipts{display:grid;grid-template-columns:1fr 1fr;gap:54px;margin-top:44px;align-items:start;max-width:860px}
-  .rc{background:var(--white);font-family:var(--mono);font-size:.86rem;padding:24px 22px 28px;position:relative;box-shadow:8px 10px 0 #11111018}
+  /* legit */
+  .legit{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:2px solid var(--ink);background:var(--white);margin-top:26px}
+  .legit div{padding:24px 26px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .legit div:nth-child(2n){border-right:0}
+  .legit div:nth-last-child(-n+2){border-bottom:0}
+  .legit h4{font-family:var(--serif);font-size:1.45rem;font-weight:400;line-height:1.15;margin-bottom:8px}
+  .legit p{color:var(--soft);font-size:.96rem}
+  .legit b{color:var(--ink)}
+  .warn{margin-top:18px;border:2px solid var(--red);background:#fff5f2;padding:16px 20px;font-size:.97rem}
+  .warn b{color:var(--red)}
+
+  /* pricing */
+  .priceGrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:60px;align-items:start;margin-top:30px}
+  .gets h4{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 10px}
+  .gets ul{list-style:none;display:grid;gap:9px;margin-bottom:28px}
+  .gets li{padding-left:28px;position:relative;color:var(--soft)}
+  .gets li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+  .gets li b{color:var(--ink)}
+  .rc{background:var(--white);font-family:var(--mono);font-size:.86rem;padding:24px 22px 28px;position:relative;box-shadow:8px 10px 0 #11111018;border-top:10px solid var(--green);transform:rotate(1.2deg)}
   .rc::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(135deg,var(--white) 5px,transparent 0) 0 0/10px 10px,linear-gradient(225deg,var(--white) 5px,transparent 0) 0 0/10px 10px}
-  .rc.a{transform:rotate(-2.2deg);color:var(--soft)}
-  .rc.b{transform:rotate(1.6deg);margin-top:60px;border-top:10px solid var(--green)}
-  .rc h6{font-family:var(--poster);font-weight:400;font-size:1.5rem;text-transform:uppercase;text-align:center;color:var(--ink);letter-spacing:.03em}
+  .rc h6{font-family:var(--poster);font-weight:400;font-size:1.5rem;text-transform:uppercase;text-align:center;letter-spacing:.03em}
   .rc hr{border:0;border-top:1.5px dashed currentColor;margin:12px 0}
   .rc .ln{display:flex;justify-content:space-between;gap:10px;padding:3px 0;text-transform:uppercase}
-  .rc .tot{font-size:1.5rem;font-weight:700;color:var(--ink)}
-  .rc.a .tot{color:var(--red)}
-  .rc .btn{width:100%;justify-content:center;margin-top:16px}
-  .rc .stamp{position:absolute;right:-14px;top:54px;transform:rotate(12deg);font-size:1.3rem;color:var(--green);border-color:var(--green)}
+  .rc .tot{font-size:1.5rem;font-weight:700}
+  .rc .btn{width:100%;margin-top:16px;font-family:var(--sans)}
+  .rc .fine{font-family:var(--sans);font-size:.78rem;color:var(--soft);text-align:center;margin-top:12px;text-transform:none}
 
-  /* faq */
-  .faq{display:grid;grid-template-columns:300px minmax(0,1fr);gap:50px;align-items:start}
-  .faq .left{position:sticky;top:30px}
-  details{border-top:2px solid var(--ink);padding:18px 0}
+  .faq{display:grid;grid-template-columns:280px minmax(0,1fr);gap:50px;align-items:start}
+  details{border-top:2px solid var(--ink);padding:16px 0}
   details:last-child{border-bottom:2px solid var(--ink)}
-  summary{font-family:var(--serif);font-size:1.6rem;line-height:1.1;cursor:pointer;list-style:none;display:grid;grid-template-columns:54px 1fr auto;gap:8px;align-items:baseline}
-  summary i{font-family:var(--mono);font-style:normal;font-size:.74rem;color:var(--red);font-weight:600}
-  summary::after{content:"+";font-family:var(--mono);font-size:1.3rem}
+  summary{font-family:var(--serif);font-size:1.45rem;line-height:1.15;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+  summary::after{content:"+";font-family:var(--mono);font-size:1.2rem}
   details[open] summary::after{content:"–"}
-  details p{color:var(--soft);margin:10px 0 0 62px;max-width:60ch}
+  details p{color:var(--soft);margin-top:10px;max-width:64ch}
 
-  .final{margin-top:110px;background:var(--ink);color:var(--paper);position:relative;overflow:hidden;padding:70px 0 76px}
-  .final .big{font-family:var(--poster);text-transform:uppercase;font-size:clamp(3rem,10vw,9rem);line-height:.86}
-  .final .big em{font-family:var(--serif);font-style:italic;text-transform:none;color:var(--hi);font-size:.72em}
-  .final .dollar{position:absolute;right:-30px;bottom:-120px;font-family:var(--poster);font-size:34rem;line-height:1;color:#ffffff0d;pointer-events:none}
-  .final .btn{background:var(--hi);color:var(--ink);border-color:var(--hi);box-shadow:5px 5px 0 var(--paper)}
-  .final .btn.line{background:transparent;color:var(--paper);border-color:var(--paper);box-shadow:none}
-  .final .btn.line:hover{background:var(--paper);color:var(--ink)}
-  footer{background:var(--ink);color:#ffffff70;font-family:var(--mono);font-size:.72rem;padding:0 0 90px;letter-spacing:.03em}
-  footer .wrap{border-top:1px solid #ffffff25;padding-top:18px}
+  .close{margin-top:96px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:44px 0;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .close .t{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.1;max-width:22ch}
+  footer{padding:30px 0 60px;color:var(--soft);font-size:.84rem}
+  footer p{max-width:86ch;margin-bottom:8px}
 
-  .sticky{position:fixed;left:var(--rail);right:0;bottom:0;z-index:45;background:var(--hi);border-top:2px solid var(--ink);padding:9px 20px;display:flex;align-items:center;justify-content:center;gap:18px;transform:translateY(110%);transition:transform .3s;font-family:var(--mono);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
-  .sticky.show{transform:none}
   .modal{position:fixed;inset:0;background:#111110cc;display:none;place-items:center;z-index:60;padding:20px}
   .modal.show{display:grid}
-  .modal .rc{max-width:360px;width:100%;transform:rotate(-1.5deg);border-top:10px solid var(--green)}
-  .linkbtn{background:none;border:0;color:var(--soft);text-decoration:underline;font-family:var(--mono);font-size:.76rem;margin-top:14px;display:block;width:100%;text-transform:uppercase}
-  .toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-30px);background:var(--ink);color:var(--hi);font-family:var(--mono);font-weight:600;padding:11px 18px;opacity:0;transition:all .25s;z-index:70;font-size:.8rem;pointer-events:none;text-transform:uppercase;letter-spacing:.05em}
+  .modal .rc{max-width:370px;width:100%;transform:none}
+  .linkbtn{background:none;border:0;color:var(--soft);text-decoration:underline;font-size:.84rem;margin-top:12px;display:block;width:100%;font-family:var(--sans)}
+  .toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px);background:var(--ink);color:var(--hi);font-weight:600;padding:11px 18px;opacity:0;transition:all .25s;z-index:70;font-size:.88rem;pointer-events:none}
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
   @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
-  @media (max-width:1020px){
-    .hero>.wrap{display:flex;flex-direction:column} .heroGrid{display:contents} .under{order:2} .tapeCol{order:3;margin-top:54px} .tape{margin:0 auto 0 0;max-width:260px;transform:rotate(-2deg)}
-    .under{grid-template-columns:1fr} .check{margin:10px 0 0}
+  @media (max-width:1000px){
+    .heroGrid{grid-template-columns:1fr;gap:30px}
     .lh{display:none}
-    .lr{grid-template-columns:84px minmax(0,1fr);grid-template-areas:"d n" "d s" "d p" "a a"}
+    .lr{grid-template-columns:80px minmax(0,1fr);grid-template-areas:"d n" "d s" "d p" "a a"}
     .lr .days{grid-area:d} .lr .nmw{grid-area:n;padding-bottom:6px} .lr .st{grid-area:s;padding-block:0;display:flex;gap:12px;flex-wrap:wrap} .lr .pays{grid-area:p;padding-block:8px 4px} .lr .act{grid-area:a;padding-top:8px}
-    .faq{grid-template-columns:1fr;gap:20px} .faq .left{position:static}
-    .form{grid-template-columns:1fr} .verdict{border-left:0;border-top:2px solid var(--ink)}
+    .faq,.priceGrid{grid-template-columns:1fr;gap:26px}
+    .rc{max-width:360px}
   }
-  @media (max-width:700px){
-    :root{--rail:0px} .rail{display:none}
-    .wrap{padding:0 18px} .strip{padding:8px 18px;font-size:.72rem}
+  @media (max-width:720px){
+    .wrap{padding:0 18px}
     nav a{display:none}
-    .qs{grid-template-columns:1fr}
-    .stair:nth-child(2){margin-left:8%} .stair:nth-child(3){margin-left:16%} .stair .n{font-size:4.4rem}
-    .receipts{grid-template-columns:1fr;gap:40px} .rc.b{margin-top:0}
+    .brand small{display:none}
+    .plain,.steps,.legit,.qs{grid-template-columns:1fr}
+    .plain div,.step,.legit div{border-right:0;border-bottom:1px solid var(--rule)}
+    .plain div:last-child,.step:last-child,.legit div:last-child{border-bottom:0}
+    .legit div:nth-last-child(2){border-bottom:1px solid var(--rule)}
     .controls{grid-template-columns:1fr}
-    .check{transform:rotate(-2deg)} .check .name{font-size:1.9rem} .check .amt{font-size:1.15rem} .check .stampy{right:-6px}
-    summary{grid-template-columns:40px 1fr auto;font-size:1.35rem} details p{margin-left:48px}
-    .sticky{font-size:.7rem;gap:10px;padding:8px 10px}
-    section{padding-top:72px}
+    .ann{font-size:1.15rem} .a3{margin-left:0}
+    .facts{display:grid;grid-template-columns:1fr 1fr;width:100%} .facts div:nth-child(2n){border-right:0} .facts div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+    .cta .btn{flex:1 1 auto}
+    section{padding-top:64px}
+    .hero{padding-top:34px}
   }
 </style>
 </head>
 <body>
 
-<div class="rail"><span id="railText"></span></div>
-<div class="strip" id="strip"></div>
+<div class="topline"><div class="wrap"><span>Independent directory</span><span>Not a law firm</span><span>Filing a claim is always free</span><span>We never take a cut</span></div></div>
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#top">Owed<sup>EST. 2026</sup></a>
+    <a class="brand" href="#top">Owed <small>Settlement directory</small></a>
     <nav>
-      <a href="#match">Eligibility</a><a href="#ledger">The ledger</a><a href="#pricing">Price</a><a href="#faq">Answers</a>
-      <button class="btn sm unlockBtn">Unlock all · $5</button>
+      <a href="#browse">Browse settlements</a><a href="#how">How it works</a><a href="#legit">Is this legit?</a><a href="#pricing">Pricing</a>
+      <button class="btn sm unlockBtn" style="margin-left:8px">Full list · $5</button>
     </nav>
   </div>
 </header>
@@ -261,161 +249,151 @@
   <div class="wrap">
     <div class="heroGrid">
       <div>
-        <div class="fileno"><span>File no. <i id="fileNo"></i></span><span id="fileOpen"></span><span>Status: <i>unclaimed</i></span></div>
-        <h1>They settled.<span class="it">You get <mark>paid.</mark></span></h1>
-      </div>
-      <div class="tapeCol">
-        <div class="tape">
-          <h6>Owed</h6>
-          <div class="c">OPEN SETTLEMENT TALLY</div>
-          <hr>
-          <div class="ln"><span>Open now</span><b data-n="open">0</b></div>
-          <div class="ln"><span>No receipt needed</span><b data-n="noproof">0</b></div>
-          <div class="ln"><span>Closing in 60 days</span><b data-n="soon">0</b></div>
-          <hr>
-          <div class="ln tot"><span>Top payout</span><b data-n="top" data-pre="$">0</b></div>
-          <hr>
-          <div class="c" id="tapeDate"></div>
-          <div class="bars"></div>
+        <div class="label">A directory of open class action settlements</div>
+        <h1>Find settlements you can claim.<span class="it">Then file on the <mark>official site.</mark></span></h1>
+        <p class="lede">When a company settles a class action lawsuit, the people affected can file for a share of the money. <b>Owed keeps one list of the open ones:</b> who qualifies, what each pays, when it closes, and a link to the official claim site.</p>
+        <div class="cta">
+          <a class="btn" href="#browse">Browse open settlements</a>
+          <a class="btn line" href="#legit">Is this legit?</a>
         </div>
+        <div class="facts">
+          <div><b id="fOpen">0</b><span>open settlements</span></div>
+          <div><b id="fNo">0</b><span>need no receipt</span></div>
+          <div><b id="fFree">0</b><span>free to read in full</span></div>
+          <div><b id="fUpd">–</b><span>last updated</span></div>
+        </div>
+      </div>
+      <div class="example" aria-label="Example entry">
+        <span class="ann a1">days left to file ↓</span>
+        <span class="ann a2">what it pays, as listed ↓</span>
+        <div class="cap" style="text-align:center;margin-top:6px">A real entry from the list</div>
+        <div class="sample" id="sample"></div>
+        <span class="ann a3">↑ the button goes to the official claim site, shown here</span>
       </div>
     </div>
 
-    <div class="under">
-      <div>
-        <p class="lede">Companies get sued, settle, and set money aside for people like you. <b>Most of it sits unclaimed because nobody tells you.</b> Owed is the ledger of every open settlement, what it pays and the official form to claim it.</p>
-        <div class="cta">
-          <a class="btn" href="#match">Check what I'm owed →</a>
-          <a class="btn line" href="#ledger">Read the ledger</a>
-        </div>
-        <div class="ticks"><span>Free to browse</span><span>Official claim forms only</span><span>We never take a cut</span></div>
-      </div>
-      <div class="check" aria-hidden="true">
-        <div class="stampy"><span class="stamp">Unclaimed</span></div>
-        <div class="row"><span class="bank">Settlement Fund</span><span class="lbl" id="ckNo"></span></div>
-        <div class="row" style="margin-top:4px"><span class="lbl" id="ckSrc"></span><span class="lbl" id="ckDate"></span></div>
-        <div class="to"><span class="lbl">Pay to the<br>order of</span><span class="name">You</span><span class="amt" id="ckAmt"></span></div>
-        <div class="words" id="ckWords"></div>
-        <div class="memo"><span id="ckMemo"></span><span>Owed</span></div>
-        <div class="micr" id="ckMicr"></div>
-      </div>
+    <div class="plain">
+      <div class="y"><h4>What Owed is</h4><p>A list of open settlements with <b>deadlines, eligibility and official links</b>, kept in one place so you do not have to hunt for court notices.</p></div>
+      <div class="n"><h4>What Owed is not</h4><p><b>Not a law firm.</b> We do not file for you, we never touch your payout, and we never ask for your SSN or bank details.</p></div>
+      <div class="c"><h4>What it costs</h4><p><b id="pFree">12</b> entries are free to read in full. The complete list is <b>$5, one time.</b> No subscription and no account.</p></div>
     </div>
   </div>
-  <div class="band"><div class="track" id="track"></div></div>
 </div>
 
 <div class="wrap">
 
-  <section id="match">
-    <div class="head"><span class="no">PART 01</span><h2>Tick what's <em>true for you.</em></h2></div>
-    <p class="side">Sixty seconds. Your ticks get checked against every open settlement, and your likely claims move to the top of the ledger.</p>
-    <div class="form">
-      <div class="top"><span>Form OW-60 · Eligibility check</span><span>Nothing is saved or sent. Runs on your device.</span></div>
-      <div class="qs" id="qs"></div>
-      <div class="verdict">
-        <span class="stamp idle" id="vStamp">Pending</span>
-        <p id="vText">Tick any line and your matches show up here.</p>
-        <a class="btn sm" href="#ledger" id="vBtn" style="display:none;align-self:flex-start">See my matches ↓</a>
-      </div>
-    </div>
-  </section>
+  <section id="browse">
+    <div class="head"><h2>Browse <em>open settlements.</em></h2><p>Sorted by what closes first. Tick what applies to you and your likely matches move to the top.</p></div>
 
-  <section id="ledger">
-    <div class="head"><span class="no">PART 02</span><h2>The ledger.</h2></div>
+    <div class="narrow">
+      <div class="top"><b>Narrow it down: tick what's true for you</b><span>Nothing is saved or sent. This runs on your device.</span></div>
+      <div class="qs" id="qs"></div>
+      <div class="verdict"><span id="vText">No boxes ticked. Showing everything.</span><button class="btn sm line" id="vClear" style="display:none">Clear ticks</button></div>
+    </div>
+
     <div class="controls">
-      <input class="search" id="q" type="search" placeholder="Search: iPhone, Toyota, data breach, California…">
-      <label class="mono" style="font-size:.72rem;text-transform:uppercase;letter-spacing:.08em">Sort <select id="sort"><option value="deadline">Closing soonest</option><option value="pay">Highest payout</option><option value="name">Name A to Z</option></select></label>
+      <input class="search" id="q" type="search" placeholder="Search a company, product or state: iPhone, Toyota, data breach, California…">
+      <label style="font-size:.88rem">Sort by <select id="sort"><option value="deadline">Closing soonest</option><option value="pay">Highest listed payout</option><option value="name">Name A to Z</option></select></label>
     </div>
     <div class="tabs" id="tabs"></div>
     <div class="ledger">
-      <div class="lh"><div>Closes</div><div>Settlement</div><div>Status</div><div>Pays</div><div>Claim</div></div>
+      <div class="freebar" id="freebar"></div>
+      <div class="lh"><div>Closes in</div><div>Settlement and who qualifies</div><div>Proof</div><div>Listed payout</div><div>Official site</div></div>
       <div id="list"></div>
     </div>
     <div class="foot"><span id="count"></span><span id="upd"></span></div>
-    <div class="note"><span class="stamp">Read this</span><div><b>Only claim what you truly qualify for.</b> Claim forms are signed under penalty of perjury and a false claim is fraud. Owed is a directory, not a law firm. Your money comes straight from the settlement administrator.</div></div>
   </section>
 
-  <section>
-    <div class="head"><span class="no">PART 03</span><h2>Three steps <em>down to a check.</em></h2></div>
-    <div class="stairs">
-      <div class="stair"><span class="n">1</span><div><b>Find what fits</b><p>Run the eligibility check or search brands you use. Matches rise to the top.</p></div></div>
-      <div class="stair"><span class="n">2</span><div><b>Open the official form</b><p>Every button goes to the court-approved settlement site. No middleman, no sign-up.</p></div></div>
-      <div class="stair"><span class="n">3</span><div><b>Get paid directly</b><p>The administrator pays you by check, PayPal, Venmo or card once the court signs off.</p></div></div>
+  <section id="how">
+    <div class="head"><h2>How it <em>works.</em></h2><p>Owed points you to the form. You file it yourself, and the settlement pays you directly.</p></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>Find one that fits you</b><p>Read who qualifies. If it describes you, open it. If it does not, skip it.</p></div></div>
+      <div class="step"><span class="n">2</span><div><b>File on the official site</b><p>The button opens the settlement's own claim site. Filing is free and usually takes a few minutes.</p></div></div>
+      <div class="step"><span class="n">3</span><div><b>The administrator pays you</b><p>After the court gives final approval, the settlement administrator sends payment by check, PayPal, Venmo or card.</p></div></div>
     </div>
   </section>
 
+  <section id="legit">
+    <div class="head"><h2>Is this <em>legit?</em></h2><p>Fair question. Here is exactly what is going on, including the parts that make us look less impressive.</p></div>
+    <div class="legit">
+      <div><h4>Class action settlements are real and public.</h4><p>Courts approve them, and a neutral administrator runs the claim process. Anyone who qualifies can file. Many people never do because they never hear about the settlement.</p></div>
+      <div><h4>Every link goes to the settlement's own site.</h4><p>We show the web address before you click. You file there, not here. <b>Owed never collects your claim, your SSN or your bank details.</b></p></div>
+      <div><h4>You could find all of this yourself.</h4><p>Settlement notices are public. The $5 pays for the legwork: one current list, plain-English eligibility, and the right link for each. It does not pay for filing, which is always free.</p></div>
+      <div><h4>Payouts are not promises.</h4><p>Amounts shown are the amounts stated in each settlement notice. Final payments can be lower if many people file, and they arrive after court approval, which can take months.</p></div>
+    </div>
+    <div class="warn"><b>Only claim what you truly qualify for.</b> Claim forms are signed under penalty of perjury, and filing a false claim is fraud. If a site ever asks you to pay to file a claim, leave it.</div>
+  </section>
+
   <section id="pricing">
-    <div class="head"><span class="no">PART 04</span><h2>Compare <em>the receipts.</em></h2></div>
-    <p class="side">Settlement apps on the App Store charge up to $9.99 every week. Owed is five dollars. Once.</p>
-    <div class="receipts">
-      <div class="rc a">
-        <h6>Weekly app</h6>
-        <hr>
-        <div class="ln"><span>Week 1</span><span>$9.99</span></div>
-        <div class="ln"><span>Week 2</span><span>$9.99</span></div>
-        <div class="ln"><span>Week 3</span><span>$9.99</span></div>
-        <div class="ln"><span>Week 4</span><span>$9.99</span></div>
-        <div class="ln"><span>… × 52 weeks</span><span>…</span></div>
-        <div class="ln"><span>App download</span><span>Required</span></div>
-        <div class="ln"><span>Account</span><span>Required</span></div>
-        <hr>
-        <div class="ln tot"><span>Per year</span><span>$519.48</span></div>
+    <div class="head"><h2>Pricing.</h2><p>One price, one time. Read the free entries first and decide if the rest is worth it to you.</p></div>
+    <div class="priceGrid">
+      <div class="gets">
+        <h4>Free, no sign-up</h4>
+        <ul>
+          <li><b>The <span class="nFree">12</span> settlements closing soonest</b>, in full, with official links</li>
+          <li>Names, deadlines and listed payouts for <b>every</b> open settlement</li>
+          <li>The eligibility ticks and search</li>
+        </ul>
+        <h4>Full list, $5 one time</h4>
+        <ul>
+          <li><b>Who qualifies and the official link</b> for all <span class="nOpen">40</span> open settlements</li>
+          <li>New settlements as they are added</li>
+          <li>No subscription, no account, nothing to cancel</li>
+        </ul>
       </div>
-      <div class="rc b">
-        <span class="stamp">Paid once</span>
-        <h6>Owed</h6>
+      <div class="rc">
+        <h6>Owed full list</h6>
         <hr>
-        <div class="ln"><span>Full ledger access</span><span>$5.00</span></div>
-        <div class="ln"><span>New settlements</span><span>Included</span></div>
-        <div class="ln"><span>Subscription</span><span>$0.00</span></div>
-        <div class="ln"><span>Account</span><span>None</span></div>
+        <div class="ln"><span>Open settlements</span><span class="nOpen">40</span></div>
+        <div class="ln"><span>Eligibility details</span><span>All</span></div>
+        <div class="ln"><span>Official claim links</span><span>All</span></div>
+        <div class="ln"><span>Subscription</span><span>None</span></div>
         <hr>
-        <div class="ln tot"><span>Total</span><span>$5.00</span></div>
-        <button class="btn unlockBtn">Unlock everything</button>
+        <div class="ln tot"><span>One time</span><span>$5.00</span></div>
+        <button class="btn unlockBtn">Unlock the full list</button>
+        <p class="fine">Secure checkout by Stripe. Filing claims is always free. This pays for the directory.</p>
       </div>
     </div>
   </section>
 
   <section id="faq">
     <div class="faq">
-      <div class="left"><div class="head" style="border:0;padding:0"><span class="no">PART 05</span><h2>Straight <em>answers.</em></h2></div></div>
+      <h2>Common <em>questions.</em></h2>
       <div>
-        <details open><summary><i>Q.01</i>Is this real money?</summary><p>Yes. When a company settles a class action lawsuit, a court-approved fund pays the people affected. You file on the official settlement website and the administrator pays you after final approval.</p></details>
-        <details><summary><i>Q.02</i>How long until I get paid?</summary><p>It varies by settlement. Payments go out after the court gives final approval and any appeals end, which can take months. Each official site lists its schedule.</p></details>
-        <details><summary><i>Q.03</i>What does "no receipt" mean?</summary><p>The claim form does not ask for proof of purchase. You still have to truthfully confirm that you qualify.</p></details>
-        <details><summary><i>Q.04</i>Do you take a cut of my payout?</summary><p>No. We never touch your money. The administrator pays you directly.</p></details>
-        <details><summary><i>Q.05</i>Where does the ledger come from?</summary><p>Public, court-approved settlement notices. Payouts are the amounts stated in each notice and can change with how many people file.</p></details>
+        <details open><summary>Why charge for public information?</summary><p>Because finding, reading and updating it takes time. You are paying for a current list in plain English with the right link for each settlement. If you would rather search court notices yourself, you can, and it costs nothing.</p></details>
+        <details><summary>Do you take a cut of my payout?</summary><p>No. We never see or touch your money. The settlement administrator pays you directly.</p></details>
+        <details><summary>How long until a settlement pays?</summary><p>It varies. Payments go out after the court gives final approval and any appeals end, which can take months. Each official site lists its own schedule.</p></details>
+        <details><summary>What does "no receipt" mean?</summary><p>The claim form does not ask for proof of purchase. You still have to truthfully confirm that you qualify.</p></details>
+        <details><summary>Who runs Owed?</summary><p>Owed is an independent project. It is not affiliated with any law firm, settlement administrator or company named in the list.</p></details>
+        <details><summary>Where does the list come from?</summary><p>Public, court-approved settlement notices. The date of the last update is shown on the list.</p></details>
       </div>
     </div>
   </section>
-</div>
 
-<div class="final">
-  <div class="dollar">$</div>
-  <div class="wrap">
-    <div class="big">Don't leave it<br><em>on the table.</em></div>
-    <div class="cta" style="margin-top:30px">
-      <a class="btn" href="#match">Check what I'm owed →</a>
-      <button class="btn line" id="share">Send to a friend</button>
-    </div>
+  <div class="close">
+    <div class="t">Start with the free entries. See if one fits you.</div>
+    <div class="cta" style="margin:0"><a class="btn" href="#browse">Browse open settlements</a><button class="btn line" id="share">Share this list</button></div>
   </div>
 </div>
-<footer><div class="wrap">Owed lists public settlement information and is not legal advice or a law firm.</div></footer>
 
-<div class="sticky" id="sticky"><span><b id="lockN">0</b> settlements still redacted</span><button class="btn sm unlockBtn">Unlock all · $5</button></div>
+<footer><div class="wrap">
+  <p>Owed is an independent directory of publicly available class action settlement information. It is not a law firm, does not provide legal advice and does not file claims on anyone's behalf.</p>
+  <p>Owed is not affiliated with, endorsed by or sponsored by any company, court or settlement administrator named on this site. Payout amounts are those stated in each settlement notice and are not guaranteed.</p>
+</div></footer>
 
 <div class="modal" id="pay">
   <div class="rc">
-    <h6>Unlock the ledger</h6>
+    <h6>Owed full list</h6>
     <hr>
-    <div class="ln"><span>Open settlements</span><span id="mN">0</span></div>
-    <div class="ln"><span>Who qualifies</span><span>Shown</span></div>
-    <div class="ln"><span>Official claim links</span><span>Shown</span></div>
-    <div class="ln"><span>New settlements</span><span>Included</span></div>
+    <div class="ln"><span>Open settlements</span><span class="nOpen">40</span></div>
+    <div class="ln"><span>Eligibility details</span><span>All</span></div>
+    <div class="ln"><span>Official claim links</span><span>All</span></div>
+    <div class="ln"><span>Subscription</span><span>None</span></div>
     <hr>
     <div class="ln tot"><span>One time</span><span>$5.00</span></div>
-    <a class="btn buy" href="#">Unlock now</a>
-    <button class="linkbtn" id="closePay">Not now</button>
+    <a class="btn buy" href="#">Continue to secure checkout</a>
+    <p class="fine">Filing claims is always free. This pays for the directory, on this device.</p>
+    <button class="linkbtn" id="closePay">Keep browsing the free entries</button>
   </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -487,6 +465,7 @@ const $ = id => document.getElementById(id);
 const today = new Date(); today.setHours(0, 0, 0, 0);
 const daysLeft = d => Math.round((new Date(d + 'T00:00:00') - today) / 864e5);
 const maxPay = s => { const m = s.replace(/,/g, '').match(/\d+(\.\d+)?/g); return m ? Math.max(...m.map(Number)) : 0; };
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const open = DATA.filter(s => daysLeft(s.deadline) >= 0);
 const bySoon = [...open].sort((a, b) => daysLeft(a.deadline) - daysLeft(b.deadline));
 const freeSet = new Set(bySoon.slice(0, FREE_VISIBLE).map(s => s.name));
@@ -494,48 +473,42 @@ const unlocked = () => localStorage.getItem('owed_unlocked') === '1';
 const picked = new Set();
 let cat = 'All';
 
-function toast(t){ const e = $('toast'); e.textContent = t; e.classList.add('show'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('show'), 1900); }
+function toast(t){ const e = $('toast'); e.textContent = t; e.classList.add('show'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('show'), 2000); }
 function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 const showPay = () => $('pay').classList.add('show');
-function words(n){
-  const a = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
-  const b = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
-  const h = x => (x >= 100 ? a[Math.floor(x / 100)] + ' hundred ' : '') + (x % 100 < 20 ? a[x % 100] : b[Math.floor(x % 100 / 10)] + (x % 10 ? '-' + a[x % 10] : ''));
-  n = Math.floor(n); if (!n) return 'zero';
-  return ((n >= 1000 ? h(Math.floor(n / 1000)).trim() + ' thousand ' : '') + h(n % 1000)).trim();
-}
+const dayWord = d => d === 0 ? 'last day' : d === 1 ? 'day left' : 'days left';
 
-/* ---- ledger ---- */
+/* ---- list ---- */
 function draw(){
   const q = $('q').value.trim().toLowerCase(), sort = $('sort').value;
   let rows = open.filter(s =>
-    (cat === 'All' || (cat === 'No receipt' ? s.proof === 'n' : cat === 'My matches' ? picked.has(s.key) : s.cat === cat)) &&
+    (cat === 'All' || (cat === 'No receipt' ? s.proof === 'n' : cat === 'My matches' ? picked.has(s.key) : cat === 'Free entries' ? freeSet.has(s.name) : s.cat === cat)) &&
     (!q || (s.name + ' ' + s.who + ' ' + s.cat).toLowerCase().includes(q)));
   const base = sort === 'pay' ? (a, b) => maxPay(b.pay) - maxPay(a.pay) : sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => daysLeft(a.deadline) - daysLeft(b.deadline);
   rows.sort((a, b) => (picked.has(b.key) - picked.has(a.key)) || base(a, b));
   const list = $('list'); list.replaceChildren();
-  $('count').textContent = rows.length + ' of ' + open.length + ' entries shown';
-  if (!rows.length){ list.append(el('div', 'empty', 'No entries match. Try a shorter word or another tab.')); return; }
+  $('count').textContent = rows.length + ' of ' + open.length + ' settlements shown';
+  if (!rows.length){ list.append(el('div', 'empty', 'Nothing matches that. Try a shorter word or another tab.')); return; }
   rows.forEach((s, idx) => {
     const locked = !unlocked() && !freeSet.has(s.name), d = daysLeft(s.deadline), match = picked.has(s.key);
     const row = el('div', 'lr' + (match ? ' match' : ''));
-    const days = el('div', 'days' + (d <= 30 ? ' hot' : '')); days.append(el('b', '', d === 0 ? 'NOW' : String(d)), el('small', '', d === 0 ? 'last day' : d === 1 ? 'day left' : 'days left'));
+    const days = el('div', 'days' + (d <= 30 ? ' hot' : '')); days.append(el('b', '', d === 0 ? 'NOW' : String(d)), el('small', '', dayWord(d)));
     const nmw = el('div', 'nmw'), nm = el('div', 'nm', s.name);
-    if (match) nm.append(el('span', 'stamp', 'Match'));
+    if (match) nm.append(el('span', 'pill', 'May fit you'));
     nmw.append(nm);
-    if (locked){ const w = [88, 64, 76, 52][idx % 4]; const r1 = el('span', 'redact'), r2 = el('span', 'redact'); r1.style.width = w + '%'; r2.style.width = (w - 28) + '%'; r1.title = r2.title = 'Unlock to read who qualifies'; nmw.append(r1, r2); }
+    if (locked){ const w = [86, 62, 74, 54][idx % 4]; const r1 = el('span', 'redact'), r2 = el('span', 'redact'); r1.style.width = w + '%'; r2.style.width = (w - 26) + '%'; nmw.append(r1, r2, el('span', 'lockn', 'Eligibility and link are in the full list')); }
     else nmw.append(el('p', 'who', s.who));
     const st = el('div', 'st');
-    st.append(el('span', s.proof === 'n' ? 'ok' : s.proof === 'y' ? 'pf' : '', s.proof === 'n' ? '● No receipt' : s.proof === 'y' ? '● Proof required' : '● See notice'), el('span', '', s.cat));
+    st.append(el('span', s.proof === 'n' ? 'ok' : s.proof === 'y' ? 'pf' : '', s.proof === 'n' ? 'No receipt needed' : s.proof === 'y' ? 'Proof required' : 'See notice'), el('span', '', s.cat));
     const act = el('div', 'act');
-    if (locked){ const b = el('button', '', 'Unlock'); b.onclick = showPay; act.append(b); }
-    else { const a = el('a', '', 'Claim →'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; act.append(a); }
+    if (locked){ const b = el('button', '', 'In full list'); b.onclick = showPay; act.append(b); }
+    else { const a = el('a', '', 'Open claim site'); a.append(el('small', '', host(s.url))); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; act.append(a); }
     row.append(days, nmw, st, el('div', 'pays', s.pay), act); list.append(row);
   });
 }
 function tabs(){
   const box = $('tabs'); box.replaceChildren();
-  const names = ['All', ...(picked.size ? ['My matches'] : []), 'No receipt', ...[...new Set(open.map(s => s.cat))].sort()];
+  const names = ['All', ...(picked.size ? ['My matches'] : []), ...(unlocked() ? [] : ['Free entries']), 'No receipt', ...[...new Set(open.map(s => s.cat))].sort()];
   if (!names.includes(cat)) cat = 'All';
   for (const c of names){
     const b = el('button', 'tab' + (c === cat ? ' on' : ''), c);
@@ -545,91 +518,67 @@ function tabs(){
 }
 $('q').oninput = draw; $('sort').onchange = draw;
 
-/* ---- eligibility form ---- */
+/* ---- narrow it down ---- */
 for (const [key, text] of QUIZ){
   if (!open.some(s => s.key === key)) continue;
-  const b = el('button', 'q'); b.append(el('span', 'bx'), el('span', '', text));
+  const b = el('button', 'q'); b.dataset.k = key; b.append(el('span', 'bx'), el('span', '', text));
   b.onclick = () => { picked.has(key) ? picked.delete(key) : picked.add(key); b.classList.toggle('on'); verdict(); };
   $('qs').append(b);
 }
 function verdict(){
-  const hits = open.filter(s => picked.has(s.key)), top = Math.max(0, ...hits.map(s => maxPay(s.pay)));
-  const st = $('vStamp');
-  if (!picked.size){ st.textContent = 'Pending'; st.classList.add('idle'); $('vText').textContent = 'Tick any line and your matches show up here.'; $('vBtn').style.display = 'none'; }
-  else {
-    st.textContent = hits.length + (hits.length === 1 ? ' match' : ' matches'); st.classList.remove('idle');
-    $('vText').textContent = top ? 'The largest lists a payout of up to $' + top.toLocaleString() + '. Read who qualifies before you file.' : 'Read who qualifies on each before you file.';
-    $('vBtn').style.display = '';
-  }
+  const hits = open.filter(s => picked.has(s.key));
+  $('vText').innerHTML = picked.size ? '<b>' + hits.length + ' settlement' + (hits.length === 1 ? '' : 's') + '</b> may fit you. Read who qualifies on each before you file.' : 'No boxes ticked. Showing everything.';
+  $('vClear').style.display = picked.size ? '' : 'none';
   cat = picked.size ? 'My matches' : 'All'; tabs(); draw();
 }
+$('vClear').onclick = () => { picked.clear(); document.querySelectorAll('.q.on').forEach(b => b.classList.remove('on')); verdict(); };
 
-/* ---- hero: tape, check, ticker, countdown ---- */
-const noProof = open.filter(s => s.proof === 'n').length, soon60 = open.filter(s => daysLeft(s.deadline) <= 60).length;
-const topRow = [...open].sort((a, b) => maxPay(b.pay) - maxPay(a.pay))[0], topPay = topRow ? maxPay(topRow.pay) : 0;
-const NUMS = { open: open.length, noproof: noProof, top: topPay, soon: soon60 };
-function countUp(){
-  document.querySelectorAll('[data-n]').forEach(e => {
-    const end = NUMS[e.dataset.n], pre = e.dataset.pre || '', t0 = performance.now();
-    const tick = t => { const k = Math.min(1, (t - t0) / 1000), v = Math.round(end * (1 - Math.pow(1 - k, 3))); e.textContent = pre + v.toLocaleString(); if (k < 1) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick);
-  });
-}
+/* ---- facts, example, counts ---- */
 const nice = d => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-const upd = new Date(UPDATED + 'T00:00:00'), pad = n => String(n).padStart(4, '0');
-$('fileNo').textContent = UPDATED.slice(0, 7) + '-' + pad(open.length);
-$('fileOpen').textContent = open.length + ' entries open';
-$('railText').innerHTML = 'Owed &nbsp;·&nbsp; <b>' + open.length + ' open settlements</b> &nbsp;·&nbsp; ledger updated ' + nice(upd) + ' &nbsp;·&nbsp; official claim forms only';
-$('tapeDate').textContent = 'UPDATED ' + nice(upd).toUpperCase();
-$('upd').textContent = 'Ledger updated ' + nice(upd);
-$('mN').textContent = open.length;
-if (topRow){
-  $('ckNo').textContent = 'No. ' + pad(open.length);
-  $('ckSrc').textContent = 'Court-approved settlement';
-  $('ckDate').textContent = 'Claim by ' + nice(new Date(topRow.deadline + 'T00:00:00'));
-  $('ckAmt').textContent = '$' + topPay.toLocaleString() + '.00';
-  $('ckWords').textContent = words(topPay).replace(/^./, c => c.toUpperCase()) + ' and 00/100 dollars';
-  $('ckMemo').textContent = 'Re: ' + topRow.name;
-  $('ckMicr').textContent = '⑆' + pad(open.length) + '⑆ ' + pad(noProof) + '⑈ ' + pad(soon60);
+const upd = new Date(UPDATED + 'T00:00:00'), nFree = Math.min(FREE_VISIBLE, open.length), nLocked = open.length - nFree;
+$('fOpen').textContent = open.length;
+$('fNo').textContent = open.filter(s => s.proof === 'n').length;
+$('fFree').textContent = nFree;
+$('fUpd').textContent = upd.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+$('pFree').textContent = nFree;
+document.querySelectorAll('.nOpen').forEach(e => e.textContent = open.length);
+document.querySelectorAll('.nFree').forEach(e => e.textContent = nFree);
+$('upd').textContent = 'List updated ' + nice(upd);
+const ex = bySoon[0];
+if (ex){
+  const d = daysLeft(ex.deadline), box = $('sample');
+  const dd = el('div', 'd'); dd.append(el('b', '', d === 0 ? 'NOW' : String(d)), el('small', '', dayWord(d)));
+  const b = el('div', 'b'); const r = el('div', 'r');
+  const a = el('a', 'btn sm', 'Open claim site'); a.href = ex.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+  r.append(el('span', 'pay', ex.pay), a);
+  b.append(el('h3', '', ex.name), el('p', '', ex.who), r, el('div', 'site', host(ex.url)));
+  box.append(dd, b);
 }
-const marq = open.map(s => { const sp = el('span', '', s.name); sp.prepend(''); const b = el('b', '', s.pay); sp.append(b); return sp; });
-[...marq, ...marq.map(n => n.cloneNode(true))].forEach(n => $('track').append(n));
-const next = bySoon[0];
-function tickStrip(){
-  if (!next){ $('strip').style.display = 'none'; return; }
-  const ms = new Date(next.deadline + 'T23:59:59') - new Date();
-  if (ms <= 0){ $('strip').textContent = 'CLOSING TODAY: ' + next.name; return; }
-  const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60, p = n => String(n).padStart(2, '0');
-  $('strip').innerHTML = 'NEXT TO CLOSE → ' + next.name + ' (' + next.pay + ') &nbsp; <b>' + d + 'D ' + p(h) + 'H ' + p(m) + 'M ' + p(s) + 'S</b>';
+function freebar(){
+  const fb = $('freebar'); fb.replaceChildren();
+  if (unlocked()){ fb.append(el('span', '', 'Full list unlocked on this device. Thank you.')); return; }
+  const t = el('span'); t.innerHTML = '<b>' + nFree + ' of ' + open.length + '</b> settlements are free to read in full. The other ' + nLocked + ' are in the full list ($5, one time).';
+  const b = el('button', 'btn sm', 'Unlock the full list'); b.onclick = showPay; fb.append(t, b);
 }
-tickStrip(); setInterval(tickStrip, 1000);
 
-/* ---- unlock, share, sticky ---- */
-function refreshLock(){
-  const n = unlocked() ? 0 : open.length - freeSet.size;
-  $('lockN').textContent = n;
-  if (unlocked()) document.querySelectorAll('.unlockBtn').forEach(b => { b.textContent = 'Unlocked ✓'; b.disabled = true; });
-  return n;
-}
+/* ---- unlock, share ---- */
+function refreshLock(){ if (unlocked()) document.querySelectorAll('.unlockBtn').forEach(b => { b.textContent = 'Unlocked ✓'; b.disabled = true; }); }
 document.querySelectorAll('.unlockBtn').forEach(b => b.onclick = showPay);
 $('closePay').onclick = () => $('pay').classList.remove('show');
 $('pay').onclick = e => { if (e.target === $('pay')) $('pay').classList.remove('show'); };
 document.querySelectorAll('.buy').forEach(b => {
   if (PAYMENT_LINK) b.href = PAYMENT_LINK;
-  else b.onclick = e => { e.preventDefault(); toast('Checkout opens soon'); };
+  else b.onclick = e => { e.preventDefault(); toast('Checkout is being set up. The free entries are open now.'); };
 });
 if (new URLSearchParams(location.search).get('unlock') === 'thanks'){
-  localStorage.setItem('owed_unlocked', '1'); history.replaceState(null, '', location.pathname); setTimeout(() => toast('Ledger unlocked'), 400);
+  localStorage.setItem('owed_unlocked', '1'); history.replaceState(null, '', location.pathname); setTimeout(() => toast('Full list unlocked. Thank you.'), 400);
 }
 $('share').onclick = async () => {
-  const data = { title: 'Owed', text: 'Companies settled and you might be owed money. Check in a minute:', url: location.origin + location.pathname };
+  const data = { title: 'Owed', text: 'A list of open class action settlements with who qualifies and the official claim links:', url: location.origin + location.pathname };
   try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); toast('Link copied'); } } catch {}
 };
-window.addEventListener('scroll', () => {
-  $('sticky').classList.toggle('show', refreshLock() > 0 && scrollY > 800 && !$('pay').classList.contains('show'));
-}, { passive: true });
 
-refreshLock(); tabs(); draw(); countUp();
+refreshLock(); freebar(); tabs(); draw();
 </script>
 </body>
 </html>
