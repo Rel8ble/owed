@@ -7,7 +7,30 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
 </tbody></table></div>`;
   const soon = open.filter(r => r[3] < '2027-02-01');
   const noProof = soon.filter(r => r[4] === 'n');
+  const easy = open.filter(r => r[4] === 'n');
+  const embed = `<iframe src="${BASE}widget/" title="Class action settlement deadlines" width="100%" height="430" style="border:1px solid #ccc;max-width:480px" loading="lazy"></iframe>`;
   const list = [{
+    slug: 'settlements-no-proof-required',
+    title: 'Class action settlements with no proof required',
+    desc: `${easy.length} open class action settlements where the basic claim does not ask for a receipt, with deadlines and listed payouts.`,
+    body: `<p>These ${easy.length} open settlements do not ask for a receipt or other paperwork for the basic claim. Open a linked name to see who qualifies and the official site.</p>
+${table(easy)}
+<h2>What "no proof" does and does not mean</h2>
+<ul><li><b>You still have to qualify.</b> Claim forms are signed under penalty of perjury, and administrators do check claims. If it does not describe you, skip it.</li><li><b>You may still need your notice.</b> Data breach claims often ask for the ID or PIN from the letter or email you were sent.</li><li><b>The top figure often does need paperwork.</b> Where a payout says "up to", the highest amounts are usually for losses you can document. The no-paperwork payment is smaller.</li><li><b>Filing is free.</b> Never pay anyone to send in a claim.</li></ul>
+<h2>Keep these after you file</h2>
+<ul><li>The confirmation number or a screenshot of the last page.</li><li>The official web address, so you can check for payment dates.</li><li>Any notice you were sent.</li></ul>`
+  }, {
+    slug: 'embed-settlement-deadlines',
+    title: 'Free settlement deadline widget for your blog or site',
+    desc: 'Paste one line of code to show the next class action settlement deadlines on your site. Free, and it updates itself.',
+    body: `<p>Write about saving money, consumer rights or data breaches? You can show the next settlement deadlines on your page. It is free, needs no account, and updates when our list does.</p>
+<h2>Preview</h2>
+${embed.replace(' loading="lazy"', '')}
+<h2>Copy this code</h2>
+<textarea readonly rows="5" aria-label="Embed code" onclick="this.select()" style="width:100%;font:14px/1.5 Consolas,monospace;padding:12px;border:1px solid #11111030;background:#fffdf6">${esc(embed)}</textarea>
+<h2>Good to know</h2>
+<ul><li>In WordPress, add a Custom HTML block and paste it there.</li><li>Closed settlements drop off the widget on their own.</li><li>The widget itself sets no cookies and has no ads or trackers.</li><li>Names link to pages on Owed, which is where readers find who qualifies and the official site. Some entries are part of our $5 full list.</li></ul>`
+  }, {
     slug: 'settlement-deadlines-january-2027',
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
@@ -44,6 +67,8 @@ ${table(soon)}
 <title>${esc(g.title)}</title>
 <meta name="description" content="${esc(g.desc)}">
 <link rel="canonical" href="${BASE}${g.slug}/">
+<meta property="og:image" content="${BASE}og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="${esc(g.title)}">
 <meta property="og:description" content="${esc(g.desc)}">
 <meta property="og:url" content="${BASE}${g.slug}/">

@@ -8,15 +8,17 @@ const UPDATED = html.match(/const UPDATED = "([^"]+)"/)[1];
 
 // Extra facts, only where checked against news coverage or the settlement site
 const NOTES = {
-  'iPhone Siri and Apple Intelligence': 'The listed payment is $25 per eligible device. It can rise to as much as $95 depending on how many people file.',
+  'iPhone Siri and Apple Intelligence': 'The listed payment is $25 per eligible device. It can rise to as much as $95, or come in lower, depending on how many people file. The form asks for your serial number, or the email and phone number on your Apple Account. Mailed forms must be postmarked by December 21, 2026.',
   'Equifax Credit Score Error': 'The $95 to $280 range is an estimate and depends on how many people file. Filing online asks for the claim ID and PIN from your notice. This is separate from the older Equifax data breach settlement.',
   'ARcare Data Breach': 'You choose one: an estimated $100 cash payment with no documents, or up to $5,000 for losses you can document. The final cash amount depends on how many people file. Filing online asks for the claim ID and PIN from your notice.',
   'DaVita Data Breach': 'The cash payment is estimated at $50 and can go up or down. Up to $2,500 is for losses you can document. Filing online asks for the ID and PIN from your notice.',
   'Medstreaming (Picis) Data Breach': 'You choose one: $20 with no documents, or up to $2,500 for losses you can document. Filing online asks for the Notice ID and PIN on your postcard.',
   'Columbia University Data Breach': 'The $8,500 top figure is for losses you can document. You can pick a cash payment instead, and its size depends on what is left in the fund.',
+  'Bigfork Valley Hospital Data Breach': 'The $2,500 top figure is for losses you can document. Without documents you can only claim lost time, at $20 an hour up to $80.',
+  'Yuma Regional Medical Center Data Breach': 'The $4,000 top figure is for losses you can document. There is also a share of the fund that needs no documents, and its size depends on how many people file.',
   'DoorDash Delivery Workers (NYC)': 'You do not file a claim for this one. Workers who were underpaid were emailed their amount on October 29, 2026. Choose how you want to be paid on the official site by the date shown, or a check is mailed to your last known address. Source: NYC Department of Consumer and Worker Protection.',
   'Spokeo Name Search': 'Expected payments differ by state. The official site lists Alabama $123 to $184, California $135 to $202, Illinois $37 to $56, Indiana and Louisiana $8 to $12, Nevada $10 to $14, Ohio $499 to $748, South Dakota $17 to $26 and Washington $22 to $33.',
-  'Ford Transit Trail': 'The $6,000 is per eligible vehicle, and you need paperwork showing you bought or leased it.',
+  'Ford Transit Trail': 'The $6,000 is per eligible vehicle, and you need paperwork showing you bought or leased it. Vehicles used commercially are not covered.',
   'Doctors Imaging Group Data Breach': 'The top figure is for documented losses, so keep receipts or statements. The claim form asks for the ID and PIN printed on your notice.',
   'Academy Mortgage Data Breach': 'The top figure is for documented losses, so keep receipts or statements. The claim form asks for the ID printed on your notice.'
 };
@@ -46,6 +48,8 @@ const page = ({ r, slug: s }) => {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${BASE}${s}/">
+<meta property="og:image" content="${BASE}og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${BASE}${s}/">
@@ -128,6 +132,9 @@ fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), `<?xml version="1.0" encod
 ${urls.map(u => `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
 </urlset>
 `);
+// Small iframe other sites can embed: the next deadlines, always current
+fs.mkdirSync(path.join(__dirname, 'widget'), { recursive: true });
+fs.writeFileSync(path.join(__dirname, 'widget', 'index.html'), require('./widget.js')({ rows: open.map(r => [r[0], r[2], r[3], href(r)]), BASE }));
 // Crawlable links on the home page
 const links = `<!--guides--><div aria-label="Settlement guides" role="navigation" style="max-width:1140px;margin:0 auto;padding:28px;font-size:.9rem;line-height:1.9"><b>Closing soon:</b> ${pages.map(p => `<a href="${p.slug}/">${esc(p.r[0])}</a>`).join(' · ')}<br><b>Guides:</b> ${guides.map(g => `<a href="${g.slug}/">${esc(g.title)}</a>`).join(' · ')}</div><!--/guides-->`;
 let out = html.includes('<!--guides-->') ? html.replace(/<!--guides-->[\s\S]*?<!--\/guides-->/, () => links) : html.replace('<footer', () => links + '\n<footer');
