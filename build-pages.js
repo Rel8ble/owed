@@ -9,6 +9,13 @@ const UPDATED = html.match(/const UPDATED = "([^"]+)"/)[1];
 // Extra facts, only where checked against news coverage or the settlement site
 const NOTES = {
   'iPhone Siri and Apple Intelligence': 'The listed payment is $25 per eligible device. It can rise to as much as $95 depending on how many people file.',
+  'Equifax Credit Score Error': 'The $95 to $280 range is an estimate and depends on how many people file. Filing online asks for the claim ID and PIN from your notice. This is separate from the older Equifax data breach settlement.',
+  'ARcare Data Breach': 'You choose one: an estimated $100 cash payment with no documents, or up to $5,000 for losses you can document. The final cash amount depends on how many people file. Filing online asks for the claim ID and PIN from your notice.',
+  'DaVita Data Breach': 'The cash payment is estimated at $50 and can go up or down. Up to $2,500 is for losses you can document. Filing online asks for the ID and PIN from your notice.',
+  'Medstreaming (Picis) Data Breach': 'You choose one: $20 with no documents, or up to $2,500 for losses you can document. Filing online asks for the Notice ID and PIN on your postcard.',
+  'Columbia University Data Breach': 'The $8,500 top figure is for losses you can document. You can pick a cash payment instead, and its size depends on what is left in the fund.',
+  'DoorDash Delivery Workers (NYC)': 'You do not file a claim for this one. Workers who were underpaid were emailed their amount on October 29, 2026. Choose how you want to be paid on the official site by the date shown, or a check is mailed to your last known address. Source: NYC Department of Consumer and Worker Protection.',
+  'Spokeo Name Search': 'Expected payments differ by state. The official site lists Alabama $123 to $184, California $135 to $202, Illinois $37 to $56, Indiana and Louisiana $8 to $12, Nevada $10 to $14, Ohio $499 to $748, South Dakota $17 to $26 and Washington $22 to $33.',
   'Ford Transit Trail': 'The $6,000 is per eligible vehicle, and you need paperwork showing you bought or leased it.',
   'Doctors Imaging Group Data Breach': 'The top figure is for documented losses, so keep receipts or statements. The claim form asks for the ID and PIN printed on your notice.',
   'Academy Mortgage Data Breach': 'The top figure is for documented losses, so keep receipts or statements. The claim form asks for the ID printed on your notice.'
@@ -19,11 +26,15 @@ const nice = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month
 const proof = { y: 'Yes, expect to show a receipt, record or other paperwork.', n: 'No receipt needed for the basic claim.', '-': 'Not stated. Check the official site.' };
 
 const free = DATA.filter(r => r[3] >= UPDATED).sort((a, b) => a[3] < b[3] ? -1 : a[3] > b[3] ? 1 : 0).slice(0, FREE);
-const pages = free.map(r => ({ r, slug: slug(r[0]) }));
+// A page that was published once stays published, so search links never go stale
+const pages = DATA.filter(r => r[3] >= UPDATED && (free.includes(r) || fs.existsSync(path.join(__dirname, slug(r[0])))))
+  .sort((a, b) => a[3] < b[3] ? -1 : a[3] > b[3] ? 1 : 0).map(r => ({ r, slug: slug(r[0]) }));
+const AUTO = new Set(['DoorDash Delivery Workers (NYC)']);   // paid without a claim form
 
 const page = ({ r, slug: s }) => {
   const [name, who, pay, dl, pr, url] = r, host = new URL(url).hostname.replace(/^www\./, '');
-  const title = `${name} settlement: who qualifies and how to claim by ${nice(dl)}`;
+  const auto = AUTO.has(name);
+  const title = auto ? `${name} settlement: how you get paid, choose by ${nice(dl)}` : `${name} settlement: who qualifies and how to claim by ${nice(dl)}`;
   const desc = `${who}. Listed payout: ${pay}. Claim deadline: ${nice(dl)}. Official claim site and what you need.`;
   const payLine = pay === 'Varies' ? 'Varies by claim' : pay;
   const others = pages.filter(p => p.slug !== s).slice(0, 5);
@@ -58,21 +69,22 @@ li{margin:6px 0}footer{font-size:.86rem;color:#4f4c45;padding-top:26px;padding-b
 <header><a href="../">Owed</a></header>
 <main>
 <h1>${esc(name)} settlement</h1>
-<p>${esc(who)}? You may be able to file a claim until <b>${nice(dl)}</b>.</p>
+<p>${auto ? `You do not need to file a claim. Choose how you get paid by <b>${nice(dl)}</b>.` : `You may be able to file a claim until <b>${nice(dl)}</b> if this describes you: ${esc(who)}.`}</p>
 <dl>
 <div><dt>Who qualifies</dt><dd>${esc(who)}</dd></div>
 <div><dt>Listed payout</dt><dd>${esc(payLine)}</dd></div>
-<div><dt>Claim deadline</dt><dd id="dl" data-d="${dl}">${nice(dl)}</dd></div>
-<div><dt>Proof needed</dt><dd>${proof[pr]}</dd></div>
+<div><dt>${auto ? 'Payment choice deadline' : 'Claim deadline'}</dt><dd id="dl" data-d="${dl}">${nice(dl)}</dd></div>
+<div><dt>Proof needed</dt><dd>${auto ? 'No claim form needed.' : proof[pr]}</dd></div>
 <div><dt>Official site</dt><dd><a href="${esc(url)}" rel="noopener">${esc(host)}</a></dd></div>
 </dl>
-${NOTES[name] ? `<p>${esc(NOTES[name])}</p>\n` : ''}<p><a class="btn" href="${esc(url)}" rel="noopener">Go to the official claim site</a></p>
-<h2>How to file</h2>
+${NOTES[name] ? `<p>${esc(NOTES[name])}</p>\n` : ''}<p><a class="btn" href="${esc(url)}" rel="noopener">Go to the official ${auto ? 'settlement' : 'claim'} site</a></p>
+<p><a href="../deadlines.ics">Add settlement deadlines to your calendar</a> (free)</p>
+${auto ? '<h2>How to get paid</h2>\n<ol>\n<li>Open the official site above and check the amount you were emailed.</li>\n<li>Pick your payment method there.</li>\n<li>Or do nothing, and a check is mailed to your last known address.</li>\n</ol>' : `<h2>How to file</h2>
 <ol>
 <li>Open the official site above and read who is covered.</li>
 <li>Fill in the claim form there. Filing is free.</li>
 <li>Save your confirmation number and watch the site for payment dates.</li>
-</ol>
+</ol>`}
 <p>Only file if you truly qualify. Payment amounts and dates depend on the court and on how many people file.</p>
 <div class="box">
 <h2 style="margin-top:0">You may qualify for others</h2>
@@ -98,14 +110,26 @@ for (const p of pages) {
   fs.mkdirSync(path.join(__dirname, p.slug), { recursive: true });
   fs.writeFileSync(path.join(__dirname, p.slug, 'index.html'), page(p));
 }
-const urls = [BASE, ...pages.map(p => BASE + p.slug + '/')];
+// Guides and the calendar feed
+const open = DATA.filter(r => r[3] >= UPDATED).sort((a, b) => a[3] < b[3] ? -1 : a[3] > b[3] ? 1 : 0);
+const guides = require('./guides.js')({ open, pages, slug, esc, nice, UPDATED, BASE, FREE });
+for (const g of guides) { fs.mkdirSync(path.join(__dirname, g.slug), { recursive: true }); fs.writeFileSync(path.join(__dirname, g.slug, 'index.html'), g.html); }
+const ice = s => s.replace(/[\;,]/g, m => '\\' + m);
+const fold = l => { const out = []; while (l.length > 70) { out.push(l.slice(0, 70)); l = ' ' + l.slice(70); } return [...out, l].join('\r\n'); };
+const day = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+const href = r => { const p = pages.find(p => p.r === r); return p ? BASE + p.slug + '/' : BASE; };
+fs.writeFileSync(path.join(__dirname, 'deadlines.ics'), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Owed//Settlement deadlines//EN', 'X-WR-CALNAME:Settlement deadlines (Owed)', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D',
+  ...open.flatMap(r => ['BEGIN:VEVENT', 'UID:' + slug(r[0]) + '@rel8ble.github.io', 'DTSTAMP:' + day(UPDATED, 0) + 'T120000Z', 'DTSTART;VALUE=DATE:' + day(r[3], 0), 'DTEND;VALUE=DATE:' + day(r[3], 1),
+    'SUMMARY:' + ice('Deadline: ' + r[0] + ' settlement'), 'DESCRIPTION:' + ice('Listed payout: ' + r[2] + '. Only file if you truly qualify. Filing is free on the official site. ' + href(r)), 'URL:' + href(r),
+    'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Settlement deadline in 3 days', 'TRIGGER:-P3D', 'END:VALARM', 'END:VEVENT']), 'END:VCALENDAR', ''].map(fold).join('\r\n'));
+const urls = [BASE, ...guides.map(g => BASE + g.slug + '/'), ...pages.map(p => BASE + p.slug + '/')];
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 // Crawlable links on the home page
-const links = `<!--guides--><div aria-label="Settlement guides" role="navigation" style="max-width:1140px;margin:0 auto;padding:28px;font-size:.9rem;line-height:1.9"><b>Closing soon:</b> ${pages.map(p => `<a href="${p.slug}/">${esc(p.r[0])}</a>`).join(' · ')}</div><!--/guides-->`;
+const links = `<!--guides--><div aria-label="Settlement guides" role="navigation" style="max-width:1140px;margin:0 auto;padding:28px;font-size:.9rem;line-height:1.9"><b>Closing soon:</b> ${pages.map(p => `<a href="${p.slug}/">${esc(p.r[0])}</a>`).join(' · ')}<br><b>Guides:</b> ${guides.map(g => `<a href="${g.slug}/">${esc(g.title)}</a>`).join(' · ')}</div><!--/guides-->`;
 let out = html.includes('<!--guides-->') ? html.replace(/<!--guides-->[\s\S]*?<!--\/guides-->/, () => links) : html.replace('<footer', () => links + '\n<footer');
 if (!out.includes('rel="canonical"')) out = out.replace('<meta name="theme-color"', `<link rel="canonical" href="${BASE}">\n<meta name="theme-color"`);
 out = out.replace(/Free to browse\./g, 'The 12 closing soonest are free to read.');

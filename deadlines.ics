@@ -1,0 +1,724 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Owed//Settlement deadlines//EN
+X-WR-CALNAME:Settlement deadlines (Owed)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iphone-siri-and-apple-intelligence-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: iPhone Siri and Apple Intelligence settlement
+DESCRIPTION:Listed payout: Up to $95. Only file if you truly qualify. 
+ Filing is free on the official site. https://rel8ble.github.io/owed/i
+ phone-siri-and-apple-intelligence-settlement/
+URL:https://rel8ble.github.io/owed/iphone-siri-and-apple-intelligence-
+ settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:equifax-credit-score-error-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Equifax Credit Score Error settlement
+DESCRIPTION:Listed payout: $95 to $280 (estimate). Only file if you tr
+ uly qualify. Filing is free on the official site. https://rel8ble.git
+ hub.io/owed/equifax-credit-score-error-settlement/
+URL:https://rel8ble.github.io/owed/equifax-credit-score-error-settleme
+ nt/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arcare-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: ARcare Data Breach settlement
+DESCRIPTION:Listed payout: $100 (estimate) to $5\,000. Only file if yo
+ u truly qualify. Filing is free on the official site. https://rel8ble
+ .github.io/owed/arcare-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/arcare-data-breach-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ford-transit-trail-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Ford Transit Trail settlement
+DESCRIPTION:Listed payout: $6\,000. Only file if you truly qualify. Fi
+ ling is free on the official site. https://rel8ble.github.io/owed/for
+ d-transit-trail-settlement/
+URL:https://rel8ble.github.io/owed/ford-transit-trail-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:davita-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: DaVita Data Breach settlement
+DESCRIPTION:Listed payout: $50 (estimate) to $2\,500. Only file if you
+  truly qualify. Filing is free on the official site. https://rel8ble.
+ github.io/owed/davita-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/davita-data-breach-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:medstreaming-picis-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Medstreaming (Picis) Data Breach settlement
+DESCRIPTION:Listed payout: $20 to $2\,500. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/medstreaming-picis-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/medstreaming-picis-data-breach-sett
+ lement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-university-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: Columbia University Data Breach settlement
+DESCRIPTION:Listed payout: Up to $8\,500. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/columbia-university-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/columbia-university-data-breach-set
+ tlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doctors-imaging-group-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Deadline: Doctors Imaging Group Data Breach settlement
+DESCRIPTION:Listed payout: Up to $2\,500. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/doctors-imaging-group-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/doctors-imaging-group-data-breach-s
+ ettlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:academy-mortgage-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Deadline: Academy Mortgage Data Breach settlement
+DESCRIPTION:Listed payout: Up to $3\,000+. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/academy-mortgage-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/academy-mortgage-data-breach-settle
+ ment/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doordash-delivery-workers-nyc-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Deadline: DoorDash Delivery Workers (NYC) settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/door
+ dash-delivery-workers-nyc-settlement/
+URL:https://rel8ble.github.io/owed/doordash-delivery-workers-nyc-settl
+ ement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lakeside-pediatric-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Deadline: Lakeside Pediatric Data Breach settlement
+DESCRIPTION:Listed payout: Up to $2\,500. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/lakeside-pediatric-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/lakeside-pediatric-data-breach-sett
+ lement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:allstate-structural-damage-arizona-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Allstate Structural Damage (Arizona) settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/alls
+ tate-structural-damage-arizona-settlement/
+URL:https://rel8ble.github.io/owed/allstate-structural-damage-arizona-
+ settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:realpage-rent-price-fixing-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: RealPage Rent Price-Fixing settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/real
+ page-rent-price-fixing-settlement/
+URL:https://rel8ble.github.io/owed/realpage-rent-price-fixing-settleme
+ nt/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dothouse-health-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: DotHouse Health Data Breach settlement
+DESCRIPTION:Listed payout: $40 to $2\,000. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/dothouse-health-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/dothouse-health-data-breach-settlem
+ ent/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bigfork-valley-hospital-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Bigfork Valley Hospital Data Breach settlement
+DESCRIPTION:Listed payout: Up to $2\,500. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/bigfork-valley-hospital-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/bigfork-valley-hospital-data-breach
+ -settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yuma-regional-medical-center-data-breach-settlement@rel8ble.github
+ .io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Yuma Regional Medical Center Data Breach settlement
+DESCRIPTION:Listed payout: Up to $4\,000. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/yuma-regional-medical-center-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/yuma-regional-medical-center-data-b
+ reach-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spokeo-name-search-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Spokeo Name Search settlement
+DESCRIPTION:Listed payout: $8 to $748 by state. Only file if you truly
+  qualify. Filing is free on the official site. https://rel8ble.github
+ .io/owed/spokeo-name-search-settlement/
+URL:https://rel8ble.github.io/owed/spokeo-name-search-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:johnson-controls-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Johnson Controls Data Breach settlement
+DESCRIPTION:Listed payout: $50 to $5\,000. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:quatrro-business-support-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deadline: Quatrro Business Support Data Breach settlement
+DESCRIPTION:Listed payout: Up to $3\,000. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:winix-air-purifiers-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: Winix Air Purifiers settlement
+DESCRIPTION:Listed payout: Up to $12. Only file if you truly qualify. 
+ Filing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gunton-corporation-unwanted-calls-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Deadline: Gunton Corporation Unwanted Calls settlement
+DESCRIPTION:Listed payout: $35. Only file if you truly qualify. Filing
+  is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:progressive-total-loss-colorado-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Progressive Total Loss (Colorado) settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaa-tennis-prize-money-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Deadline: NCAA Tennis Prize Money settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bigelow-tea-california-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Deadline: Bigelow Tea (California) settlement
+DESCRIPTION:Listed payout: Up to $20. Only file if you truly qualify. 
+ Filing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-philly-pops-canceled-shows-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Deadline: The Philly Pops Canceled Shows settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:non-bank-atm-surcharges-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Deadline: Non-Bank ATM Surcharges settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-coffee-bean-and-tea-leaf-data-breach-settlement@rel8ble.github
+ .io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Deadline: The Coffee Bean & Tea Leaf Data Breach settlement
+DESCRIPTION:Listed payout: $25 to $5\,075. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adams-toyota-enviroguard-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Deadline: Adams Toyota EnviroGuard settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:heritage-holdings-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Deadline: Heritage Holdings Data Breach settlement
+DESCRIPTION:Listed payout: $45 to $5\,000. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:buyalerts-unwanted-texts-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Deadline: BuyAlerts Unwanted Texts settlement
+DESCRIPTION:Listed payout: Up to $42.16. Only file if you truly qualif
+ y. Filing is free on the official site. https://rel8ble.github.io/owe
+ d/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vanilla-prepaid-gift-cards-california-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Deadline: Vanilla Prepaid Gift Cards (California) settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:la-county-men-s-central-jail-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Deadline: LA County Men's Central Jail settlement
+DESCRIPTION:Listed payout: $5\,000+. Only file if you truly qualify. F
+ iling is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:colibri-group-data-privacy-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Colibri Group Data Privacy settlement
+DESCRIPTION:Listed payout: $51 to $102. Only file if you truly qualify
+ . Filing is free on the official site. https://rel8ble.github.io/owed
+ /
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tenet-healthcare-data-privacy-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Tenet Healthcare Data Privacy settlement
+DESCRIPTION:Listed payout: $16. Only file if you truly qualify. Filing
+  is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meridian-security-insurance-texas-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Deadline: Meridian Security Insurance (Texas) settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:merrill-lynch-retirement-accounts-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: Merrill Lynch Retirement Accounts settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hyundai-and-kia-vehicle-theft-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Hyundai and Kia Vehicle Theft settlement
+DESCRIPTION:Listed payout: $375 to $4\,500. Only file if you truly qua
+ lify. Filing is free on the official site. https://rel8ble.github.io/
+ owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hyundai-and-kia-airbag-control-units-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Deadline: Hyundai and Kia Airbag Control Units settlement
+DESCRIPTION:Listed payout: Up to $150 to $350+. Only file if you truly
+  qualify. Filing is free on the official site. https://rel8ble.github
+ .io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:natera-prenatal-and-carrier-testing-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Deadline: Natera Prenatal and Carrier Testing settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chi-chi-s-margarita-malt-beverages-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Deadline: Chi-Chi's Margarita Malt Beverages settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:family-dollar-listed-prices-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Family Dollar Listed Prices settlement
+DESCRIPTION:Listed payout: $5 gift card. Only file if you truly qualif
+ y. Filing is free on the official site. https://rel8ble.github.io/owe
+ d/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:providence-homeowners-association-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Deadline: Providence Homeowners Association settlement
+DESCRIPTION:Listed payout: $2\,024. Only file if you truly qualify. Fi
+ ling is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:breckenridge-duloxetine-refund-program-settlement@rel8ble.github.i
+ o
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Deadline: Breckenridge Duloxetine Refund Program settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toyota-and-lexus-hybrid-connectors-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Deadline: Toyota and Lexus Hybrid Connectors settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toyota-airbag-control-units-settlement@rel8ble.github.io
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281212
+SUMMARY:Deadline: Toyota Airbag Control Units settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+// Longer guides for Owed. Used by build-pages.js.
+module.exports = ({ open, pages, slug, esc, nice, UPDATED, BASE, FREE }) => {
+  const link = r => { const p = pages.find(p => p.r === r); return p ? `<a href="../${p.slug}/">${esc(r[0])}</a>` : esc(r[0]); };
+  const proof = { y: 'Yes', n: 'Not for the basic claim', '-': 'See official site' };
+  const table = rows => `<div class="t"><table><thead><tr><th>Deadline</th><th>Settlement</th><th>Listed payout</th><th>Proof</th></tr></thead><tbody>
+${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] === 'Varies' ? 'Varies by claim' : r[2])}</td><td>${proof[r[4]]}</td></tr>`).join('\n')}
+</tbody></table></div>`;
+  const soon = open.filter(r => r[3] < '2027-02-01');
+  const noProof = soon.filter(r => r[4] === 'n');
+  const list = [{
+    slug: 'settlement-deadlines-january-2027',
+    title: 'Class action settlement deadlines through January 2027',
+    desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
+    body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
+${table(soon)}
+<h2>Before you file</h2>
+<ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
+<p>Want a reminder? <a href="../deadlines.ics">Add these deadlines to your calendar</a>. It is free.</p>`
+  }, {
+    slug: 'is-my-settlement-email-real',
+    title: 'Is my class action settlement email or letter real? 7 checks',
+    desc: 'How to tell a real class action settlement notice from a scam before you enter any details.',
+    body: `<p>Real settlement notices often look like junk mail, and scammers copy them. These checks take about five minutes.</p>
+<ol>
+<li><b>Do not click the link in the message.</b> Type the settlement's web address yourself, or find it through a news story or the court notice.</li>
+<li><b>Look for the case name and number.</b> A real notice names the court, the parties and a case number. Search for them together.</li>
+<li><b>Check that other places report the same site.</b> News coverage should list the same web address and the same deadline.</li>
+<li><b>Never pay to file.</b> Filing a claim is free. A fee to "release" your money is a scam.</li>
+<li><b>Compare the company to your own history.</b> If you never dealt with the company, ask how it would have your details. With data breaches the answer can be a vendor whose name you do not know.</li>
+<li><b>Be careful with your Social Security number.</b> Some settlements do ask for tax details when they pay. Only give them on the official site you found yourself.</li>
+<li><b>Call the administrator.</b> Use the phone number on the official site, not the one in the message.</li>
+</ol>
+<h2>Lost your claim ID or PIN?</h2>
+<p>Contact the settlement administrator through the official site. They can look up your notice. Many settlements also accept a printed claim form by mail.</p>
+<h2>Got a notice for one of these?</h2>
+<p>These open settlements list an official site you can compare against your notice.</p>
+<ul>${pages.map(p => `<li><a href="../${p.slug}/">${esc(p.r[0])}</a>: ${esc(new URL(p.r[5]).hostname.replace(/^www\./, ''))}</li>`).join('\n')}</ul>`
+  }];
+  return list.map(g => ({ slug: g.slug, title: g.title, html: `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(g.title)}</title>
+<meta name="description" content="${esc(g.desc)}">
+<link rel="canonical" href="${BASE}${g.slug}/">
+<meta property="og:title" content="${esc(g.title)}">
+<meta property="og:description" content="${esc(g.desc)}">
+<meta property="og:url" content="${BASE}${g.slug}/">
+<meta name="theme-color" content="#f2eddf">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.6 "IBM Plex Sans","Segoe UI",system-ui,sans-serif;background:#f2eddf;color:#111110}
+main,header,footer{max-width:780px;margin:0 auto;padding:0 22px}
+header{padding-top:22px;font-weight:700}header a{text-decoration:none;font-size:1.25rem}
+a{color:#1d4f91}h1{font:400 clamp(2rem,6vw,3rem)/1.1 Georgia,serif;margin:34px 0 14px;text-wrap:balance}
+h2{font:400 1.5rem/1.2 Georgia,serif;margin:34px 0 8px}li{margin:8px 0}p{margin:10px 0}
+.t{overflow-x:auto;margin:22px 0}table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #11111030;vertical-align:top}th{color:#4f4c45;font-weight:600}
+.btn{display:inline-block;background:#111110;color:#fffdf6;padding:13px 20px;text-decoration:none;font-weight:600;margin:6px 0}
+.box{background:#fffdf6;border:1px solid #11111030;padding:20px;margin:34px 0}
+footer{font-size:.86rem;color:#4f4c45;padding-top:26px;padding-bottom:44px}
+</style>
+</head>
+<body>
+<header><a href="../">Owed</a></header>
+<main>
+<h1>${esc(g.title)}</h1>
+${g.body}
+<div class="box">
+<h2 style="margin-top:0">See what else is open</h2>
+<p>Owed lists ${open.length} open settlements. The ${FREE} closing soonest are free to read. The full list is $5, one time.</p>
+<a class="btn" href="../">See the list</a>
+</div>
+</main>
+<footer>Owed is an independent directory. It is not a law firm, the court or the settlement administrator, and it never handles claims or money. Last checked ${nice(UPDATED)}.</footer>
+</body>
+</html>
+` }));
+};
