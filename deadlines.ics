@@ -39,6 +39,22 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:goodrx-data-privacy-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Deadline: GoodRx Data Privacy settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/good
+ rx-data-privacy-settlement/
+URL:https://rel8ble.github.io/owed/goodrx-data-privacy-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:arcare-data-breach-settlement@rel8ble.github.io
 DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20270107
@@ -114,6 +130,40 @@ DESCRIPTION:Listed payout: Up to $8\,500. Only file if you truly quali
  ed/columbia-university-data-breach-settlement/
 URL:https://rel8ble.github.io/owed/columbia-university-data-breach-set
  tlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upgrade-website-tracking-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Upgrade Website Tracking settlement
+DESCRIPTION:Listed payout: Up to $15. Only file if you truly qualify. 
+ Filing is free on the official site. https://rel8ble.github.io/owed/u
+ pgrade-website-tracking-settlement/
+URL:https://rel8ble.github.io/owed/upgrade-website-tracking-settlement
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:disa-global-solutions-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Deadline: DISA Global Solutions Data Breach settlement
+DESCRIPTION:Listed payout: Up to $2\,500. Only file if you truly quali
+ fy. Filing is free on the official site. https://rel8ble.github.io/ow
+ ed/disa-global-solutions-data-breach-settlement/
+URL:https://rel8ble.github.io/owed/disa-global-solutions-data-breach-s
+ ettlement/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Settlement deadline in 3 days
@@ -461,6 +511,38 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:krave-kratom-and-7-oh-products-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Krave Kratom and 7-OH Products settlement
+DESCRIPTION:Listed payout: $50 (estimate) to $1\,000. Only file if you
+  truly qualify. Filing is free on the official site. https://rel8ble.
+ github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnhi-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: CNHI Data Breach settlement
+DESCRIPTION:Listed payout: $60 to $3\,500. Only file if you truly qual
+ ify. Filing is free on the official site. https://rel8ble.github.io/o
+ wed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:heritage-holdings-data-breach-settlement@rel8ble.github.io
 DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20270216
@@ -524,6 +606,39 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:generic-prescription-drug-prices-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Deadline: Generic Prescription Drug Prices settlement
+DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
+ ing is free on the official site. https://rel8ble.github.io/owed/gene
+ ric-prescription-drug-prices-settlement/
+URL:https://rel8ble.github.io/owed/generic-prescription-drug-prices-se
+ ttlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tofurky-protein-claims-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Deadline: Tofurky Protein Claims settlement
+DESCRIPTION:Listed payout: Up to $15 without receipts. Only file if yo
+ u truly qualify. Filing is free on the official site. https://rel8ble
+ .github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:colibri-group-data-privacy-settlement@rel8ble.github.io
 DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20270312
@@ -577,6 +692,21 @@ DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: Merrill Lynch Retirement Accounts settlement
 DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
  ing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bigelow-tea-new-york-settlement@rel8ble.github.io
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Deadline: Bigelow Tea (New York) settlement
+DESCRIPTION:Listed payout: Up to $20. Only file if you truly qualify. 
+ Filing is free on the official site. https://rel8ble.github.io/owed/
 URL:https://rel8ble.github.io/owed/
 BEGIN:VALARM
 ACTION:DISPLAY
