@@ -9,7 +9,46 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
   const noProof = soon.filter(r => r[4] === 'n');
   const easy = open.filter(r => r[4] === 'n');
   const embed = `<iframe src="${BASE}widget/" title="Class action settlement deadlines" width="100%" height="430" style="border:1px solid #ccc;max-width:480px" loading="lazy"></iframe>`;
+  const need = { 'Equifax Credit Score Error': 'Claim ID and PIN', 'ARcare Data Breach': 'Claim ID and PIN', 'DaVita Data Breach': 'ID and PIN', 'Medstreaming (Picis) Data Breach': 'Notice ID and PIN', 'Upgrade Website Tracking': 'Class Member ID', 'DISA Global Solutions Data Breach': 'Class Member ID', 'Doctors Imaging Group Data Breach': 'ID and PIN', 'Academy Mortgage Data Breach': 'Notice ID', 'American Express Robocalls': 'Claimant Identification Number', 'LocalMed Dental Booking Privacy': 'Login ID and PIN (can be requested by email)', 'iHeartMedia Data Breach': 'Login ID and PIN (can be requested by email)', 'Costa Del Mar Sunglasses (Florida)': 'Unique ID and PIN, if you have them', 'GoodRx Data Privacy': 'Optional', 'iPhone Siri and Apple Intelligence': 'Serial number, or your Apple Account email and phone', 'Allstate Structural Damage (Arizona)': 'Policy and claim numbers' };
+  const ids = open.filter(r => need[r[0]]);
   const list = [{
+    slug: 'class-action-claim-id-or-pin',
+    title: 'Lost your class action claim ID or PIN? How to file without it',
+    desc: 'Where to find a class action claim ID or PIN, how to file if you lost the notice, and which open settlements ask for one.',
+    body: `<p>Many claim forms stop at the first screen and ask for a claim ID, notice ID or PIN. It comes from the letter, postcard or email that told you about the settlement. Losing it does not always mean you lose your claim.</p>
+<h2>Where to look first</h2>
+<ul><li><b>Your email, including spam.</b> Search for the company name with the word "settlement", then for "claim ID" and "notice ID".</li><li><b>Postcards and letters.</b> The number is often printed near your name and address.</li><li><b>An old address or email.</b> Notices go to the contact details the company had on file, which may be years out of date.</li></ul>
+<h2>If you cannot find it</h2>
+<ol><li>Open the official settlement site and look for "I lost my notice", "Contact" or "FAQ".</li><li>Call or email the administrator listed there. Give your name and the address or email you used with that company, and ask for your ID.</li><li>Ask whether a printed claim form is accepted. Some settlements take one by mail without the number.</li><li>Do this well before the deadline. A reply can take days.</li></ol>
+<h2>If you never got a notice</h2>
+<p>That can mean you are not in the group. In many data breach settlements only people who were sent a notice qualify. Ask the administrator to check, and never make up a number or use someone else's.</p>
+<h2>What these open settlements ask for</h2>
+<div class="t"><table><thead><tr><th>Deadline</th><th>Settlement</th><th>The form asks for</th></tr></thead><tbody>
+${ids.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${need[r[0]]}</td></tr>`).join('\n')}
+</tbody></table></div>
+<p>Anyone who offers to sell you a claim ID, or asks for money to find one, is running a scam.</p>`
+  }, {
+    slug: 'how-long-do-class-action-settlements-take-to-pay',
+    title: 'How long does a class action settlement take to pay out?',
+    desc: 'Why class action checks take months after the claim deadline, each step before payment, and how to find the date for yours.',
+    body: `<p>Usually months after the claim deadline, and longer if someone appeals. There is no standard date. Payment waits for each of these steps.</p>
+<ol>
+<li><b>The claim deadline passes.</b> Nobody can work out the shares until all the claims are in.</li>
+<li><b>The final approval hearing.</b> A judge decides whether the deal is fair. Courts often move this date.</li>
+<li><b>The appeal window.</b> In federal court it is generally 30 days from the final order. State courts set their own.</li>
+<li><b>Any appeal.</b> This is the big delay. One objection taken to a higher court can add a year or more.</li>
+<li><b>Claims review.</b> The administrator removes duplicates and may ask you to fix a problem. Answer quickly, because those letters have a deadline too.</li>
+<li><b>Payment.</b> Checks, PayPal, Venmo or prepaid cards go out, often in batches.</li>
+</ol>
+<h2>How to find the date for yours</h2>
+<ul><li>Open the official site and look for "Important dates", "Updates" or "FAQ".</li><li>Look for the words "final approval" and "effective date". Payment timing is normally counted from the effective date.</li><li>Have your claim number ready if you contact the administrator.</li></ul>
+<h2>Do not miss the money</h2>
+<ul><li>Moved, or changed your email? Tell the administrator.</li><li>Cash checks quickly. They expire.</li><li>Digital payments often arrive from a company name you will not recognize. Check it against the official site before you click anything.</li></ul>
+<h2>Why was it less than the headline?</h2>
+<p>Lawyer fees and running costs come out of the fund first, and many funds are then split between everyone who filed. More claims means a smaller share each.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'settlements-no-proof-required',
     title: 'Class action settlements with no proof required',
     desc: `${easy.length} open class action settlements where the basic claim does not ask for a receipt, with deadlines and listed payouts.`,
