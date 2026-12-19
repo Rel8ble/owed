@@ -11,6 +11,7 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
   const embed = `<iframe src="${BASE}widget/" title="Class action settlement deadlines" width="100%" height="430" style="border:1px solid #ccc;max-width:480px" loading="lazy"></iframe>`;
   const need = { 'Equifax Credit Score Error': 'Claim ID and PIN', 'ARcare Data Breach': 'Claim ID and PIN', 'DaVita Data Breach': 'ID and PIN', 'Medstreaming (Picis) Data Breach': 'Notice ID and PIN', 'Upgrade Website Tracking': 'Class Member ID', 'DISA Global Solutions Data Breach': 'Class Member ID', 'Doctors Imaging Group Data Breach': 'ID and PIN', 'Academy Mortgage Data Breach': 'Notice ID', 'American Express Robocalls': 'Claimant Identification Number', 'LocalMed Dental Booking Privacy': 'Login ID and PIN (can be requested by email)', 'iHeartMedia Data Breach': 'Login ID and PIN (can be requested by email)', 'Costa Del Mar Sunglasses (Florida)': 'Unique ID and PIN, if you have them', 'GoodRx Data Privacy': 'Optional', 'iPhone Siri and Apple Intelligence': 'Serial number, or your Apple Account email and phone', 'Allstate Structural Damage (Arizona)': 'Policy and claim numbers' };
   const ids = open.filter(r => need[r[0]]);
+  const months = [{ ym: '2026-12', slug: 'december-2026', label: 'December 2026' }, { ym: '2027-02', slug: 'february-2027', label: 'February 2027' }, { ym: '2027-03', slug: 'march-2027', label: 'March 2027' }];
   const list = [{
     slug: 'class-action-claim-id-or-pin',
     title: 'Lost your class action claim ID or PIN? How to file without it',
@@ -78,7 +79,22 @@ ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
 <p>Want a reminder? <a href="../deadlines.ics">Add these deadlines to your calendar</a>. It is free.</p>`
-  }, {
+  }, ...months.map(m => {
+    const rows = open.filter(r => r[3].startsWith(m.ym));
+    const np = rows.filter(r => r[4] === 'n');
+    return {
+      slug: `settlement-deadlines-${m.slug}`,
+      title: `Class action settlement deadlines in ${m.label}`,
+      desc: `${rows.length} open class action settlements with claim deadlines in ${m.label}: the date, listed payout and whether you need proof.`,
+      body: `<p>${rows.length ? `These ${rows.length} settlements stop taking claims during ${m.label}. ${np.length} of them do not need receipts for the basic claim.` : `No open settlement on our list closes in ${m.label} right now.`} Open a name to see who qualifies and the official claim site.</p>
+${rows.length ? table(rows) : ''}
+<h2>Before you file</h2>
+<ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
+<h2>Other months</h2>
+<ul>${months.filter(o => o !== m).map(o => `<li><a href="../settlement-deadlines-${o.slug}/">Deadlines in ${o.label}</a></li>`).join('')}<li><a href="../settlement-deadlines-january-2027/">Everything closing through January 2027</a></li></ul>
+<p>Want a reminder? <a href="../deadlines.ics">Add these deadlines to your calendar</a>. It is free.</p>`
+    };
+  }), {
     slug: 'is-my-settlement-email-real',
     title: 'Is my class action settlement email or letter real? 7 checks',
     desc: 'How to tell a real class action settlement notice from a scam before you enter any details.',
