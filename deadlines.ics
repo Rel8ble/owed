@@ -175,6 +175,23 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:retina-consultants-of-america-privacy-settlement@rel8ble.github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Retina Consultants of America Privacy settlement
+DESCRIPTION:Listed payout: Share of a $4.5 million fund. Only file if 
+ you truly qualify. Filing is free on the official site. https://rel8b
+ le.github.io/owed/retina-consultants-of-america-privacy-settlement/
+URL:https://rel8ble.github.io/owed/retina-consultants-of-america-priva
+ cy-settlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:davita-data-breach-settlement@rel8ble.github.io
 DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20270119
@@ -617,6 +634,22 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:millcreek-pediatrics-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Deadline: Millcreek Pediatrics Data Breach settlement
+DESCRIPTION:Listed payout: About $50\, or up to $5\,000 with receipts.
+  Only file if you truly qualify. Filing is free on the official site.
+  https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:the-philly-pops-canceled-shows-settlement@rel8ble.github.io
 DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20270209
@@ -824,6 +857,22 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:daedong-usa-kioti-tractor-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Daedong-USA (Kioti Tractor) Data Breach settlement
+DESCRIPTION:Listed payout: $100\, or up to $5\,000 with receipts. Only
+  file if you truly qualify. Filing is free on the official site. http
+ s://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:la-county-men-s-central-jail-settlement@rel8ble.github.io
 DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20270302
@@ -849,6 +898,40 @@ DESCRIPTION:Listed payout: Varies. Only file if you truly qualify. Fil
  ric-prescription-drug-prices-settlement/
 URL:https://rel8ble.github.io/owed/generic-prescription-drug-prices-se
  ttlement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kronick-law-firm-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Deadline: Kronick Law Firm Data Breach settlement
+DESCRIPTION:Listed payout: $25 ($50 more in California)\, or up to $5\
+ ,000 with receipts. Only file if you truly qualify. Filing is free on
+  the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:business-council-of-new-york-state-data-breach-settlement@rel8ble.
+ github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Deadline: Business Council of New York State Data Breach settl
+ ement
+DESCRIPTION:Listed payout: $40\, or up to $5\,000 with receipts. Only 
+ file if you truly qualify. Filing is free on the official site. https
+ ://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Settlement deadline in 3 days
@@ -903,6 +986,23 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:crestwyn-behavioral-health-data-breach-settlement@rel8ble.github.i
+ o
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Deadline: Crestwyn Behavioral Health Data Breach settlement
+DESCRIPTION:Listed payout: $40\, or up to $4\,000 with receipts. Only 
+ file if you truly qualify. Filing is free on the official site. https
+ ://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:meridian-security-insurance-texas-settlement@rel8ble.github.io
 DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20270317
@@ -940,6 +1040,22 @@ DTEND;VALUE=DATE:20270330
 SUMMARY:Deadline: Bigelow Tea (New York) settlement
 DESCRIPTION:Listed payout: Up to $20. Only file if you truly qualify. 
  Filing is free on the official site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prageru-video-privacy-settlement@rel8ble.github.io
+DTSTAMP:20261219T120000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Deadline: PragerU Video Privacy settlement
+DESCRIPTION:Listed payout: About $250 (estimate). Only file if you tru
+ ly qualify. Filing is free on the official site. https://rel8ble.gith
+ ub.io/owed/
 URL:https://rel8ble.github.io/owed/
 BEGIN:VALARM
 ACTION:DISPLAY
