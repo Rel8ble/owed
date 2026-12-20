@@ -50,6 +50,29 @@ ${ids.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${need[r[0]]}</
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
+    slug: 'class-action-settlement-payout-dates',
+    title: 'Class action settlement payout dates: who has paid and who is still waiting',
+    desc: 'When do Rite Aid, HSHS, Harvard Pilgrim, Arthur J. Gallagher, AT&T, Capital One 360, 23andMe, Kaiser and other settlements pay? Status as of December 20, 2026.',
+    body: `<p>Status as of December 20, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+<div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
+<tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent.</td></tr>
+<tr><td>23andMe data breach</td><td>Feb 17, 2026</td><td><b>Paid</b> (reported). Payments went out Sept 29 to 30, 2026, per the administrator as quoted in two news reports. Some claims were still under review in October.</td></tr>
+<tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case, which is still open to claims.</td></tr>
+<tr><td>Harvard Pilgrim Health Care data breach</td><td>Aug 25, 2025</td><td><b>Reported paid</b>, starting Dec 3, 2025, per ClaimDepot only. Final approval was Aug 4, 2025.</td></tr>
+<tr><td>Arthur J. Gallagher data breach</td><td>Feb 10, 2025</td><td><b>Reported paid</b> in December 2025, per ClaimDepot only.</td></tr>
+<tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>No payment date found.</b> Final approval was granted in July 2025 and no appeal was reported. Ask the administrator.</td></tr>
+<tr><td>HSHS (Hospital Sisters) data breach</td><td>Nov 14, 2025</td><td><b>No payment date found.</b> Final approval was granted Dec 10, 2025. The stated timing is about 30 days after final approval and any appeals.</td></tr>
+<tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Final approval Oct 2, 2026, but objectors can still appeal. The administrator said in November that payments are not expected in 2026.</td></tr>
+<tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
+<tr><td>Google Assistant privacy ($68M)</td><td>Aug 27, 2026</td><td><b>Waiting.</b> Final approval Oct 13, 2026. No payment date announced yet.</td></tr>
+<tr><td>Amazon Prime (FTC refunds, not a class action)</td><td>Jul 27, 2026</td><td><b>Paying in rounds.</b> The FTC says refunds will arrive by April 2027. Payments expire 60 days after they are sent.</td></tr>
+</tbody></table></div>
+<h2>Why yours has not arrived</h2>
+<ul><li><b>An appeal.</b> One objector can hold up every payment for a year or more.</li><li><b>Your claim was flagged.</b> Look for a "deficiency" letter or email asking you to fix something. It has its own deadline.</li><li><b>Old contact details.</b> Tell the administrator if you moved or changed your email.</li><li><b>The email looked like spam.</b> Digital payments often come from a company name you do not know. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</li></ul>
+<p>Background on each step: <a href="../how-long-do-class-action-settlements-take-to-pay/">how long settlements take to pay</a>. Owed is not a law firm and is not affiliated with any company listed.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'settlements-no-proof-required',
     title: 'Class action settlements with no proof required',
     desc: `${easy.length} open class action settlements where the basic claim does not ask for a receipt, with deadlines and listed payouts.`,
@@ -75,6 +98,7 @@ ${embed.replace(' loading="lazy"', '')}
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
     body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
+<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including Rite Aid, HSHS, Harvard Pilgrim and AT&amp;T.</p>
 ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
