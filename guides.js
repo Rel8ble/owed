@@ -52,16 +52,19 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Rite Aid, HSHS, Harvard Pilgrim, Arthur J. Gallagher, AT&T, Capital One 360, 23andMe, Kaiser and other settlements pay? Status as of December 20, 2026.',
-    body: `<p>Status as of December 20, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do Rite Aid, HSHS, AT&T, Google Play, Fortnite, Capital One 360, 23andMe, Kaiser and other settlements pay? Status as of December 21, 2026.',
+    body: `<p>Status as of December 21, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent.</td></tr>
 <tr><td>23andMe data breach</td><td>Feb 17, 2026</td><td><b>Paid</b> (reported). Payments went out Sept 29 to 30, 2026, per the administrator as quoted in two news reports. Some claims were still under review in October.</td></tr>
 <tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case, which is still open to claims.</td></tr>
 <tr><td>Harvard Pilgrim Health Care data breach</td><td>Aug 25, 2025</td><td><b>Reported paid</b>, starting Dec 3, 2025, per ClaimDepot only. Final approval was Aug 4, 2025.</td></tr>
 <tr><td>Arthur J. Gallagher data breach</td><td>Feb 10, 2025</td><td><b>Reported paid</b> in December 2025, per ClaimDepot only.</td></tr>
-<tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>No payment date found.</b> Final approval was granted in July 2025 and no appeal was reported. Ask the administrator.</td></tr>
-<tr><td>HSHS (Hospital Sisters) data breach</td><td>Nov 14, 2025</td><td><b>No payment date found.</b> Final approval was granted Dec 10, 2025. The stated timing is about 30 days after final approval and any appeals.</td></tr>
+<tr><td>Avast (FTC refunds)</td><td>Jun 5, 2025</td><td><b>Paid.</b> The FTC says refunds went out in December 2025 and October 2026 and all available funds have been sent.</td></tr>
+<tr><td>Fortnite / Epic Games (FTC refunds)</td><td>Jul 9, 2025</td><td><b>Paying in rounds.</b> The FTC sent rounds in December 2024 and June 2025 and says more payments are expected. No date given for the next one.</td></tr>
+<tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
+<tr><td>HSHS (Hospital Sisters) data breach ($7.6M)</td><td>Nov 14, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted Dec 10, 2025. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
+<tr><td>Google Play Store (state attorneys general, $700M)</td><td>No claim needed for most people</td><td><b>Waiting.</b> Final order signed Aug 18, 2026. As of early December the settlement site said payments had not started, per two reports. Payments go out automatically by PayPal or Venmo.</td></tr>
 <tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Final approval Oct 2, 2026, but objectors can still appeal. The administrator said in November that payments are not expected in 2026.</td></tr>
 <tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
 <tr><td>Google Assistant privacy ($68M)</td><td>Aug 27, 2026</td><td><b>Waiting.</b> Final approval Oct 13, 2026. No payment date announced yet.</td></tr>
