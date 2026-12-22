@@ -52,14 +52,15 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Rite Aid, HSHS, AT&T, Google Play, Fortnite, Capital One 360, 23andMe, Kaiser and other settlements pay? Status as of December 21, 2026.',
-    body: `<p>Status as of December 21, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do Rite Aid, HSHS, Gallagher, Harvard Pilgrim, AT&T, Google Play, Fortnite, 23andMe, Kaiser and other settlements pay? Status as of December 22, 2026.',
+    body: `<p>Status as of December 22, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent.</td></tr>
 <tr><td>23andMe data breach</td><td>Feb 17, 2026</td><td><b>Paid</b> (reported). Payments went out Sept 29 to 30, 2026, per the administrator as quoted in two news reports. Some claims were still under review in October.</td></tr>
-<tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case, which is still open to claims.</td></tr>
-<tr><td>Harvard Pilgrim Health Care data breach</td><td>Aug 25, 2025</td><td><b>Reported paid</b>, starting Dec 3, 2025, per ClaimDepot only. Final approval was Aug 4, 2025.</td></tr>
-<tr><td>Arthur J. Gallagher data breach</td><td>Feb 10, 2025</td><td><b>Reported paid</b> in December 2025, per ClaimDepot only.</td></tr>
+<tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case in the next line.</td></tr>
+<tr><td>Apple Siri and Apple Intelligence (iPhone 15 Pro and 16, $250M)</td><td>Dec 21, 2026</td><td><b>Waiting.</b> The final approval hearing is set for Feb 24, 2027. Nothing can be paid before that. See <a href="../iphone-siri-and-apple-intelligence-settlement/">Siri settlement details</a>.</td></tr>
+<tr><td>Harvard Pilgrim Health Care data breach</td><td>Aug 25, 2025</td><td><b>Paid out.</b> The official site lists an approximate payment date of Dec 3, 2025 and speaks of the money as distributed. See <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim details</a>.</td></tr>
+<tr><td>Arthur J. Gallagher data breach</td><td>Feb 10, 2025</td><td><b>Unclear.</b> Two trackers disagree: one says payments went out in December 2025, the other says the official site still described payment as ahead in December 2026. See <a href="../arthur-j-gallagher-data-breach-payout-date/">Gallagher details</a>.</td></tr>
 <tr><td>Avast (FTC refunds)</td><td>Jun 5, 2025</td><td><b>Paid.</b> The FTC says refunds went out in December 2025 and October 2026 and all available funds have been sent.</td></tr>
 <tr><td>Fortnite / Epic Games (FTC refunds)</td><td>Jul 9, 2025</td><td><b>Paying in rounds.</b> The FTC sent rounds in December 2024 and June 2025 and says more payments are expected. No date given for the next one.</td></tr>
 <tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. See <a href="../rite-aid-settlement-payout-date/">Rite Aid details</a>. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
@@ -94,10 +95,64 @@ ${table(open.slice(0, 8))}`
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
+    slug: 'iphone-siri-and-apple-intelligence-settlement',
+    title: 'Apple Siri settlement payout date: when the iPhone 15 Pro and 16 money comes',
+    desc: 'Claims for the $250 million Siri and Apple Intelligence settlement closed December 21, 2026. The approval hearing is February 24, 2027. What happens before you are paid.',
+    body: `<p><b>Short answer:</b> no payment date has been set. The court holds its final approval hearing on <b>February 24, 2027</b>, and nothing can be paid before the settlement is approved. <a href="https://www.macrumors.com/2026/08/17/siri-ai-settlement-final-approval-in-2027/" rel="noopener">MacRumors</a> expects payments several months after that. Checked December 22, 2026.</p>
+<h2>Can I still file?</h2>
+<p>The claim deadline was December 21, 2026. Mailed forms had to be postmarked by that day. If you missed it, ask the administrator through the <a href="https://www.smartphoneaisettlement.com/" rel="noopener">official site</a> whether late claims are looked at. Do not count on it.</p>
+<h2>What has to happen first</h2>
+<ol><li><b>The hearing.</b> A judge in California decides whether the $250 million deal is fair. Older articles say September 2027. The court moved the hearing up in August.</li><li><b>Appeals.</b> Anyone who objected can appeal the approval, which can add a year or more.</li><li><b>Claims review.</b> Watch for an email asking you to fix a problem with your claim.</li><li><b>Payment.</b> Reports on the agreement say valid claims are paid within 60 days after the settlement takes effect.</li></ol>
+<h2>How much per iPhone?</h2>
+<p>The base payment is $25 per eligible device, and it can rise to at most $95. On November 16, 2026 the class lawyers estimated at least $61 per device based on claims so far. A late rush of claims would lower that.</p>
+<h2>Which phones counted</h2>
+<p>An iPhone 15 Pro, 15 Pro Max or any iPhone 16 bought between June 10, 2024 and March 29, 2025.</p>
+<h2>Not the $95 million Siri case</h2>
+<p>The older Lopez settlement was about Siri recording private conversations. Claims closed in July 2025 and payments were reported from January 2026. If you got money for Siri last winter, it was from that one.</p>
+<h2>Watch for scams</h2>
+<p>Fake "Apple settlement" messages are likely while people wait. Nobody needs a fee, your Apple password or a one-time code to pay you. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Apple.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'arthur-j-gallagher-data-breach-payout-date',
+    title: 'Arthur J. Gallagher data breach payout date: what we know',
+    desc: 'Has the $21 million Arthur J. Gallagher data breach settlement paid? Reports conflict as of December 22, 2026. Status, amounts and who to call.',
+    body: `<p><b>Short answer:</b> reports conflict. As of December 22, 2026, we found no official payment date for the $21 million Arthur J. Gallagher data breach settlement. Calling the administrator at <b>(833) 739-0738</b> is the way to settle it for your claim.</p>
+<h2>What the reports say</h2>
+<ul><li><b>Paid:</b> <a href="https://www.claimdepot.com/settlements/arthur-j-gallagher-data-breach-settlement" rel="noopener">ClaimDepot</a> says approved claimants were paid in December 2025. It does not say where that comes from.</li><li><b>Not paid yet:</b> <a href="https://settlementinsight.com/arthur-j-gallagher-data-breach-settlement" rel="noopener">Settlement Insight</a> says the official homepage still described payment as something to come on December 4, 2026. That note could simply be out of date.</li><li><b>The official site, ajgdatasettlement.com,</b> blocks automated reading, so we could not check it ourselves. Open it in your browser for the latest update.</li></ul>
+<h2>What is settled</h2>
+<ul><li><b>Claims closed</b> on February 10, 2025. There is no way to file now.</li><li><b>The court gave final approval</b> on February 27, 2025, with no objections (case 1:22-cv-00137, federal court in Illinois).</li><li><b>Who was covered:</b> about 3.5 million people mailed a letter about the 2020 data breach.</li><li><b>Appeals:</b> we found none, but we could not open the court docket to confirm.</li></ul>
+<h2>How much it pays</h2>
+<p>Under the settlement agreement, claimants could ask for documented losses up to $6,000, and choose either three years of credit monitoring or a cash share. Californians could get up to $100 more. The cash share depends on how many people filed, and we found no confirmed figure. About $7.2 million of the fund went to lawyer fees and costs.</p>
+<h2>If your payment has not arrived</h2>
+<ol><li>Search your email, including spam, for "Gallagher" and "Kroll". Look for an old check too.</li><li>Call Kroll, the administrator, at (833) 739-0738. Have your claim number ready and ask whether a payment was issued to you.</li><li>If a check was issued, ask about a replacement. Under the agreement checks expire after 90 days, and reissued checks last 60 days. If payments did go out in December 2025, first checks are past that date.</li><li>Moved since you filed? Give them the new address.</li></ol>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Arthur J. Gallagher or Kroll.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'harvard-pilgrim-settlement-payout-date',
+    title: 'Harvard Pilgrim settlement payout date: when it paid and what to do if yours is missing',
+    desc: 'The $16 million Harvard Pilgrim data breach settlement paid out around December 3, 2025. Amounts, how payments were sent, and who to contact about a missing one.',
+    body: `<p><b>Short answer:</b> the money has gone out. The <a href="https://www.harvardpilgrimdataincidentsettlement.com/dates/" rel="noopener">official site</a> lists an approximate payment date of <b>December 3, 2025</b> and describes the cash award as already distributed. Checked December 22, 2026.</p>
+<h2>If yours never came</h2>
+<ol><li>Search your email, including spam, for "Harvard Pilgrim settlement" and "Simpluris", the administrator. Payments could be electronic, so there may be no paper check.</li><li>Call 833-296-0892 or write to info@HarvardPilgrimDataIncidentSettlement.com. Give your claim number and ask whether a payment was sent and where.</li><li>Ask directly whether an expired payment can be reissued. The agreement gave people 90 days to cash or accept it, so a payment sent around December 3, 2025 would have lapsed around early March 2026. We did not find a right to a replacement in the parts we read.</li></ol>
+<h2>Will there be a second payment?</h2>
+<p>None has been announced that we could find. The agreement allows a second round if there is enough left to make it practical, and only for people who cashed or accepted the first. Otherwise leftover money goes to longer credit monitoring or charity.</p>
+<h2>What it covered</h2>
+<ul><li><b>Who:</b> US residents whose information was involved in the April 17, 2023 Harvard Pilgrim data incident, about 3 million people.</li><li><b>Fund:</b> $16 million.</li><li><b>Cash option:</b> estimated at $150, then adjusted for the number of claims. We found no confirmed final amount.</li><li><b>Documented losses:</b> up to $2,500 for ordinary costs, and up to $35,000 for serious losses such as fraud.</li><li><b>Claims closed</b> on August 25, 2025. There is no way to file now.</li><li><b>Final approval</b> was August 4, 2025, according to two settlement news sites.</li></ul>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Harvard Pilgrim, Point32Health or Simpluris.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'liberty-mutual-settlement-deadline',
     title: 'Liberty Mutual settlement deadline: which one is still open',
     desc: 'The Liberty Mutual and Safeco Texas depreciation settlement takes claims until March 17, 2027. Who qualifies, what it pays, and which others have closed.',
-    body: `<p><b>Short answer:</b> one Liberty Mutual settlement we found is still taking claims. It is for Texas property policyholders and closes <b>March 17, 2027</b>. Checked December 21, 2026.</p>
+    body: `<p><b>Short answer:</b> one Liberty Mutual settlement we found is still taking claims. It is for Texas property policyholders and closes <b>March 17, 2027</b>. Checked December 22, 2026.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Status</th></tr></thead><tbody>
 <tr><td>Texas depreciation (Liberty Mutual and Safeco)</td><td>March 17, 2027</td><td><b>Open</b></td></tr>
 <tr><td>California homeowners not renewed ($9.9M)</td><td>None</td><td><b>No claim form.</b> Payments would be automatic. The court gave early approval on Nov 24, 2026; no final hearing date was published as of early December.</td></tr>
@@ -141,7 +196,7 @@ ${embed.replace(' loading="lazy"', '')}
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
     body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
-<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, HSHS, Harvard Pilgrim and AT&amp;T.</p>
+<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, <a href="../arthur-j-gallagher-data-breach-payout-date/">Arthur J. Gallagher</a>, <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim</a>, HSHS and AT&amp;T.</p>
 ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
