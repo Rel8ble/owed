@@ -62,7 +62,7 @@ ${table(open.slice(0, 8))}`
 <tr><td>Arthur J. Gallagher data breach</td><td>Feb 10, 2025</td><td><b>Reported paid</b> in December 2025, per ClaimDepot only.</td></tr>
 <tr><td>Avast (FTC refunds)</td><td>Jun 5, 2025</td><td><b>Paid.</b> The FTC says refunds went out in December 2025 and October 2026 and all available funds have been sent.</td></tr>
 <tr><td>Fortnite / Epic Games (FTC refunds)</td><td>Jul 9, 2025</td><td><b>Paying in rounds.</b> The FTC sent rounds in December 2024 and June 2025 and says more payments are expected. No date given for the next one.</td></tr>
-<tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
+<tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. See <a href="../rite-aid-settlement-payout-date/">Rite Aid details</a>. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
 <tr><td>HSHS (Hospital Sisters) data breach ($7.6M)</td><td>Nov 14, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted Dec 10, 2025. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
 <tr><td>Google Play Store (state attorneys general, $700M)</td><td>No claim needed for most people</td><td><b>Waiting.</b> Final order signed Aug 18, 2026. As of early December the settlement site said payments had not started, per two reports. Payments go out automatically by PayPal or Venmo.</td></tr>
 <tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Final approval Oct 2, 2026, but objectors can still appeal. The administrator said in November that payments are not expected in 2026.</td></tr>
@@ -74,6 +74,46 @@ ${table(open.slice(0, 8))}`
 <ul><li><b>An appeal.</b> One objector can hold up every payment for a year or more.</li><li><b>Your claim was flagged.</b> Look for a "deficiency" letter or email asking you to fix something. It has its own deadline.</li><li><b>Old contact details.</b> Tell the administrator if you moved or changed your email.</li><li><b>The email looked like spam.</b> Digital payments often come from a company name you do not know. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</li></ul>
 <p>Background on each step: <a href="../how-long-do-class-action-settlements-take-to-pay/">how long settlements take to pay</a>. Owed is not a law firm and is not affiliated with any company listed.</p>
 <h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'rite-aid-settlement-payout-date',
+    title: 'Rite Aid settlement payout date: what we know',
+    desc: 'No payment date has been announced for the $6.8 million Rite Aid data breach settlement as of December 21, 2026. Status, estimated amount and who to call.',
+    body: `<p><b>Short answer:</b> as of December 21, 2026, we found no announced payout date for the $6.8 million Rite Aid data breach settlement, and no report that payments have gone out.</p>
+<h2>Where it stands</h2>
+<ul><li><b>Claims closed</b> on July 7, 2025. There is no way to file now.</li><li><b>The court approved the settlement</b> on July 30, 2025 (Bianucci v. Rite Aid, No. 2:24-cv-3356, federal court in Pennsylvania), according to <a href="https://shublawyers.com/news/breaking-news/rite-aid-data-breach-final-approval-of-6-8-million-settlement/" rel="noopener">a law firm for the class</a>. In August 2025 that firm said payments might come later that year.</li><li><b>The official site, riteaiddatasettlement.com, did not load</b> when we tried it on December 21, 2026.</li></ul>
+<h2>When payments are supposed to go out</h2>
+<p>The settlement agreement calls for payment within 30 days after the approval becomes final or all claims have been processed, whichever is later, according to <a href="https://settlementinsight.com/rite-aid-settlement-payout-date" rel="noopener">Settlement Insight</a>, which read the agreement. Neither date has been made public that we could find. Be careful with any site that names an exact day without quoting the administrator or the court.</p>
+<h2>How much it may pay</h2>
+<p>The same report cites Bloomberg Law figures from the approval: about $38.28 for most cash claims and about twice that for California residents. These are estimates, not confirmed payments. Losses backed by documents could be claimed up to $10,000.</p>
+<h2>Who to ask</h2>
+<p>The administrator is Kroll Settlement Administration. The phone line listed for this settlement is (833) 421-7672, and the mailing address is Rite Aid Data Breach Settlement Administrator, c/o Kroll Settlement Administration LLC, PO Box 225391, New York, NY 10150-5391. Write to them if you have moved since you filed.</p>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Rite Aid or Kroll.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'liberty-mutual-settlement-deadline',
+    title: 'Liberty Mutual settlement deadline: which one is still open',
+    desc: 'The Liberty Mutual and Safeco Texas depreciation settlement takes claims until March 17, 2027. Who qualifies, what it pays, and which others have closed.',
+    body: `<p><b>Short answer:</b> one Liberty Mutual settlement we found is still taking claims. It is for Texas property policyholders and closes <b>March 17, 2027</b>. Checked December 21, 2026.</p>
+<div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Status</th></tr></thead><tbody>
+<tr><td>Texas depreciation (Liberty Mutual and Safeco)</td><td>March 17, 2027</td><td><b>Open</b></td></tr>
+<tr><td>California homeowners not renewed ($9.9M)</td><td>None</td><td><b>No claim form.</b> Payments would be automatic. The court gave early approval on Nov 24, 2026; no final hearing date was published as of early December.</td></tr>
+<tr><td>401(k) plan ($13.4M)</td><td>Aug 22, 2026</td><td>Closed</td></tr>
+<tr><td>New Mexico underinsured motorist ($6.5M)</td><td>Apr 30, 2026</td><td>Closed</td></tr>
+</tbody></table></div>
+<h2>Who qualifies for the Texas one</h2>
+<ul><li>You had a personal property policy in Texas from Liberty Mutual Personal Insurance Company, Liberty Insurance Corporation or Safeco Insurance Company of Indiana.</li><li>You made a claim for structural damage between May 25, 2020 and May 5, 2025.</li><li>Labor or similar costs were taken off your payment as depreciation, or that pushed your loss below the deductible.</li></ul>
+<p>Some policies are excluded, such as those that clearly allowed labor depreciation. The notice has the full list.</p>
+<h2>What it pays</h2>
+<ul><li><b>Never paid back to you:</b> 51.5% of the amount withheld, plus 4.875% simple interest.</li><li><b>Paid back later:</b> a flat $25 to $500, depending on how much was withheld.</li></ul>
+<h2>How to file</h2>
+<ol><li>Find the claim form mailed to you. It has your Unique ID and PIN.</li><li>File at the official site, <a href="https://www.cortinasdepreciationsettlement.com/" rel="noopener">cortinasdepreciationsettlement.com</a>, or mail the signed form, postmarked by March 17, 2027.</li><li>No form? Ask the administrator through the official site or at 877-318-7647.</li></ol>
+<p>The final approval hearing was set for December 17, 2026. We have not seen the result yet. Nothing is paid until the court approves it and any appeals end.</p>
+<p>These facts come from the court notice and settlement news sites. Only file if you truly qualify. Owed is not a law firm and is not affiliated with Liberty Mutual or Safeco.</p>
+<h2>Other open settlements</h2>
 ${table(open.slice(0, 8))}`
   }, {
     slug: 'settlements-no-proof-required',
@@ -101,7 +141,7 @@ ${embed.replace(' loading="lazy"', '')}
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
     body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
-<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including Rite Aid, HSHS, Harvard Pilgrim and AT&amp;T.</p>
+<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, HSHS, Harvard Pilgrim and AT&amp;T.</p>
 ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
