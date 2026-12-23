@@ -55,7 +55,7 @@ ${table(open.slice(0, 8))}`
     desc: 'When do Rite Aid, HSHS, Gallagher, Harvard Pilgrim, AT&T, Google Play, Fortnite, 23andMe, Kaiser and other settlements pay? Status as of December 22, 2026.',
     body: `<p>Status as of December 22, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
-<tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent.</td></tr>
+<tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent. See <a href="../kaiser-settlement-payout-date/">Kaiser details</a>.</td></tr>
 <tr><td>23andMe data breach</td><td>Feb 17, 2026</td><td><b>Paid</b> (reported). Payments went out Sept 29 to 30, 2026, per the administrator as quoted in two news reports. Some claims were still under review in October.</td></tr>
 <tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case in the next line.</td></tr>
 <tr><td>Apple Siri and Apple Intelligence (iPhone 15 Pro and 16, $250M)</td><td>Dec 21, 2026</td><td><b>Waiting.</b> The final approval hearing is set for Feb 24, 2027. Nothing can be paid before that. See <a href="../iphone-siri-and-apple-intelligence-settlement/">Siri settlement details</a>.</td></tr>
@@ -64,9 +64,9 @@ ${table(open.slice(0, 8))}`
 <tr><td>Avast (FTC refunds)</td><td>Jun 5, 2025</td><td><b>Paid.</b> The FTC says refunds went out in December 2025 and October 2026 and all available funds have been sent.</td></tr>
 <tr><td>Fortnite / Epic Games (FTC refunds)</td><td>Jul 9, 2025</td><td><b>Paying in rounds.</b> The FTC sent rounds in December 2024 and June 2025 and says more payments are expected. No date given for the next one.</td></tr>
 <tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. See <a href="../rite-aid-settlement-payout-date/">Rite Aid details</a>. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
-<tr><td>HSHS (Hospital Sisters) data breach ($7.6M)</td><td>Nov 14, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted Dec 10, 2025. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
+<tr><td>HSHS (Hospital Sisters) data breach ($7.6M)</td><td>Nov 14, 2025</td><td><b>Unclear.</b> Approved Dec 10, 2025. We found no official payment announcement, but unverified reader comments under local news stories suggest some payments may have gone out in 2026. The settlement website no longer loads. The court notice lists the administrator at (844) 496-1105.</td></tr>
 <tr><td>Google Play Store (state attorneys general, $700M)</td><td>No claim needed for most people</td><td><b>Waiting.</b> Final order signed Aug 18, 2026. As of early December the settlement site said payments had not started, per two reports. Payments go out automatically by PayPal or Venmo.</td></tr>
-<tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Final approval Oct 2, 2026, but objectors can still appeal. The administrator said in November that payments are not expected in 2026.</td></tr>
+<tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Approved Oct 2, 2026, but on Dec 16 the court said it had not yet entered a final judgment. The administrator said in November that payments are not expected in 2026. See <a href="../att-data-breach-settlement-payout-date/">AT&amp;T details</a>.</td></tr>
 <tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
 <tr><td>Google Assistant privacy ($68M)</td><td>Aug 27, 2026</td><td><b>Waiting.</b> Final approval Oct 13, 2026. No payment date announced yet.</td></tr>
 <tr><td>Amazon Prime (FTC refunds, not a class action)</td><td>Jul 27, 2026</td><td><b>Paying in rounds.</b> The FTC says refunds will arrive by April 2027. Payments expire 60 days after they are sent.</td></tr>
@@ -149,6 +149,47 @@ ${table(open.slice(0, 8))}`
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
+    slug: 'att-data-breach-settlement-payout-date',
+    title: 'AT&T settlement payout date: why nobody has been paid yet',
+    desc: 'The $177 million AT&T data breach settlement has not paid. What the court did on December 16, 2026, the estimated amounts per tier, and who to contact.',
+    body: `<p><b>Short answer:</b> no payment date has been set. The administrator said in November that payments are not expected in 2026. On December 16, 2026 the judge wrote that the court had <b>not yet entered a final judgment</b>, and payment waits for that and for any appeals. Checked December 23, 2026.</p>
+<h2>Where it stands</h2>
+<ul><li><b>Claims closed</b> on December 18, 2025.</li><li><b>Approved</b> on October 2, 2026 by a federal judge in Texas (<a href="https://storage.courtlistener.com/recap/gov.uscourts.txnd.391004/gov.uscourts.txnd.391004.85.0.pdf" rel="noopener">court opinion</a>).</li><li><b>December 16, 2026:</b> the court turned down a motion from objectors (<a href="https://storage.courtlistener.com/recap/gov.uscourts.txnd.391004/gov.uscourts.txnd.391004.96.0.pdf" rel="noopener">order</a>) and a request by a group of people who had opted out (<a href="https://storage.courtlistener.com/recap/gov.uscourts.txnd.391004/gov.uscourts.txnd.391004.97.0.pdf" rel="noopener">order</a>). That second group can appeal.</li><li><b>Newer filings:</b> orders dated December 21 are reported. We have not been able to read them.</li></ul>
+<h2>When could the money come?</h2>
+<p>Settlement Insight, which tracks the case, says payments are due within 60 days after the settlement takes effect. That happens only after a final judgment and the end of any appeals. Some sites give January 2027 dates. Those appear to count from October 2, before any final judgment, so do not plan around them.</p>
+<h2>How much?</h2>
+<p>These are the administrator's estimates in the court's October opinion, and they can change:</p>
+<div class="t"><table><thead><tr><th>Type of claim</th><th>Estimate</th></tr></thead><tbody>
+<tr><td>Tier 1</td><td>$39 to $40</td></tr><tr><td>Tier 2</td><td>$7.50 to $8.10</td></tr><tr><td>Tier 3</td><td>$6.50 to $7.10</td></tr><tr><td>Documented losses</td><td>Up to $5,000 or $2,500, depending on the breach</td></tr></tbody></table></div>
+<p>The opinion counts about 4.9 million claims, with about 1.1 million rejected, most of them for suspected fraud.</p>
+<h2>How it will be sent</h2>
+<p>Reports say Venmo or direct deposit if you picked one on the claim form, otherwise a paper check.</p>
+<h2>Moved, or changed your details?</h2>
+<p>Contact Kroll, the administrator, at (833) 890-4930, or write to AT&amp;T Data Incident Settlement, c/o Kroll Settlement Administration LLC, P.O. Box 5324, New York, NY 10150-5324. Have your claim number ready.</p>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with AT&amp;T or Kroll.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'kaiser-settlement-payout-date',
+    title: 'Kaiser settlement payout date: payments are out, and what to do if yours is missing',
+    desc: 'The $47.5 million Kaiser Permanente privacy settlement has sent its payments. How they arrive, how much, when checks expire and who to contact.',
+    body: `<p><b>Short answer:</b> the money has been sent. An update dated November 20, 2026 on the <a href="https://kaiserprivacysettlement.com/" rel="noopener">official site</a> says checks and electronic payment emails have gone out. Checked December 23, 2026.</p>
+<h2>If yours never came</h2>
+<ol><li>Search your email, including spam, for <b>noreply@choicepay.com</b>. The official site names it as the sender of the electronic payment emails.</li><li>Look for a paper check too. Some people were paid that way.</li><li>Still nothing? Contact the administrator, Strategic Claims Services, at 1-855-783-3816 or info@KaiserPrivacySettlement.com. By mail: P.O. Box 230, 600 N. Jackson Street, Suite 205, Media, PA 19063. Give your claim number and current address.</li></ol>
+<h2>Do not let a check expire</h2>
+<p>Under the <a href="https://media.kaiserprivacysettlement.com/wp-content/uploads/2025/12/24131913/Plan-of-Allocation-ExhG_to_Stip.pdf" rel="noopener">payment plan</a>, a check is void 120 days after it was issued, and replacements are not given out as a matter of course. Count from the date printed on yours. Uncashed money may go into a second round if there is enough left.</p>
+<h2>How much?</h2>
+<p>The court expected about $40 each. Claimants have reported $44.10, according to <a href="https://openclassactions.com/news/kaiser-privacy-settlement-payments-44-10.php" rel="noopener">OpenClassActions</a>. The administrator has not confirmed that figure where we could see it.</p>
+<h2>What it was about</h2>
+<ul><li><b>The claim:</b> that tracking tools on Kaiser's websites and apps shared information with outside companies.</li><li><b>Fund:</b> $47.5 million. Many sites still show the earlier figure of $46 million.</li><li><b>Claims closed</b> on March 12, 2026. There is no way to file now.</li><li><b>Approved</b> on July 14, 2026, with about 755,000 claims filed on time.</li></ul>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Kaiser Permanente.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'liberty-mutual-settlement-deadline',
     title: 'Liberty Mutual settlement deadline: which one is still open',
     desc: 'The Liberty Mutual and Safeco Texas depreciation settlement takes claims until March 17, 2027. Who qualifies, what it pays, and which others have closed.',
@@ -196,7 +237,7 @@ ${embed.replace(' loading="lazy"', '')}
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
     body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
-<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, <a href="../arthur-j-gallagher-data-breach-payout-date/">Arthur J. Gallagher</a>, <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim</a>, HSHS and AT&amp;T.</p>
+<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, <a href="../arthur-j-gallagher-data-breach-payout-date/">Arthur J. Gallagher</a>, <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim</a>, <a href="../att-data-breach-settlement-payout-date/">AT&amp;T</a>, <a href="../kaiser-settlement-payout-date/">Kaiser</a> and HSHS.</p>
 ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
