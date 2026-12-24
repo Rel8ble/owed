@@ -52,7 +52,7 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do T-Mobile, Cash App, Blue Cross, Cencora, AT&T, Rite Aid, Kaiser, 23andMe, Google Play and other settlements pay? Updated December 24, 2026.',
+    desc: 'When do T-Mobile, ATM fee, Cash App, Blue Cross, Cencora, AT&T, Rite Aid, Kaiser, 23andMe, Google Play and other settlements pay? Updated December 24, 2026.',
     body: `<p>Last updated December 24, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
@@ -60,6 +60,9 @@ ${table(open.slice(0, 8))}`
 <tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8.</td></tr>
 <tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
+<tr><td>ATM fees, Visa and Mastercard ($197.5M)</td><td>Jan 22, 2025</td><td><b>Digital payments canceled.</b> They went out April to June 2026, and the <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says all have been canceled, with no new date. See <a href="../atm-surcharge-settlement-payout-date/">ATM settlement details</a>.</td></tr>
+<tr><td>SunTrust overdraft fees, Georgia ($240M maximum)</td><td>Sep 14, 2026</td><td><b>Appears to have started</b> (one report, OpenClassActions). One person showed a Zelle payment of $63.91 dated Nov 25, 2026. Amounts differ by account.</td></tr>
+<tr><td>Zantac (GSK, Pfizer, Sanofi)</td><td>No public claim form</td><td><b>No public date.</b> Paid privately through each person's law firm. See <a href="../zantac-settlement-payout-date/">Zantac details</a>.</td></tr>
 <tr><td>Oracle privacy ($115M)</td><td>Oct 17, 2024</td><td><b>Paid or finishing.</b> The <a href="https://www.katzprivacysettlement.com/" rel="noopener">official site</a> gives $37.42 per valid claim, with payments due to finish by Dec 7, 2026.</td></tr>
 <tr><td>Equifax 2017 data breach</td><td>Jan 22, 2024</td><td><b>Final payments sent</b> in late 2024, per Equifax. See <a href="../equifax-settlement-payout-date/">Equifax details</a>.</td></tr>
 <tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent. See <a href="../kaiser-settlement-payout-date/">Kaiser details</a>.</td></tr>
@@ -104,6 +107,50 @@ ${table(open.slice(0, 8))}`
 <p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with T-Mobile.</p>
 <h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'atm-surcharge-settlement-payout-date',
+    title: 'ATM settlement payout date: why the digital payments were canceled',
+    desc: 'The $197.5M Visa and Mastercard ATM settlement paid from April to June 2026, then canceled its digital payments. What the official site says, and which ATM claim is still open.',
+    body: `<p><b>Short answer:</b> the $197.5 million Visa and Mastercard ATM fee settlement sent digital payments between April and June 2026. The <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says <b>all of those digital payments have since been canceled</b>, and it gives no new payment date. A second ATM settlement, for non-bank ATMs, is still <b>open for claims until February 10, 2027</b>. Checked December 24, 2026.</p>
+<h2>What the official site says</h2>
+<ul><li>Digital payments began April 6, 2026 and were issued through June 2026.</li><li>All digital payments have since been canceled. No reason is given.</li><li>Fake payment emails have been sent to class members. The site tells people not to click links in them.</li></ul>
+<p>It does not say whether canceled payments will be sent again, or what happens to money people had already redeemed.</p>
+<h2>If you filed and were never paid</h2>
+<ol><li>Do not use a link in an old or new payment email. Type atmclassaction.com into your browser yourself.</li><li>Open "Verify My Claim" there to look up your claim.</li><li>Use the site's Contact page to ask about your payment, and ask whether a paper check is possible.</li></ol>
+<p>In September 2026 some people told <a href="https://openclassactions.com/settlements/atm-fee-class-action-settlements.php" rel="noopener">OpenClassActions</a> they were paid after contacting the administrator about a claim that had been under review. Those are reader reports, not an official announcement.</p>
+<h2>Two ATM settlements, easy to mix up</h2>
+<div class="t"><table><thead><tr><th></th><th>Bank ATM fees (Mackmin)</th><th>Non-bank ATM fees (Burke)</th></tr></thead><tbody>
+<tr><td>Amount</td><td>$197.5 million</td><td>$167.5 million</td></tr>
+<tr><td>Claim deadline</td><td>Closed January 22, 2025</td><td><b>February 10, 2027</b></td></tr>
+<tr><td>Who</td><td>Paid a surcharge at a bank ATM and filed on time</td><td>Charged a surcharge at a non-bank ATM between October 24, 2007 and August 14, 2026</td></tr>
+<tr><td>Payments</td><td>Sent April to June 2026, then canceled</td><td>None yet</td></tr>
+<tr><td>Official site</td><td><a href="https://atmclassaction.com/" rel="noopener">atmclassaction.com</a></td><td><a href="https://www.nonbankatmsurchargesettlement.com/home" rel="noopener">nonbankatmsurchargesettlement.com</a></td></tr></tbody></table></div>
+<p>Only file if you really paid those fees. The claim form is a sworn statement.</p>
+<h2>How to spot a fake payment email</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Visa, Mastercard or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'zantac-settlement-payout-date',
+    title: 'Zantac settlement payout date: why there is no single date',
+    desc: 'Zantac settlements are private deals paid through each law firm, so no public payout date exists. What GSK and Keller Postman have said, and how to get your own date.',
+    body: `<p><b>Short answer:</b> there is no public Zantac payout date. These are private deals between drug makers and law firms, not a class action, so each person is paid through their own lawyer. There is <b>no public claim form</b>, and if you never had a case filed, no Zantac settlement owes you money. Checked December 24, 2026.</p>
+<h2>What is known</h2>
+<ul><li><b>GSK:</b> in October 2024 it <a href="https://us.gsk.com/en-us/media/press-releases/statement-zantac-ranitidine-litigation-settlement-agreements-reached" rel="noopener">agreed to pay up to $2.2 billion</a> to resolve about 80,000 state court cases handled by 10 law firms. The terms are confidential. GSK expected the deal to be fully carried out by mid 2025.</li><li><b>Is money moving?</b> <a href="https://settlementinsight.com/zantac-settlement-payout-date" rel="noopener">Settlement Insight</a>, citing GSK's filings, reports Zantac settlement payments of £672 million in 2024 and £1,195 million in 2025. That is money GSK paid out. It does not show how much has reached each person.</li><li><b>Pfizer and Sanofi</b> have also settled thousands of Zantac cases. We found no payment schedule from either.</li></ul>
+<h2>Keller Postman clients</h2>
+<p>The firm's <a href="https://www.kellerpostman.com/cases/zantac-ranitidine-litigation/" rel="noopener">Zantac page</a> covers its settlement with Pfizer. It says the settlement period for its qualified clients ended December 22, 2024, and that it expected payments 3 to 4 months later, barring delays. That page still showed the same text when we read it in December 2026, so treat it as old. It also says the firm was finalizing deals with other companies. Only the firm can tell you your own status.</p>
+<h2>How to get your own date</h2>
+<p>Write to your law firm and ask these five things:</p>
+<ol><li>Which companies has my case settled with, and was I accepted into each deal?</li><li>Have you received my signed release? Is any paperwork missing?</li><li>Has the money for my case reached you or the administrator?</li><li>Are medical liens (bills your insurer or Medicare wants repaid) still being worked out?</li><li>What are the fees and costs, and what is my estimated net amount?</li></ol>
+<p>If the firm does not answer in writing, your state bar can explain how to raise a concern about a lawyer.</p>
+<h2>Was your case dismissed?</h2>
+<p>Thousands of federal cases were dismissed after a December 2022 ruling on expert evidence. A dismissed case is not the same as a settled one, and an appeal is not a payout. Ask your lawyer which group you are in.</p>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to release settlement money. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on something else? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with GSK, Pfizer, Sanofi or Keller Postman.</p>
+<h2>Open settlements anyone can check</h2>
 ${table(open.slice(0, 8))}`
   }, {
     slug: 'equifax-settlement-payout-date',
