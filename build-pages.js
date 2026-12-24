@@ -8,6 +8,8 @@ const UPDATED = html.match(/const UPDATED = "([^"]+)"/)[1];
 
 // Extra facts, only where checked against news coverage or the settlement site
 const NOTES = {
+  'John Deere Right to Repair': 'The official site says claims must be submitted online or received by December 31, 2026. A mailed form has to arrive by then, so this late the online form is the safer choice.',
+  'Renkim Data Breach': 'You choose the $40 payment, payment for lost time up to $60, or up to $4,000 for losses you can document. A settlement news site says the form asks for an ID from your notice.',
   'Amazon Returns and Refunds': 'The court moved the claim deadline from December 1, 2026 to March 9, 2027, so many older articles show the wrong date. There are two groups. People in Subclass A are paid automatically and file nothing. People in Subclass B must file a claim, and settlement news sites say that takes the Notice ID, a code and return documents. Those sites also report that corrected notices are due out by January 8, 2027. The final approval hearing is June 21, 2027, so nobody is paid before then. The deadline, the two groups and the hearing date come from the official site.',
   'Capital One Cash Advance Fees': 'This is about cash advance fees on credit cards. It is separate from the Capital One 360 Savings settlement. No per-person estimate has been published. Two settlement news sites say the form asks for the Unique ID and PIN from your notice. The final approval hearing is set for May 6, 2027. The official site blocks automated reading, so these facts come from two settlement news sites.',
   'Puffy Mattress Discounts (California)': 'File the claim form if you want the $110 in cash. If you do nothing you get store credit instead. One form covers all of your orders.',

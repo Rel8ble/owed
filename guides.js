@@ -52,9 +52,16 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Rite Aid, HSHS, Gallagher, Harvard Pilgrim, AT&T, Google Play, Fortnite, 23andMe, Kaiser and other settlements pay? Status as of December 22, 2026.',
-    body: `<p>Status as of December 22, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do T-Mobile, Cash App, Blue Cross, Cencora, AT&T, Rite Aid, Kaiser, 23andMe, Google Play and other settlements pay? Updated December 24, 2026.',
+    body: `<p>Last updated December 24, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
+<tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
+<tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
+<tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8.</td></tr>
+<tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
+<tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
+<tr><td>Oracle privacy ($115M)</td><td>Oct 17, 2024</td><td><b>Paid or finishing.</b> The <a href="https://www.katzprivacysettlement.com/" rel="noopener">official site</a> gives $37.42 per valid claim, with payments due to finish by Dec 7, 2026.</td></tr>
+<tr><td>Equifax 2017 data breach</td><td>Jan 22, 2024</td><td><b>Final payments sent</b> in late 2024, per Equifax. See <a href="../equifax-settlement-payout-date/">Equifax details</a>.</td></tr>
 <tr><td>Kaiser Permanente web tracking</td><td>Mar 12, 2026</td><td><b>Paid.</b> The official site said on Nov 20, 2026 that checks and electronic payment emails have been sent. See <a href="../kaiser-settlement-payout-date/">Kaiser details</a>.</td></tr>
 <tr><td>23andMe data breach</td><td>Feb 17, 2026</td><td><b>Paid</b> (reported). Payments went out Sept 29 to 30, 2026, per the administrator as quoted in two news reports. Some claims were still under review in October.</td></tr>
 <tr><td>Apple Siri (Lopez, $95M)</td><td>Jul 2, 2025</td><td><b>Paid</b> (reported). Payments started Jan 23, 2026, per local news reports. This is not the newer Siri and Apple Intelligence case in the next line.</td></tr>
@@ -74,6 +81,48 @@ ${table(open.slice(0, 8))}`
 <h2>Why yours has not arrived</h2>
 <ul><li><b>An appeal.</b> One objector can hold up every payment for a year or more.</li><li><b>Your claim was flagged.</b> Look for a "deficiency" letter or email asking you to fix something. It has its own deadline.</li><li><b>Old contact details.</b> Tell the administrator if you moved or changed your email.</li><li><b>The email looked like spam.</b> Digital payments often come from a company name you do not know. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</li></ul>
 <p>Background on each step: <a href="../how-long-do-class-action-settlements-take-to-pay/">how long settlements take to pay</a>. Owed is not a law firm and is not affiliated with any company listed.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 't-mobile-settlement-second-payment',
+    title: 'T-Mobile settlement second payment: missing yours? The reported cutoff is December 30',
+    desc: 'A second T-Mobile data breach payment went out November 30, 2026. Who got it, the reported $108 amount, and the reported December 30 deadline to ask for a reissue.',
+    body: `<p><b>Short answer:</b> a second payment from the $350 million T-Mobile data breach settlement went out on <b>November 30, 2026</b>. If yours failed or never came, the deadline to ask for a reissue is reported as <b>December 30, 2026</b>. Checked December 24, 2026.</p>
+<p>The official site, <a href="https://www.t-mobilesettlement.com/" rel="noopener">t-mobilesettlement.com</a>, blocks automated reading, so these facts come from two reports that quote it: <a href="https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/" rel="noopener">Android Authority</a> and <a href="https://openclassactions.com/news/data-breaches/t-mobile-data-breach-settlement-residual-payment-november-2026.php" rel="noopener">OpenClassActions</a>. Confirm the dates there before you rely on them.</p>
+<h2>Who got the second payment</h2>
+<ul><li>People who filed a claim over the August 2021 breach. You did not have to do anything new.</li><li>OpenClassActions says only people whose first payment was delivered were included.</li><li>It came the same way as the first one, for example Zelle, direct deposit or a virtual prepaid card.</li></ul>
+<h2>How much?</h2>
+<p>The administrator has not published an amount. Many people report getting $108. That comes from consumer posts and one emailed notice, not from an official source, and yours may differ.</p>
+<h2>If yours is missing</h2>
+<ol><li>Search your email, including spam, for "T-Mobile Data Breach Settlement" and "prepaid". Prepaid cards have been redeemed through MyPrepaidCenter.</li><li>Check the account or app that received your first payment, around November 30.</li><li>Moved, or closed that account? Open the official site yourself and use its contact details to ask for a reissue. Do it before December 30.</li><li>Have your claim number and your current address ready.</li></ol>
+<h2>Dates to know</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happens</th></tr></thead><tbody>
+<tr><td>November 30, 2026</td><td>Second payment sent</td></tr><tr><td>December 30, 2026</td><td>Last day to ask for a reissue (one report)</td></tr><tr><td>January 29, 2027</td><td>Uncashed checks from this round become void (one report)</td></tr></tbody></table></div>
+<h2>Can I still file a claim?</h2>
+<p>No. Claims are closed, and this round did not reopen them.</p>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with T-Mobile.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'equifax-settlement-payout-date',
+    title: 'Equifax settlement payout date: the old breach case has paid, a new one closes December 28',
+    desc: 'Two Equifax settlements get mixed up. The 2017 data breach case sent final payments in late 2024. The credit score case takes claims until December 28, 2026.',
+    body: `<p><b>Short answer:</b> there are two. The 2017 <b>data breach</b> settlement sent its final payments between November 7 and December 20, 2024, and we found no new round announced for 2026. The separate <b>credit score error</b> settlement has not paid anyone yet and still takes claims until <b>December 28, 2026</b>. Checked December 24, 2026.</p>
+<div class="t"><table><thead><tr><th></th><th>2017 data breach</th><th>2022 credit score error</th></tr></thead><tbody>
+<tr><td>Who</td><td>People hit by the 2017 breach</td><td>Equifax sent a wrong score or credit attribute about you to a lender or other third party, March 17 to April 8, 2022</td></tr>
+<tr><td>Claims</td><td>Closed January 22, 2024</td><td><b>Open until December 28, 2026</b></td></tr>
+<tr><td>Payment</td><td>Final payments sent in late 2024</td><td>None yet</td></tr></tbody></table></div>
+<h2>The data breach settlement</h2>
+<ul><li><a href="https://www.equifax.com/newsroom/all-news/-/story/equifax-statement-on-court-appointed-third-party-settlement-administrator-distributing-final-payments-in-the-data-breach-settlement/" rel="noopener">Equifax said</a> the court-appointed administrator was making the final payments between November 7 and December 20, 2024.</li><li>The <a href="https://www.ftc.gov/enforcement/refunds/equifax-data-breach-settlement" rel="noopener">FTC page</a> says the extra payments were to come as prepaid cards.</li><li><b>Still free:</b> the FTC says people affected by the breach can get identity restoration help until January 2029, even if they never filed a claim.</li><li><b>Payment questions:</b> 1-833-759-2982. The FTC says real emails come from addresses ending in equifaxbreachsettlement.com.</li></ul>
+<h2>The credit score settlement</h2>
+<p>The listed payment is $95 to $280, which is an estimate that depends on how many people file. Filing online asks for the claim ID and PIN from your notice. See <a href="../equifax-credit-score-error-settlement/">who qualifies and the official site</a>. Being part of the 2017 breach does not put you in this one.</p>
+<h2>Credit reports</h2>
+<p>The FTC says everyone in the US can get 7 free Equifax credit reports a year through 2026 at annualcreditreport.com. The end of the year is close, so use it now.</p>
+<h2>Watch for scams</h2>
+<p>Nobody needs a fee, a password or a one-time code to send you a settlement payment. See <a href="../is-my-settlement-email-real/">how to check a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Equifax.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
@@ -237,7 +286,7 @@ ${embed.replace(' loading="lazy"', '')}
     title: 'Class action settlement deadlines through January 2027',
     desc: `${soon.length} class action settlements with claim deadlines through January 31, 2027: deadline, listed payout and whether you need proof.`,
     body: `<p>These ${soon.length} settlements stop taking claims on or before January 31, 2027. ${noProof.length} of them do not need receipts for the basic claim. Open a name to see who qualifies and the official site.</p>
-<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, <a href="../arthur-j-gallagher-data-breach-payout-date/">Arthur J. Gallagher</a>, <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim</a>, <a href="../att-data-breach-settlement-payout-date/">AT&amp;T</a>, <a href="../kaiser-settlement-payout-date/">Kaiser</a> and HSHS.</p>
+<p>Already filed and waiting for money? See <a href="../class-action-settlement-payout-dates/">payout dates for settlements that have closed</a>, including <a href="../t-mobile-settlement-second-payment/">T-Mobile</a>, <a href="../equifax-settlement-payout-date/">Equifax</a>, <a href="../rite-aid-settlement-payout-date/">Rite Aid</a>, <a href="../arthur-j-gallagher-data-breach-payout-date/">Arthur J. Gallagher</a>, <a href="../harvard-pilgrim-settlement-payout-date/">Harvard Pilgrim</a>, <a href="../att-data-breach-settlement-payout-date/">AT&amp;T</a>, <a href="../kaiser-settlement-payout-date/">Kaiser</a> and HSHS.</p>
 ${table(soon)}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
@@ -247,9 +296,9 @@ ${table(soon)}
     const np = rows.filter(r => r[4] === 'n');
     return {
       slug: `settlement-deadlines-${m.slug}`,
-      title: `Class action settlement deadlines in ${m.label}`,
+      title: m.ym === '2026-12' && rows.length ? `Class action settlements closing this week: the last ${rows.length} deadlines of December 2026` : `Class action settlement deadlines in ${m.label}`,
       desc: `${rows.length} open class action settlements with claim deadlines in ${m.label}: the date, listed payout and whether you need proof.`,
-      body: `<p>${rows.length ? `These ${rows.length} settlements stop taking claims during ${m.label}. ${np.length} of them do not need receipts for the basic claim.` : `No open settlement on our list closes in ${m.label} right now.`} Open a name to see who qualifies and the official claim site.</p>
+      body: `<p>${m.ym === '2026-12' && rows.length ? `The last ${rows.length} claim deadlines of 2026 on our list run from ${nice(rows[0][3])} to ${nice(rows[rows.length - 1][3])}. ` : ''}${rows.length ? `These ${rows.length} settlements stop taking claims during ${m.label}. ${np.length} of them do not need receipts for the basic claim.` : `No open settlement on our list closes in ${m.label} right now.`} Open a name to see who qualifies and the official claim site.</p>
 ${rows.length ? table(rows) : ''}
 <h2>Before you file</h2>
 <ul><li>Read who qualifies first. Claim forms are signed under penalty of perjury.</li><li>Find your notice. Many data breach claims ask for the ID and PIN printed on it.</li><li>A figure marked "up to" is usually for losses you can document. The no-paperwork payment is often much smaller.</li><li>Do not wait for the last day. Mailed forms usually have to be postmarked by the deadline.</li></ul>
