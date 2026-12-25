@@ -62,6 +62,8 @@ ${table(open.slice(0, 8))}`
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
 <tr><td>ATM fees, Visa and Mastercard ($197.5M)</td><td>Jan 22, 2025</td><td><b>Digital payments canceled.</b> They went out April to June 2026, and the <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says all have been canceled, with no new date. See <a href="../atm-surcharge-settlement-payout-date/">ATM settlement details</a>.</td></tr>
 <tr><td>SunTrust overdraft fees, Georgia ($240M maximum)</td><td>Sep 14, 2026</td><td><b>Appears to have started</b> (one report, OpenClassActions). One person showed a Zelle payment of $63.91 dated Nov 25, 2026. Amounts differ by account.</td></tr>
+<tr><td>People Data Labs, Colorado cell numbers ($6.36M)</td><td>Sep 29, 2026</td><td><b>Appears to have started</b> (one report, OpenClassActions). One person showed $382.27 by PayPal dated Dec 11, 2026. See <a href="../people-data-labs-settlement-payout-date/">People Data Labs details</a>.</td></tr>
+<tr><td>Poppi soda ($8.9M)</td><td>Sep 26, 2025</td><td><b>Appears to have started</b> about Dec 1, 2026 (one report, OpenClassActions). People show small amounts such as $1.98 and $5.30. See <a href="../poppi-settlement-payout-date/">Poppi details</a>.</td></tr>
 <tr><td>Zantac (GSK, Pfizer, Sanofi)</td><td>No public claim form</td><td><b>No public date.</b> Paid privately through each person's law firm. See <a href="../zantac-settlement-payout-date/">Zantac details</a>.</td></tr>
 <tr><td>Oracle privacy ($115M)</td><td>Oct 17, 2024</td><td><b>Paid or finishing.</b> The <a href="https://www.katzprivacysettlement.com/" rel="noopener">official site</a> gives $37.42 per valid claim, with payments due to finish by Dec 7, 2026.</td></tr>
 <tr><td>Equifax 2017 data breach</td><td>Jan 22, 2024</td><td><b>Final payments sent</b> in late 2024, per Equifax. See <a href="../equifax-settlement-payout-date/">Equifax details</a>.</td></tr>
@@ -130,6 +132,52 @@ ${table(open.slice(0, 8))}`
 <h2>How to spot a fake payment email</h2>
 <p>A real settlement payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Visa, Mastercard or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'people-data-labs-settlement-payout-date',
+    title: 'People Data Labs settlement payout date: first payments reported in December 2026',
+    desc: 'A PayPal payment from the $6.36M People Data Labs settlement was reported on December 11, 2026. Who gets paid, what is confirmed, and how to reach the administrator.',
+    body: `<p><b>Short answer:</b> payments <b>appear to have started</b>. One person who filed a claim showed a PayPal payment of $382.27 dated <b>December 11, 2026</b>. That comes from one report, and the <a href="https://pdlsettlement.com/" rel="noopener">official site</a> has not posted a payment date. Claims closed September 29, 2026. Checked December 24, 2026.</p>
+<h2>What is confirmed and what is reported</h2>
+<div class="t"><table><thead><tr><th>Fact</th><th>Source</th></tr></thead><tbody>
+<tr><td>The fund is $6,362,167, and what is left after costs and fees is split <b>equally</b> between valid claims</td><td>Official notice</td></tr>
+<tr><td>Claim deadline was September 29, 2026</td><td>Official site</td></tr>
+<tr><td>The schedule has payments beginning 10 days after final judgment</td><td><a href="https://www.classaction.org/media/pdl-prelim-approval.pdf" rel="noopener">Court order of June 30, 2026</a></td></tr>
+<tr><td>Final approval and judgment came on November 17, 2026</td><td>One report, <a href="https://openclassactions.com/news/people-data-labs-settlement-paypal-payments-december-2026.php" rel="noopener">OpenClassActions</a></td></tr>
+<tr><td>$382.27 arrived by PayPal on December 11, 2026</td><td>One person's payment notice, same report</td></tr></tbody></table></div>
+<p>When we read the official site on December 24, it still described the approval decision as ahead. The notice also says payments wait for any appeals to end. We found no report of an appeal.</p>
+<h2>How much will I get?</h2>
+<p>No official amount per person has been published. The money is shared equally, so other approved claims may be close to the reported $382.27, but one payment notice does not prove that.</p>
+<h2>Who gets paid</h2>
+<p>Only people who filed a valid claim on time. The case covers people in the People Data Labs database with a Colorado area code and a Colorado location, whose information was disclosed at least once between September 2022 and March 3, 2026.</p>
+<h2>If yours has not come</h2>
+<ol><li>Search your email and spam folder for "Cochrane v People Data Labs". That is the name on the reported PayPal notice.</li><li>Check the account you picked on your claim form. <a href="https://www.claimdepot.com/settlements/pdl-settlement" rel="noopener">ClaimDepot</a> lists the choices as PayPal, Venmo, Zelle and a mailed check.</li><li>Still nothing, or you moved? Contact the administrator, Simpluris, at info@PDLSettlement.com or (833) 421-7342.</li></ol>
+<h2>A similar case is still open</h2>
+<p>${(() => { const r = open.find(r => /^Spokeo/.test(r[0])); return r ? `The ${link(r)} settlement is also about people-search listings, and it covers several states. Only file if you fit its rules.` : 'See the open settlements below.'; })()}</p>
+<h2>Is the email real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Open PayPal or the settlement site yourself and look there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with People Data Labs or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'poppi-settlement-payout-date',
+    title: 'Poppi settlement payout date: why people report $1.98 and $5.30',
+    desc: 'Payments from the $8.9M Poppi soda settlement were reported from December 1, 2026. What amounts people show, how the $16 cap works, and what to do if yours is missing.',
+    body: `<p><b>Short answer:</b> payments from the $8.9 million Poppi settlement <b>appear to have started around December 1, 2026</b>. People have reported small amounts, including <b>$1.98</b> and <b>$5.30</b>. Neither is an official figure. Claims closed September 26, 2025. Checked December 24, 2026.</p>
+<p>The official site, poppisettlement.com, blocks automated reading, so we could not check it. The payment details come from one report by <a href="https://openclassactions.com/news/poppi-settlement-payments-december-2026.php" rel="noopener">OpenClassActions</a>, which says it could not confirm them with the administrator.</p>
+<h2>Why the amounts are so small</h2>
+<p>The settlement set a price for each product, then said payments can go up or down with the number of valid claims. These are the starting figures listed by <a href="https://www.classaction.org/news/8.9m-poppi-settlement-resolves-class-action-lawsuit-over-gut-healthy-claims" rel="noopener">ClassAction.org</a>:</p>
+<div class="t"><table><thead><tr><th>Bought</th><th>Up to</th></tr></thead><tbody>
+<tr><td>Single can</td><td>$0.75</td></tr><tr><td>4-pack</td><td>$3</td></tr><tr><td>8-pack</td><td>$6</td></tr><tr><td>12 or 15-pack</td><td>$9</td></tr><tr><td>Most you could claim with no receipt</td><td>$16</td></tr></tbody></table></div>
+<p>The same source lists a $5 minimum, also subject to that adjustment. That may be why some people show less than $5, but we found no official explanation.</p>
+<h2>If yours has not come</h2>
+<ol><li>Search your email and spam folder for "VNGR Beverage Litigation Settlement Fund". That is the name on the reported notice, and VNGR Beverage is the company behind Poppi.</li><li>Check the payment method you picked on your claim, or your mail if you asked for a check.</li><li>Type poppisettlement.com into your browser and use its contact details to ask the administrator, Verita Global.</li></ol>
+<h2>Can I still file?</h2>
+<p>No. The deadline was September 26, 2025, and there is nothing new to file.</p>
+<h2>Is the email real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Open PayPal or the settlement site yourself and look there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Poppi or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
