@@ -52,8 +52,8 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do T-Mobile, ATM fee, Cash App, Blue Cross, Cencora, AT&T, Rite Aid, Kaiser, 23andMe, Google Play and other settlements pay? Updated December 24, 2026.',
-    body: `<p>Last updated December 24, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 25, 2026.',
+    body: `<p>Last updated December 25, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
 <tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
@@ -61,7 +61,9 @@ ${table(open.slice(0, 8))}`
 <tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
 <tr><td>ATM fees, Visa and Mastercard ($197.5M)</td><td>Jan 22, 2025</td><td><b>Digital payments canceled.</b> They went out April to June 2026, and the <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says all have been canceled, with no new date. See <a href="../atm-surcharge-settlement-payout-date/">ATM settlement details</a>.</td></tr>
-<tr><td>SunTrust overdraft fees, Georgia ($240M maximum)</td><td>Sep 14, 2026</td><td><b>Appears to have started</b> (one report, OpenClassActions). One person showed a Zelle payment of $63.91 dated Nov 25, 2026. Amounts differ by account.</td></tr>
+<tr><td>SunTrust overdraft fees, Georgia ($240M maximum)</td><td>Sep 14, 2026</td><td><b>Paying now.</b> Payments began Nov 25, 2026 by check and Zelle, per the official site. Amounts differ by account. See <a href="../suntrust-overdraft-settlement-payout-date/">SunTrust details</a>.</td></tr>
+<tr><td>Google cellular data, California Android users ($350M)</td><td>No claim needed</td><td><b>Paying</b> (reported). People show $14.27 by Zelle and PayPal since Dec 9, 2026. See <a href="../cellular-data-class-action-settlement-payment/">the $14.27 payment explained</a>.</td></tr>
+<tr><td>Google cellular data, other states ($135M)</td><td>No claim needed</td><td><b>Waiting on appeals</b> (one report, Settlement Insight). Approved Aug 21, 2026.</td></tr>
 <tr><td>People Data Labs, Colorado cell numbers ($6.36M)</td><td>Sep 29, 2026</td><td><b>Appears to have started</b> (one report, OpenClassActions). One person showed $382.27 by PayPal dated Dec 11, 2026. See <a href="../people-data-labs-settlement-payout-date/">People Data Labs details</a>.</td></tr>
 <tr><td>Poppi soda ($8.9M)</td><td>Sep 26, 2025</td><td><b>Appears to have started</b> about Dec 1, 2026 (one report, OpenClassActions). People show small amounts such as $1.98 and $5.30. See <a href="../poppi-settlement-payout-date/">Poppi details</a>.</td></tr>
 <tr><td>Zantac (GSK, Pfizer, Sanofi)</td><td>No public claim form</td><td><b>No public date.</b> Paid privately through each person's law firm. See <a href="../zantac-settlement-payout-date/">Zantac details</a>.</td></tr>
@@ -183,6 +185,63 @@ ${table(open.slice(0, 8))}`
 <h2>Is the email real?</h2>
 <p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Open PayPal or the settlement site yourself and look there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with People Data Labs or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'suntrust-overdraft-settlement-payout-date',
+    title: 'SunTrust overdraft settlement payout date: payments began November 25, 2026',
+    desc: 'The $240M Georgia SunTrust overdraft settlement started paying on November 25, 2026 by check and Zelle. How the amount is worked out, and how to ask for a check reissue.',
+    body: `<p><b>Short answer:</b> payments <b>began on November 25, 2026</b>, by check and by Zelle, according to the <a href="https://suntrustoverdraftclassaction.com/" rel="noopener">official site</a>. Only people who sent a valid claim form by September 14, 2026 are paid. The site gives a start date but no end date. Checked December 25, 2026.</p>
+<h2>How much will I get?</h2>
+<p>There is no single amount. It depends on the overdraft fees charged to your own account. This is how the official site describes the court-approved plan:</p>
+<ol><li>Add up the account's overdraft fees that count and were never refunded.</li><li>Add 7% simple interest a year, up to December 31, 2025.</li><li>Give the account its share of the fund, based on that total compared with every other account in the class.</li><li>If the result is under $5, pay $5.</li></ol>
+<p>One person showed a Zelle payment of $63.91 dated November 25, per <a href="https://openclassactions.com/news/suntrust-overdraft-settlement-payments-zelle-november-2026.php" rel="noopener">OpenClassActions</a>. That is one account, so it says little about yours.</p>
+<h2>Why a joint account may pay you half</h2>
+<p>If only one account holder sent a claim form, that person gets the full payment for the account. If more than one did, the payment is split equally between them.</p>
+<h2>If yours is missing or wrong</h2>
+<div class="t"><table><thead><tr><th>Problem</th><th>What the official site says to do</th></tr></thead><tbody>
+<tr><td>Zelle payment problem</td><td>Contact your bank directly</td></tr>
+<tr><td>Check lost or needs to be reissued</td><td>Ask in writing: SunTrust Overdraft Class Action, Settlement Administrator, PO Box 2873, Portland, OR 97208-2873</td></tr>
+<tr><td>Name on the check changed</td><td>Send proof, such as a marriage certificate or court papers</td></tr>
+<tr><td>The person has died</td><td>Send papers showing you are the beneficiary of the estate</td></tr>
+<tr><td>You moved</td><td>Tell the administrator at 1-877-239-8765 or at the address above</td></tr></tbody></table></div>
+<p>The parts of the site we read did not give a last day to cash a check or ask for a new one. Look for a date printed on the check, and do not wait.</p>
+<h2>Who the settlement covers</h2>
+<ul><li>You had a SunTrust account that was not closed before June 1, 2010.</li><li>Between July 12, 2006 and April 15, 2014 you had an overdraft of $500 or less from an ATM or debit card transaction, paid a fee for it, and were not refunded.</li><li>You were a Georgia citizen on July 12, 2010 and stayed one through October 6, 2017.</li></ul>
+<h2>Can I still file?</h2>
+<p>No. Claims closed September 14, 2026. Some news stories from December say the process closed in October, but the official site gives September 14.</p>
+<h2>What about SunTrust customers outside Georgia?</h2>
+<p>This case is Bickerstaff v. SunTrust Bank, in the State Court of Fulton County, and it covers Georgia citizens only. SunTrust, now part of Truist, denies wrongdoing.</p>
+<h2>Is the Zelle message real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Open your bank app yourself and look there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with SunTrust, Truist or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'cellular-data-class-action-settlement-payment',
+    title: 'Got $14.27 from "Cellular Data Class Action"? What the payment is',
+    desc: 'A $14.27 Zelle or PayPal payment from the Cellular Data Class Action is reported to be the $350M California Google Android settlement. Who gets it and what to do if yours was returned.',
+    body: `<p><b>Short answer:</b> it matches the <b>$350 million California settlement with Google</b> over Android phones using cellular data in the background (Csupo v. Google). People reported <b>$14.27</b> by Zelle and PayPal from <b>December 9, 2026</b>. No claim form was needed, which is why the money can come as a surprise. Checked December 25, 2026.</p>
+<p>The <a href="https://www.cellulardataclassaction.com/" rel="noopener">official site</a> confirms the case and the $350 million. The pages we read there on December 25 did not mention payments starting or any amount per person. Those details come from <a href="https://openclassactions.com/news/google-csupo-cellular-data-settlement-payments-sent-december-2026.php" rel="noopener">OpenClassActions</a> and <a href="https://settlementinsight.com/news/csupo-google-cellular-data-deposits-14-27-december-9-2026" rel="noopener">Settlement Insight</a>, based on payments people received.</p>
+<h2>What the reported messages say</h2>
+<ul><li><b>Sender:</b> Cellular Data Class Action Settlement Administrator</li><li><b>Zelle memo:</b> "Your Cellular Data Class Action settlement payment was sent via Zelle."</li></ul>
+<p>A scammer can copy those words, so a match is not proof. Open your bank app or PayPal yourself and see if the money is there.</p>
+<h2>Who gets paid</h2>
+<p>People who lived in California and used an Android phone with a cellular data plan at any time from August 9, 2016 until the settlement was approved, unless they opted out by May 15, 2025. News reports date the approval to February 24, 2026. Google denies the claims.</p>
+<h2>My PayPal payment went back. Is it gone?</h2>
+<p>Two people posted PayPal notices saying to accept the money by December 18 or December 20, 2026, or it would <a href="https://settlementinsight.com/news/csupo-cellular-data-paypal-14-27-claim-by-december-18-2026" rel="noopener">return to the sender</a>. Your own notice may show another date. We found no official rule on sending a returned payment again, so ask the administrator:</p>
+<ul><li>Phone: 1-844-440-3947</li><li>Mail: Cellular Data Class Action, c/o Settlement Administrator, 1650 Arch Street, Suite 2210, Philadelphia, PA 19103</li></ul>
+<h2>I lived in California and got nothing</h2>
+<ol><li>Search your email and spam folder for "Cellular Data Class Action" and "Csupo".</li><li>Check Zelle, PayPal and Venmo, including ones tied to an old email or phone number.</li><li>The form to choose a payment method closed December 5, 2026. The administrator is reported to be trying Zelle, PayPal or Venmo for people who did not fill it in.</li><li>Still nothing? Call the number above and ask which contact details they have for you.</li></ol>
+<h2>Do not mix it up with the other Google case</h2>
+<div class="t"><table><thead><tr><th></th><th>California (Csupo)</th><th>Rest of the US (Taylor)</th></tr></thead><tbody>
+<tr><td>Amount</td><td>$350 million</td><td>$135 million</td></tr>
+<tr><td>Status</td><td>Payments reported since December 9, 2026</td><td>Approved August 21, 2026, waiting on appeals (reported)</td></tr>
+<tr><td>Official site</td><td><a href="https://www.cellulardataclassaction.com/" rel="noopener">cellulardataclassaction.com</a></td><td><a href="https://www.federalcellularclassaction.com/" rel="noopener">federalcellularclassaction.com</a></td></tr></tbody></table></div>
+<p>Neither one is the Google Play Store or Google Assistant settlement. Those are on our <a href="../class-action-settlement-payout-dates/">payout dates list</a>.</p>
+<h2>Is it a scam?</h2>
+<p>The settlement is real, but fake messages can use its name. A real payment never needs a fee, a password or a one-time code, and nobody needs you to send money back. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Owed is not a law firm and is not affiliated with Google or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
