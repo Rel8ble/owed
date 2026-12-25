@@ -76,7 +76,7 @@ ${table(open.slice(0, 8))}`
 <tr><td>Avast (FTC refunds)</td><td>Jun 5, 2025</td><td><b>Paid.</b> The FTC says refunds went out in December 2025 and October 2026 and all available funds have been sent.</td></tr>
 <tr><td>Fortnite / Epic Games (FTC refunds)</td><td>Jul 9, 2025</td><td><b>Paying in rounds.</b> The FTC sent rounds in December 2024 and June 2025 and says more payments are expected. No date given for the next one.</td></tr>
 <tr><td>Rite Aid data breach ($6.8M)</td><td>Jul 7, 2025</td><td><b>Waiting, no payment date announced.</b> Final approval was granted July 2025. See <a href="../rite-aid-settlement-payout-date/">Rite Aid details</a>. The settlement website no longer loads, and we found no report of payments as of December 2026.</td></tr>
-<tr><td>HSHS (Hospital Sisters) data breach ($7.6M)</td><td>Nov 14, 2025</td><td><b>Unclear.</b> Approved Dec 10, 2025. We found no official payment announcement, but unverified reader comments under local news stories suggest some payments may have gone out in 2026. The settlement website no longer loads. The court notice lists the administrator at (844) 496-1105.</td></tr>
+<tr><td><a href="../hshs-settlement-payout-date/">HSHS (Hospital Sisters) data breach</a> ($7.6M)</td><td>Nov 14, 2025</td><td><b>Unclear.</b> Approved Dec 10, 2025. We found no official payment announcement, but unverified reader comments under local news stories suggest some payments may have gone out in 2026. The settlement website no longer loads. The court notice lists the administrator at (844) 496-1105.</td></tr>
 <tr><td>Google Play Store (state attorneys general, $700M)</td><td>No claim needed for most people</td><td><b>Waiting.</b> Final order signed Aug 18, 2026. As of early December the settlement site said payments had not started, per two reports. Payments go out automatically by PayPal or Venmo.</td></tr>
 <tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Approved Oct 2, 2026, but on Dec 16 the court said it had not yet entered a final judgment. The administrator said in November that payments are not expected in 2026. See <a href="../att-data-breach-settlement-payout-date/">AT&amp;T details</a>.</td></tr>
 <tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
@@ -132,6 +132,31 @@ ${table(open.slice(0, 8))}`
 <h2>How to spot a fake payment email</h2>
 <p>A real settlement payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Visa, Mastercard or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'hshs-settlement-payout-date',
+    title: 'HSHS data breach settlement payout date: what is known about the $7.6M payments',
+    desc: 'The $7.6M Hospital Sisters (HSHS) data breach settlement was approved December 10, 2025. No official payment date is public. Expected amounts, contacts and what to do.',
+    body: `<p><b>Short answer:</b> we found <b>no official payment date and no confirmed report that payments went out</b>. The court gave final approval on <b>December 10, 2025</b>. Claims closed November 14, 2025, so only people who already filed can be paid. Checked December 25, 2026.</p>
+<p><b>The settlement website did not load when we tried it on December 25.</b> The court notice also gives a phone number and a mailing address, both listed below.</p>
+<h2>What is confirmed and what is not</h2>
+<div class="t"><table><thead><tr><th>Fact</th><th>Source</th></tr></thead><tbody>
+<tr><td>Final approval on December 10, 2025, after a December 4 hearing</td><td><a href="https://www.illinoistimes.com/news/court-finalizes-hshs-settlement/" rel="noopener">Illinois Times</a>, January 2026</td></tr>
+<tr><td>Payments are sent after final approval and after any appeals are resolved</td><td><a href="https://www.classaction.org/media/in-re-hospital-sisters-health-system-data-breach-litigation-notice.pdf" rel="noopener">Court notice</a></td></tr>
+<tr><td>Average payments of $40 to $50 for about 80,000 people</td><td>Estimate by a lawyer for the patients, same Illinois Times story</td></tr>
+<tr><td>Some people were paid in 2026</td><td><b>Not confirmed.</b> We have only seen unverified reader comments under local news stories</td></tr>
+<tr><td>A payment date</td><td><b>None found.</b> Settlement Insight, a news site that tracks the case, showed no payment reports from readers on December 25</td></tr></tbody></table></div>
+<h2>How much will I get?</h2>
+<ul><li><b>No documents:</b> an equal share of what is left after costs and other claims. The $40 to $50 figure is an average estimate, not a promise.</li><li><b>Documented losses:</b> up to $5,000 for losses between August 16, 2023 and November 14, 2025 that you proved with your claim.</li></ul>
+<h2>Who gets paid</h2>
+<p>People whose information was exposed in the Hospital Sisters Health System cyberattack of August 16 to 27, 2023, and who sent a valid claim by November 14, 2025. HSHS runs hospitals in Illinois and Wisconsin. The company denied wrongdoing.</p>
+<h2>If you filed and nothing came</h2>
+<ol><li>Search your email and spam folder for "HSHS" and "Hospital Sisters", and check the payment account you picked on the claim form.</li><li>Call the settlement administrator at (844) 496-1105. Ask if your claim was approved, whether payments have been sent, and which address or account they have for you.</li><li>Moved since you filed? Write to HSHS Data Incident Settlement, c/o Settlement Administrator, P.O. Box 25226, Santa Ana, CA 92799-9958, and keep a copy.</li><li>If the phone line does not help, the lawyers for the class are named in the court notice above.</li></ol>
+<p>The phone number and address come from the 2025 court notice. We have not called to test them.</p>
+<h2>Watch for fake messages</h2>
+<p>When a settlement site goes quiet, look-alike emails are easier to fall for. A real payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with HSHS or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
