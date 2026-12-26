@@ -48,6 +48,33 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
 <h2>Settlements that are open now</h2>
 ${table(open.slice(0, 8))}`
   }, {
+    slug: 'amazon-prime-dc-settlement-refund',
+    title: 'Amazon Prime DC settlement refund: who gets paid and how to pick your payment',
+    desc: 'Amazon Prime refunds for DC ZIP codes 20019 and 20020 opened on December 23, 2026. Who is covered, the real email address, the May 20, 2027 date and when the money comes.',
+    body: `<p><b>Short answer:</b> if you paid for Amazon Prime with a default delivery address in DC ZIP code <b>20019 or 20020</b> between June 9, 2022 and April 5, 2026, you may get part of your Prime fees back. Notices are going out now. Pick a payment method and the refund comes <b>within 60 days</b>. This is from the <a href="https://oag.dc.gov/release/attorney-general-schwalb-announces-amazon-prime" rel="noopener">DC Attorney General's announcement of December 23, 2026</a>. Checked December 26, 2026.</p>
+<h2>Who is covered</h2>
+<ul><li>You were a paid Prime member with a default delivery address in 20019 or 20020 at some point in those dates.</li><li>You paid more than $5 for Prime in that time.</li></ul>
+<p>Moved away since, or canceled Prime? The Attorney General says current and former members are being notified.</p>
+<h2>Why Amazon is paying</h2>
+<p>The Attorney General sued in 2024, saying Amazon left these two ZIP codes out of its own faster delivery service without telling people, while still charging the full Prime price. Amazon agreed to pay $7.25 million in refunds and $1 million in penalties.</p>
+<h2>What to do</h2>
+<ol><li>Search the email account tied to your Prime membership for the subject line <b>"DC Prime Subscription Settlement"</b>. The Attorney General says the real sender is dcsubscriptionsettlement@e.epiqnotice.com.</li><li>No email? Check your paper mail. Letters go to people with no email on file or whose email bounced.</li><li>Type the official address yourself: <a href="https://www.dcsubscriptionsettlement.com/" rel="noopener">dcsubscriptionsettlement.com</a>. Enter the ID and PIN from your notice and choose how you want to be paid.</li><li>No notice, but you think you are covered? Write to admin@dcsubscriptionsettlement.com.</li></ol>
+<h2>Dates to know</h2>
+<div class="t"><table><thead><tr><th>When</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Now</td><td>Notices are being sent and payment choices are open</td></tr>
+<tr><td>Within 60 days of your choice</td><td>Your refund is sent</td></tr>
+<tr><td>May 20, 2027</td><td>Last day to choose, per the <a href="https://www.classaction.org/media/amazon-prime-dc-delivery-settlement-notice-2026.pdf" rel="noopener">settlement notice</a></td></tr>
+<tr><td>May 2027</td><td>If you did nothing, the administrator tries your Prime account or mails a check to your last known address</td></tr></tbody></table></div>
+<h2>How much will I get?</h2>
+<p>Part of the Prime fees you paid while the delivery exclusion was in place, so it differs by person. Your notice shows your amount.</p>
+<h2>This is not the national Amazon refund</h2>
+<p>Two other Amazon payouts are easy to mix up with this one. The FTC's Amazon Prime refunds are about sign-ups and cancellations and cover the whole country. The <a href="../amazon-returns-and-refunds-settlement/">Amazon returns and refunds settlement</a> is about missing refunds. Being in one does not put you in another.</p>
+<h2>Watch for fakes</h2>
+<p>You never pay to receive this refund, and nobody needs your Amazon password. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Amazon, the Attorney General or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'class-action-claim-id-or-pin',
     title: 'Lost your class action claim ID or PIN? How to file without it',
     desc: 'Where to find a class action claim ID or PIN, how to file if you lost the notice, and which open settlements ask for one.',
@@ -120,6 +147,7 @@ ${table(open.slice(0, 8))}`
 <tr><td>Super Ego Holding truck drivers</td><td>No claim form yet</td><td><b>No payout date.</b> One report says a tentative settlement was reached Dec 11, 2026. Nothing has been approved. See <a href="../super-ego-holding-lawsuit-payout-date/">Super Ego details</a>.</td></tr>
 <tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
 <tr><td>Google Assistant privacy ($68M)</td><td>Aug 27, 2026</td><td><b>Waiting.</b> Final approval Oct 13, 2026. No payment date announced yet.</td></tr>
+<tr><td>Amazon Prime delivery, Washington DC ($7.25M)</td><td>No claim form. Choose payment by May 20, 2027</td><td><b>Refunds open</b> since Dec 23, 2026, per the DC Attorney General. Sent within 60 days of choosing a payment method. See <a href="../amazon-prime-dc-settlement-refund/">DC Prime details</a>.</td></tr>
 <tr><td>Amazon Prime (FTC refunds, not a class action)</td><td>Jul 27, 2026</td><td><b>Paying in rounds.</b> The FTC says refunds will arrive by April 2027. Payments expire 60 days after they are sent.</td></tr>
 </tbody></table></div>
 <h2>Why yours has not arrived</h2>
