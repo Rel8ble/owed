@@ -114,11 +114,14 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 26, 2026.',
-    body: `<p>Last updated December 26, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
+    body: `<p>Last updated December 27, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
 <tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
+<tr><td>YouTube Face Blur, Illinois ($6M)</td><td>Nov 30, 2025</td><td><b>Second payment sent</b> (reported). About $1,000 from Nov 25, 2026, after $991.86 in May. See <a href="../youtube-face-blur-settlement-second-payment/">YouTube Face Blur details</a>.</td></tr>
+<tr><td>Hetero, Aurobindo and Vivimed blood pressure pills ($15.26M)</td><td>Jun 2, 2026</td><td><b>Paying</b> since Dec 2, 2026 (reported). Two people showed $321.30 and $514.08 by Venmo. See <a href="../hetero-aurobindo-vivimed-settlement-payment/">what this payment is</a>.</td></tr>
+<tr><td>Werner truck drivers ($18M)</td><td>No claim needed</td><td><b>Checks going out</b> (one report, OpenClassActions, citing Werner's quarterly filing). Approved Jul 24, 2026. $20 or $40 base plus a share for weeks worked. The administrator is Atticus.</td></tr>
 <tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8. See <a href="../cencora-settlement-payout-date/">Cencora details</a>.</td></tr>
 <tr><td>Aidvantage robocalls, Knox v. Maximus ($3M)</td><td>Aug 24, 2026</td><td><b>Checks issued</b> Dec 11, 2026 (reported by OpenClassActions and ClaimDepot). One check was $1,148.77. See <a href="../aidvantage-settlement-check-knox-v-maximus/">Aidvantage details</a>.</td></tr>
 <tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
@@ -272,6 +275,52 @@ ${table(open.filter(r => r[7] === 'robocall'))}
 <h2>Is the message or check real?</h2>
 <p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Type the official address yourself and use the contact details there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Aidvantage, Maximus or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'youtube-face-blur-settlement-second-payment',
+    title: 'YouTube Face Blur settlement: the second payment of about $1,000',
+    desc: 'Illinois YouTube Face Blur settlement: payments of $991.86 were reported from May 4, 2026 and a second payment of about $1,000 from November 25, 2026. Who gets it and what to do if yours is missing.',
+    body: `<p><b>Short answer:</b> two payments are reported. The first was <b>$991.86</b>, sent from May 4, 2026. The second was about <b>$1,000</b>, sent from <b>November 25, 2026</b>. These dates and amounts come from <a href="https://www.claimdepot.com/settlements/youtube-face-blur-bipa-settlement" rel="noopener">ClaimDepot</a>. <a href="https://openclassactions.com/news/youtube-face-blur-bipa-settlement-payments-second-round.php" rel="noopener">OpenClassActions</a> also reports a further payment of roughly $1,000 in late November, based on what people who filed told it. It says the administrator has not published an amount. We could not open the official site to check. Last checked December 27, 2026.</p>
+<h2>Who gets the second payment?</h2>
+<p>You do not file again. Under the settlement, money left from uncashed checks and returned electronic payments is shared again between approved people whose <b>first payment went through</b>. If you never cashed or accepted the first one, you are not in the second round.</p>
+<h2>Can I still file a claim?</h2>
+<p>No. Claims closed November 30, 2025. The settlement was for people in Illinois who uploaded a video to YouTube and used the Face Blur tool on it.</p>
+<h2>Why is it so much more than $200?</h2>
+<p>The notice estimated about $200 each. The $6,022,500 fund is split between approved claims, after fees and costs, so the share goes up when fewer claims are approved.</p>
+<h2>If yours has not come</h2>
+<ol><li>Check that your first payment really went through. That decides whether you are in the second round.</li><li>Look in the Zelle, PayPal or bank account you chose on the claim form, and in your spam folder. If you chose a check, watch your mail.</li><li>Still nothing? Contact the administrator, Verita, through the settlement site, youtubefaceblurbipasettlement.com. Type the address yourself. The mailing address on ClaimDepot is YouTube Biometric Privacy Settlement Administrator, P.O. Box 301134, Los Angeles, CA 90030-1134.</li></ol>
+<h2>What the case is called</h2>
+<p>The settlement papers say <b>Colombo v. YouTube</b>. The court record is filed under an older name, <b>Marschke v. YouTube</b>, No. 3:22-cv-06987 in the Northern District of California. Both are the same case. YouTube and Google denied doing anything wrong.</p>
+<h2>Is the message real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with YouTube, Google or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'hetero-aurobindo-vivimed-settlement-payment',
+    title: 'Hetero Aurobindo Vivimed settlement payment on Venmo: what it is',
+    desc: 'A Venmo payment from the Hetero Aurobindo Vivimed Consumer Settlement is for generic blood pressure pills: valsartan, irbesartan and losartan. Reported amounts, dates and how to check yours.',
+    body: `<p><b>Short answer:</b> this is the class action over certain generic blood pressure pills: Hetero <b>valsartan</b>, Aurobindo <b>irbesartan</b> and Vivimed <b>losartan</b>. Payments reportedly started <b>December 2, 2026</b>, according to <a href="https://www.claimdepot.com/settlements/valsartan-medication-settlement" rel="noopener">ClaimDepot</a>. You get one only if you filed a claim. Last checked December 27, 2026.</p>
+<h2>How much are people getting?</h2>
+<p>There is no official amount per person that we could find. <a href="https://openclassactions.com/news/losartan-valsartan-irbesartan-settlement-payments-december-2026.php" rel="noopener">OpenClassActions</a> saw two Venmo notices, for <b>$321.30</b> and <b>$514.08</b>. Those are two examples, not a standard amount. What you get depends on which pills you claimed, how many, and how many other people filed.</p>
+<h2>What the payment says</h2>
+<p>The Venmo notice was reported to name the "Hetero Aurobindo Vivimed Consumer settlement". One claim form covered all three drugs, so one payment can include more than one fund.</p>
+<h2>The three funds</h2>
+<div class="t"><table><thead><tr><th>Drug</th><th>Company</th><th>Fund</th></tr></thead><tbody>
+<tr><td>Valsartan</td><td>Hetero, sold by Camber</td><td>$11,365,490</td></tr>
+<tr><td>Irbesartan</td><td>Aurobindo</td><td>$2,000,000</td></tr>
+<tr><td>Losartan</td><td>Vivimed</td><td>$1,899,000</td></tr>
+</tbody></table></div>
+<p>The claims were about money spent on pills said to contain impurities, not about injuries. The companies deny doing anything wrong. All three settlements were approved July 6, 2026.</p>
+<h2>Can I still file?</h2>
+<p>No. Claims closed June 2, 2026.</p>
+<h2>If yours has not come</h2>
+<ol><li>Open Venmo, or whatever you chose on the claim form, and look there. Check your spam folder too.</li><li>Payments can go out in batches, so a late one is not always a missing one.</li><li>Contact the administrator through <a href="https://sartanmedicationsettlement.com/" rel="noopener">the official site</a>. We read its home page, which describes the case but gives no payment dates. We could not open its question page.</li></ol>
+<h2>Is the message real?</h2>
+<p>Open the app yourself instead of tapping the link. A real settlement payment never needs a fee, a password or a one-time code. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>This page is about the payment only. Ask your doctor or pharmacist before you change any medicine.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with these companies or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
