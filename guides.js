@@ -52,12 +52,13 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 25, 2026.',
+    desc: 'When do Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 25, 2026.',
     body: `<p>Last updated December 25, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
 <tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
-<tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8.</td></tr>
+<tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8. See <a href="../cencora-settlement-payout-date/">Cencora details</a>.</td></tr>
+<tr><td>Aidvantage robocalls, Knox v. Maximus ($3M)</td><td>Aug 24, 2026</td><td><b>Checks issued</b> Dec 11, 2026 (reported by OpenClassActions and ClaimDepot). One check was $1,148.77. See <a href="../aidvantage-settlement-check-knox-v-maximus/">Aidvantage details</a>.</td></tr>
 <tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
 <tr><td>ATM fees, Visa and Mastercard ($197.5M)</td><td>Jan 22, 2025</td><td><b>Digital payments canceled.</b> They went out April to June 2026, and the <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says all have been canceled, with no new date. See <a href="../atm-surcharge-settlement-payout-date/">ATM settlement details</a>.</td></tr>
@@ -185,6 +186,48 @@ ${table(open.slice(0, 8))}`
 <h2>Is the email real?</h2>
 <p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Open PayPal or the settlement site yourself and look there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with People Data Labs or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'aidvantage-settlement-check-knox-v-maximus',
+    title: 'Aidvantage settlement check (Knox v. Maximus): payout date and amount',
+    desc: 'Checks from the $3M Aidvantage robocall settlement are reported issued December 11, 2026. The one amount reported so far, the void date, and who to contact if yours is missing.',
+    body: `<p><b>Short answer:</b> payments for approved claims were issued <b>December 11, 2026</b>, according to <a href="https://openclassactions.com/news/aidvantage-tcpa-settlement-checks-mailed-knox-v-maximus.php" rel="noopener">OpenClassActions</a> and <a href="https://www.claimdepot.com/settlements/aidvantage-tcpa-settlement" rel="noopener">ClaimDepot</a>. One check has been reported at <b>$1,148.77</b>, printed "void after April 12, 2027". Claims closed August 24, 2026. The official site, <a href="https://www.aidvantagetcpasettlement.com/" rel="noopener">aidvantagetcpasettlement.com</a>, did not let us read it, so this page relies on those two reports. Checked December 25, 2026.</p>
+<h2>What is Knox v. Maximus?</h2>
+<p>A $3 million settlement over recorded calls from Aidvantage, a student loan servicer. Its legal name is Maximus Education, LLC. The case is about people who got those calls and were <b>not</b> Aidvantage customers, so you may not know the name on the check. It is not student loan forgiveness or a refund of loan payments.</p>
+<h2>How much will I get?</h2>
+<p>Approved claims are reported to share the fund equally after lawyer fees and costs. OpenClassActions says the final approval order put the amount above $1,000 each. The earlier estimate was $500 to $1,000. The $1,148.77 is a single check, so treat it as a guide until the administrator tells you otherwise.</p>
+<h2>Who gets paid</h2>
+<ul><li>You got a recorded or artificial voice call from Aidvantage on a US cell phone between February 12, 2021 and September 26, 2025.</li><li>Your number did not belong to a current or former Aidvantage customer.</li><li>You sent a valid claim by August 24, 2026.</li></ul>
+<h2>If your check has not come</h2>
+<ol><li>Allow for the mail. The checks are dated December 11, in the middle of the holiday rush.</li><li>Moved since you filed? Tell the administrator your new address.</li><li>Contact Kroll, the administrator. ClaimDepot lists the phone as 833-930-0570 and the address as Knox v. Maximus Education LLC, d/b/a Aidvantage Settlement Administrator, c/o Kroll Settlement Administration LLC, P.O. Box 225391, New York, NY 10150-5391.</li></ol>
+<p>Got it? Deposit it before the date printed on your own check. OpenClassActions says people who cash the first check could get a second payment if enough money is left for at least $5 each.</p>
+<h2>Can I still file?</h2>
+<p>No, claims closed August 24, 2026. These recorded call settlements are still open. Only file if you fit the rules:</p>
+${table(open.filter(r => r[7] === 'robocall'))}
+<h2>Is the message or check real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Type the official address yourself and use the contact details there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Aidvantage, Maximus or the administrator.</p>
+<h2>Still open to file</h2>
+${table(open.slice(0, 8))}`
+  }, {
+    slug: 'cencora-settlement-payout-date',
+    title: 'Cencora and Lash Group settlement payout date: what has been sent',
+    desc: 'Cencora data breach settlement payments reportedly began November 30, 2026, with paper checks planned for December 8. Reported amounts and who to contact if yours is missing.',
+    body: `<p><b>Short answer:</b> electronic payments reportedly started <b>November 30, 2026</b>, and paper checks were scheduled to be mailed <b>December 8, 2026</b>. Both dates come from one report, <a href="https://openclassactions.com/news/data-breaches/cencora-lash-group-settlement-payments-sent-2026.php" rel="noopener">OpenClassActions</a>, which cites an update on the official site. We could not read <a href="https://www.cencoraincidentsettlement.com/" rel="noopener">the official site</a> ourselves, and we found nothing confirming that the checks left on December 8. Checked December 25, 2026.</p>
+<h2>How much will I get?</h2>
+<p>No official amount per person was found. Two payments were reported: <b>$25.58</b> by PayPal and <b>$51.17</b> by Venmo. The second is about double the first. Under the settlement, California residents get twice the base cash amount, which may explain it, but nobody has confirmed that.</p>
+<h2>How the $40 million is shared</h2>
+<ol><li>Lawyer fees and costs come out first.</li><li>Approved claims for documented losses are paid next, up to $5,000 each. If they add up to more than $5 million, each one is reduced.</li><li>The rest is split between the approved cash claims, with a double share for California residents.</li></ol>
+<h2>Who gets paid</h2>
+<p>Only people with an approved claim from the February 2024 Cencora and Lash Group data breach. Claims closed January 19, 2026, so it is too late to file.</p>
+<h2>If yours has not come</h2>
+<ol><li>Check the PayPal, Venmo or other account you picked on your claim form, and your spam folder.</li><li>Chose a check, or did not choose anything? Look for paper mail.</li><li>Still nothing, or you moved? Contact Kroll, the administrator. <a href="https://www.claimdepot.com/settlements/cencora-data-incident-settlement" rel="noopener">ClaimDepot</a> lists the phone as 833-621-8029.</li></ol>
+<p>Do not sit on a check. The settlement is reported to give 90 days to cash it. A payment that bounces back gets one correction attempt within 30 days, so fix a wrong address or account quickly.</p>
+<h2>Is the message or check real?</h2>
+<p>A real settlement payment never needs a fee, a password or a one-time code. If you are unsure, do not click. Type the official address yourself and use the contact details there. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<p>OpenClassActions also says the administrator does not send text messages about this settlement, so treat a text as a warning sign.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with Cencora, The Lash Group or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
   }, {
