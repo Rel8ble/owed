@@ -13,6 +13,41 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
   const ids = open.filter(r => need[r[0]]);
   const months = [{ ym: '2026-12', slug: 'december-2026', label: 'December 2026' }, { ym: '2027-02', slug: 'february-2027', label: 'February 2027' }, { ym: '2027-03', slug: 'march-2027', label: 'March 2027' }];
   const list = [{
+    slug: 'what-is-this-settlement-payment',
+    title: 'What is this settlement payment? Look up a check, Zelle or PayPal deposit',
+    desc: 'Got a check, Zelle or PayPal payment from a settlement you do not recognize? Type the name or exact amount to see which class action it matches and how to check it is real.',
+    body: ''
+  }, {
+    slug: 'super-ego-holding-lawsuit-payout-date',
+    title: 'Super Ego lawsuit payout date: no claim form yet, tentative settlement reported',
+    desc: 'The Super Ego Holding truck driver lawsuit has no payout date and no claim form. A tentative settlement was reported for December 11, 2026. What has to happen before drivers are paid.',
+    body: `<p><b>Short answer:</b> there is <b>no payout date and no claim form</b>. One report, <a href="https://www.talkingwreckless.com/p/were-all-a-little-clyde-especially" rel="noopener">The Tea, December 25, 2026</a>, says the two sides reached a <b>tentative settlement on December 11, 2026</b>. It gives no amount, and we found no second source or court document that confirms it. Checked December 26, 2026.</p>
+<p>The case is Atkinson v. Super Ego Holding, LLC, No. 1:22-cv-04127, in federal court in Chicago. The drivers' lawyers run a <a href="https://superegoclassaction.com/" rel="noopener">case website</a>. When we read it on December 26, its latest status report was from August 2025 and it did not mention a settlement.</p>
+<h2>Where the case stands</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happened</th><th>Source</th></tr></thead><tbody>
+<tr><td>August 5, 2022</td><td>Lawsuit filed</td><td>Case website</td></tr>
+<tr><td>August 6, 2025</td><td>Third amended complaint filed</td><td>Case website</td></tr>
+<tr><td>Mid-September 2026</td><td>All-day settlement conference, reported to have made significant progress</td><td><a href="https://lawfold.com/super-ego-holding-lawsuit/" rel="noopener">Lawfold</a></td></tr>
+<tr><td>September 15, 2026</td><td>Judge dismissed several claims against the chief executive personally. The companies stayed in the case</td><td><a href="https://landline.media/super-ego-ceo-sheds-some-claims-in-driver-led-class-action-lawsuit/" rel="noopener">Land Line</a></td></tr>
+<tr><td>December 11, 2026</td><td>Tentative settlement</td><td>One report, The Tea</td></tr></tbody></table></div>
+<h2>What the drivers say</h2>
+<p>Drivers say they were promised 88% of each load, then shown altered paperwork with a lower price. They also challenge deductions from their pay. These are allegations. The companies contest them, and no court has ruled that they happened. Super Ego says it leases equipment and that the carriers employ the drivers.</p>
+<h2>Who the lawsuit is about</h2>
+<p>The case website describes truckers who were paid a percentage of the load and worked for one of these carriers:</p>
+<ul><li>Kordun Express, Inc.</li><li>Floyd, Inc.</li><li>Rocket Expediting LLC</li><li>Haidar Dawood LLC</li><li>Trytime Transport Inc.</li><li>Windy City National Trans, Inc.</li><li>Jordan Holdings, Inc., doing business as JHI Transport</li><li>Twin Carrier, LLC</li></ul>
+<p>The site gives a start date of August 5, 2012. A final settlement could use different dates or a different group.</p>
+<h2>What has to happen before anyone is paid</h2>
+<ol><li>The two sides sign a full agreement and file it.</li><li>A judge gives early approval, and drivers are sent a notice. The notice says whether you need to file a claim.</li><li>The judge holds a final hearing.</li><li>The time to appeal runs out, and any appeal is settled.</li></ol>
+<p>That usually takes many months. See <a href="../how-long-do-class-action-settlements-take-to-pay/">how long settlements take to pay</a>.</p>
+<h2>What drivers can do now</h2>
+<ul><li>Keep lease agreements, weekly settlement statements, load confirmation sheets, fuel receipts and 1099s.</li><li>Ask the drivers' lawyers through the case website whether you are covered, and give them your current address. Hughes Socol Piers Resnick and Dym in Chicago is one of the firms.</li><li>Do not pay anyone who offers to file a claim. There is no claim to file yet.</li></ul>
+<h2>The insurance money is a separate case</h2>
+<p>On December 10, 2026, nine drivers and the estate of a tenth asked to join a different case in DuPage County, Illinois, North River Insurance v. Super Ego Holding, No. 2023LA000108. It is about $12.9 million in insurance premiums that they say came out of drivers' pay. As of a <a href="https://www.talkingwreckless.com/p/super-ego-drivers-want-the-129-million" rel="noopener">December 14 report</a>, the judge had not ruled, and nothing is being paid.</p>
+<p>Owed is not a law firm and is not affiliated with Super Ego, the drivers or their lawyers.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>.</p>
+<h2>Settlements that are open now</h2>
+${table(open.slice(0, 8))}`
+  }, {
     slug: 'class-action-claim-id-or-pin',
     title: 'Lost your class action claim ID or PIN? How to file without it',
     desc: 'Where to find a class action claim ID or PIN, how to file if you lost the notice, and which open settlements ask for one.',
@@ -52,8 +87,8 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 25, 2026.',
-    body: `<p>Last updated December 25, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
+    desc: 'When do Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 26, 2026.',
+    body: `<p>Last updated December 26, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
 <tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
@@ -82,6 +117,7 @@ ${table(open.slice(0, 8))}`
 <tr><td><a href="../hshs-settlement-payout-date/">HSHS (Hospital Sisters) data breach</a> ($7.6M)</td><td>Nov 14, 2025</td><td><b>Unclear.</b> Approved Dec 10, 2025. We found no official payment announcement, but unverified reader comments under local news stories suggest some payments may have gone out in 2026. The settlement website no longer loads. The court notice lists the administrator at (844) 496-1105.</td></tr>
 <tr><td>Google Play Store (state attorneys general, $700M)</td><td>No claim needed for most people</td><td><b>Waiting.</b> Final order signed Aug 18, 2026. As of early December the settlement site said payments had not started, per two reports. Payments go out automatically by PayPal or Venmo.</td></tr>
 <tr><td>AT&amp;T data breach ($177M)</td><td>Dec 18, 2025</td><td><b>Waiting.</b> Approved Oct 2, 2026, but on Dec 16 the court said it had not yet entered a final judgment. The administrator said in November that payments are not expected in 2026. See <a href="../att-data-breach-settlement-payout-date/">AT&amp;T details</a>.</td></tr>
+<tr><td>Super Ego Holding truck drivers</td><td>No claim form yet</td><td><b>No payout date.</b> One report says a tentative settlement was reached Dec 11, 2026. Nothing has been approved. See <a href="../super-ego-holding-lawsuit-payout-date/">Super Ego details</a>.</td></tr>
 <tr><td>Capital One 360 Savings ($425M)</td><td>Elections closed</td><td><b>Waiting on an appeal</b> filed June 2026. The administrator warns payment may be delayed over a year.</td></tr>
 <tr><td>Google Assistant privacy ($68M)</td><td>Aug 27, 2026</td><td><b>Waiting.</b> Final approval Oct 13, 2026. No payment date announced yet.</td></tr>
 <tr><td>Amazon Prime (FTC refunds, not a class action)</td><td>Jul 27, 2026</td><td><b>Paying in rounds.</b> The FTC says refunds will arrive by April 2027. Payments expire 60 days after they are sent.</td></tr>
@@ -548,6 +584,11 @@ ${rows.length ? table(rows) : ''}
 <p>These open settlements list an official site you can compare against your notice.</p>
 <ul>${pages.map(p => `<li><a href="../${p.slug}/">${esc(p.r[0])}</a>: ${esc(new URL(p.r[5]).hostname.replace(/^www\./, ''))}</li>`).join('\n')}</ul>`
   }];
+  // the payment finder reads its facts from the payout dates table, and every payout page points to it
+  const finder = require('./finder.js'), get = k => list.find(g => g.slug === k);
+  get('what-is-this-settlement-payment').body = finder.body(finder.build(get('class-action-settlement-payout-dates').body));
+  for (const g of list) g.body = g.body.replace('<p>Waiting on another one? See', '<p>Got a payment you do not recognize? <a href="../what-is-this-settlement-payment/">Look it up</a>.</p>\n<p>Waiting on another one? See');
+  get('class-action-settlement-payout-dates').body = '<p><b>Got money and not sure what it is for?</b> <a href="../what-is-this-settlement-payment/">Look up the name or amount</a>.</p>\n' + get('class-action-settlement-payout-dates').body;
   return list.map(g => ({ slug: g.slug, title: g.title, html: `<!DOCTYPE html>
 <html lang="en">
 <head>
