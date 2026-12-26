@@ -6,7 +6,7 @@ const F = [
   { n: 'People Data Labs', k: 'people data labs pdl cochrane simpluris colorado cell phone', a: ['382.27'], l: '"Cochrane v People Data Labs"' },
   { n: 'Cencora', k: 'cencora lash group amerisourcebergen patient data breach', a: ['25.58', '51.17'] },
   { n: 'SunTrust', k: 'suntrust sun trust truist overdraft bickerstaff georgia bank', a: ['63.91'] },
-  { n: 'Poppi', k: 'poppi soda prebiotic drink', a: ['1.98', '5.30'] },
+  { n: 'Poppi', k: 'poppi soda prebiotic drink vngr beverage litigation', a: ['1.98', '5.30'], l: '"VNGR Beverage Litigation"' },
   { n: 'T-Mobile', k: 't-mobile tmobile t mobile data breach myprepaidcenter', a: ['108'] },
   { n: 'Oracle', k: 'oracle katz privacy settlement', a: ['37.42'] },
   { n: 'Cash App', k: 'cash app cashapp block security', a: [] },
