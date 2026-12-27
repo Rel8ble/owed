@@ -114,7 +114,7 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
+    desc: 'When do Travel Guard, Allianz, YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
     body: `<p>Last updated December 27, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
@@ -124,7 +124,8 @@ ${table(open.slice(0, 8))}`
 <tr><td>Werner truck drivers ($18M)</td><td>No claim needed</td><td><b>Checks going out</b> (one report, OpenClassActions, citing Werner's quarterly filing). Approved Jul 24, 2026. $20 or $40 base plus a share for weeks worked. The administrator is Atticus.</td></tr>
 <tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8. See <a href="../cencora-settlement-payout-date/">Cencora details</a>.</td></tr>
 <tr><td>Aidvantage robocalls, Knox v. Maximus ($3M)</td><td>Aug 24, 2026</td><td><b>Checks issued</b> Dec 11, 2026 (reported by OpenClassActions and ClaimDepot). One check was $1,148.77. See <a href="../aidvantage-settlement-check-knox-v-maximus/">Aidvantage details</a>.</td></tr>
-<tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended.</td></tr>
+<tr><td>Travel Guard travel insurance fees, California and Washington ($24M)</td><td>Aug 13, 2024</td><td><b>Due by Jan 7, 2027.</b> The <a href="https://www.travelfeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended. See <a href="../travel-guard-settlement-payout-date/">Travel Guard details</a>.</td></tr>
+<tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended. See <a href="../allianz-settlement-payout-date/">how the amount is worked out</a>.</td></tr>
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
 <tr><td>ATM fees, Visa and Mastercard ($197.5M)</td><td>Jan 22, 2025</td><td><b>Digital payments canceled.</b> They went out April to June 2026, and the <a href="https://atmclassaction.com/" rel="noopener">official site</a> now says all have been canceled, with no new date. See <a href="../atm-surcharge-settlement-payout-date/">ATM settlement details</a>.</td></tr>
 <tr><td>SunTrust overdraft fees, Georgia ($240M maximum)</td><td>Sep 14, 2026</td><td><b>Paying now.</b> Payments began Nov 25, 2026 by check and Zelle, per the official site. Amounts differ by account. See <a href="../suntrust-overdraft-settlement-payout-date/">SunTrust details</a>.</td></tr>
@@ -323,6 +324,64 @@ ${table(open.slice(0, 8))}`
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with these companies or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
+  }, {
+    slug: 'travel-guard-settlement-payout-date',
+    title: 'Travel Guard settlement payout date: payments due by January 7, 2027',
+    desc: 'The $24 million Travel Guard travel insurance settlement (Travel Fee Settlement) took effect November 23, 2026. Payments are due by January 7, 2027. Who gets paid and about how much.',
+    body: `<p><b>Short answer:</b> payments are due <b>by January 7, 2027</b>. The <a href="https://www.travelfeesettlement.com/" rel="noopener">official site</a> says the settlement took effect on November 23, 2026 and that payments will be issued within 45 days. Only people who filed a claim by August 13, 2024 get money. We read the official site on December 27, 2026.</p>
+<p>The money may show up as "Travel Fee Settlement", because that is the name the official site uses. The case is Miller v. Travel Guard Group, No. 21-cv-09751, in federal court in Northern California. The fund is $23,997,500.</p>
+<h2>How much will I get?</h2>
+<p>There is no flat amount. The official notice says the fund is split in proportion to the assistance fees each person paid, using Travel Guard's own records. If you bought more plans, you get more.</p>
+<p>The court's estimate works out to an <b>average of about $64.89</b>: roughly $16 million left after fees, shared by 246,539 valid claims. That figure comes from the 2024 approval order, as reported by <a href="https://openclassactions.com/news/travel-guard-settlement-payment-status-2026.php" rel="noopener">OpenClassActions</a>. It is an average, so yours can be much lower or higher.</p>
+<h2>Who gets paid</h2>
+<ul><li>You bought a Travel Guard plan between December 17, 2017 and January 18, 2024.</li><li>Your billing address was in California or Washington.</li><li>You filed a valid claim by August 13, 2024.</li></ul>
+<p>You get nothing for a plan that was already fully refunded. Most of these plans were sold on Expedia, Travelocity, Orbitz or United Airlines checkouts, so you may not remember the Travel Guard name.</p>
+<h2>Why it took two years</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happened</th></tr></thead><tbody>
+<tr><td>August 13, 2024</td><td>Last day to file a claim</td></tr>
+<tr><td>December 9, 2024</td><td>Court gave final approval, then an objector appealed</td></tr>
+<tr><td>October 30, 2026</td><td>Appeals court upheld the settlement</td></tr>
+<tr><td>November 23, 2026</td><td>Settlement took effect</td></tr>
+<tr><td><b>January 7, 2027</b></td><td><b>Payments due by this date</b></td></tr></tbody></table></div>
+<h2>Moved, or nothing by mid-January?</h2>
+<p>Contact the settlement administrator. Have your claim number ready if you kept it.</p>
+<ul><li>Phone: 1-888-255-2501</li><li>Email: info@travelfeesettlement.com</li><li>Mail: Travel Fee Settlement Administrator, 1650 Arch Street, Suite 2210, Philadelphia, PA 19103</li></ul>
+<p>If you get a paper check, cash it soon. OpenClassActions reports that checks are void 120 days after they are issued.</p>
+<h2>Can I still file a claim?</h2>
+<p>No. Claims closed on August 13, 2024. Nobody can add you now for a fee, and anyone who offers to is running a scam.</p>
+<h2>Is this the same as the Allianz settlement?</h2>
+<p>No. Both are about assistance fees on travel insurance, but they are separate funds with separate claims. Allianz payments are due by January 22, 2027. See <a href="../allianz-settlement-payout-date/">Allianz settlement payout date</a>.</p>
+<p>Travel Guard denies doing anything wrong, and no court ruled that it did.</p>`
+  }, {
+    slug: 'allianz-settlement-payout-date',
+    title: 'Allianz settlement payout date: payments due by January 22, 2027',
+    desc: 'The $19.75 million Allianz Global Assistance travel insurance settlement took effect November 23, 2026. Payments are due by January 22, 2027. How your amount is worked out.',
+    body: `<p><b>Short answer:</b> payments are due <b>by January 22, 2027</b>. The <a href="https://www.assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect on November 23, 2026 and that payments will be issued within 60 days. Only people who filed a claim by April 11, 2024 get money. We read the official site on December 27, 2026.</p>
+<p>The official site calls it the "Assistance Fee Settlement", so look for that name too. The case is Elgindy v. AGA Service Co., No. 4:20-cv-06304, in federal court in Northern California. The fund is $19.75 million. It covers travel plans and event ticket protection plans.</p>
+<h2>How much will I get?</h2>
+<p>You get back part of the assistance fee that was built into the price of your plan. You do not get back the full price of the plan. The official notice sets these starting rates:</p>
+<div class="t"><table><thead><tr><th>State</th><th>75% of the fee</th><th>40% of the fee</th></tr></thead><tbody>
+<tr><td>California</td><td>Bought September 4, 2016 to July 31, 2019</td><td>Bought August 1, 2019 to September 30, 2023</td></tr>
+<tr><td>Washington</td><td>Bought April 2, 2018 to April 7, 2020</td><td>Bought April 8, 2020 to September 30, 2023</td></tr></tbody></table></div>
+<p>The notice gives this example. A plan from January 2019 with a $20 fee, plus a plan from January 2021 with a $5 fee, starts at <b>$17</b>.</p>
+<p>The final amount can move. If money is left over, payments can go up to double. If there are too many valid claims, every payment is cut by the same share. <a href="https://openclassactions.com/news/allianz-travel-insurance-settlement-payment-status-2026.php" rel="noopener">OpenClassActions</a> reports that more than 480,000 people claimed over 1.2 million plans. The official home page does not give a final amount.</p>
+<h2>Who gets paid</h2>
+<ul><li>Your billing address was in California or Washington when you bought the plan.</li><li>You bought it on one of the dates above.</li><li>You filed a valid claim by April 11, 2024.</li></ul>
+<p>You get nothing for a plan that was already fully refunded, or for a plan where Allianz opened an assistance case for you.</p>
+<h2>Why it took so long</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happened</th></tr></thead><tbody>
+<tr><td>April 11, 2024</td><td>Last day to file a claim</td></tr>
+<tr><td>October 29, 2024</td><td>Court gave final approval, then an objector appealed</td></tr>
+<tr><td>October 30, 2026</td><td>Appeals court upheld the settlement</td></tr>
+<tr><td>November 23, 2026</td><td>Settlement took effect</td></tr>
+<tr><td><b>January 22, 2027</b></td><td><b>Payments due by this date</b></td></tr></tbody></table></div>
+<h2>Moved, or nothing by the end of January?</h2>
+<ul><li>Phone: 1-844-665-0015</li><li>Email: info@assistancefeesettlement.com</li><li>Mail: Assistance Fee Settlement Administrator, 1650 Arch Street, Suite 2210, Philadelphia, PA 19103</li></ul>
+<h2>Can I still file a claim?</h2>
+<p>No. Claims closed on April 11, 2024. Some older articles show January 25, 2024, which was the first deadline.</p>
+<h2>Is this the same as the Travel Guard settlement?</h2>
+<p>No. That one is a separate $24 million fund, and its payments are due by January 7, 2027. See <a href="../travel-guard-settlement-payout-date/">Travel Guard settlement payout date</a>.</p>
+<p>Allianz denies doing anything wrong, and no court ruled that it did.</p>`
   }, {
     slug: 'cencora-settlement-payout-date',
     title: 'Cencora and Lash Group settlement payout date: what has been sent',

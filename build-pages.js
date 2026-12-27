@@ -153,9 +153,13 @@ fs.writeFileSync(path.join(__dirname, 'deadlines.ics'), ['BEGIN:VCALENDAR', 'VER
     'SUMMARY:' + ice('Deadline: ' + r[0] + ' settlement'), 'DESCRIPTION:' + ice('Listed payout: ' + r[2] + '. Only file if you truly qualify. Filing is free on the official site. ' + href(r)), 'URL:' + href(r),
     'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Settlement deadline in 3 days', 'TRIGGER:-P3D', 'END:VALARM', 'END:VEVENT']), 'END:VCALENDAR', ''].map(fold).join('\r\n'));
 const urls = [BASE, ...guides.map(g => BASE + g.slug + '/'), ...pages.map(p => BASE + p.slug + '/')];
+// lastmod moves only when that page really changed since the last commit
+const oldMod = new Map([...fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)</g)].map(m => [m[1], m[2]]));
+const dirty = new Set(require('child_process').execSync('git status --porcelain -uall', { cwd: __dirname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).split('\n').map(l => l.slice(3).trim()).filter(f => f.endsWith('index.html')).map(f => BASE + f.replace(/index\.html$/, '')));
+const mod = u => u !== BASE && !dirty.has(u) && oldMod.get(u) || new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
+${urls.map(u => `  <url><loc>${u}</loc><lastmod>${mod(u)}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 // Small iframe other sites can embed: the next deadlines, always current
