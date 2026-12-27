@@ -9,7 +9,7 @@ ${rows.map(r => `<tr><td>${nice(r[3])}</td><td>${link(r)}</td><td>${esc(r[2] ===
   const noProof = soon.filter(r => r[4] === 'n');
   const easy = open.filter(r => r[4] === 'n');
   const embed = `<iframe src="${BASE}widget/" title="Class action settlement deadlines" width="100%" height="430" style="border:1px solid #ccc;max-width:480px" loading="lazy"></iframe>`;
-  const need = { 'Equifax Credit Score Error': 'Claim ID and PIN', 'ARcare Data Breach': 'Claim ID and PIN', 'DaVita Data Breach': 'ID and PIN', 'Medstreaming (Picis) Data Breach': 'Notice ID and PIN', 'Upgrade Website Tracking': 'Class Member ID', 'DISA Global Solutions Data Breach': 'Class Member ID', 'Doctors Imaging Group Data Breach': 'ID and PIN', 'Academy Mortgage Data Breach': 'Notice ID', 'American Express Robocalls': 'Claimant Identification Number', 'LocalMed Dental Booking Privacy': 'Login ID and PIN (can be requested by email)', 'iHeartMedia Data Breach': 'Login ID and PIN (can be requested by email)', 'Costa Del Mar Sunglasses (Florida)': 'Unique ID and PIN, if you have them', 'GoodRx Data Privacy': 'Optional', 'iPhone Siri and Apple Intelligence': 'Serial number, or your Apple Account email and phone', 'Allstate Structural Damage (Arizona)': 'Policy and claim numbers' };
+  const need = { 'Equifax Credit Score Error': 'Claim ID and PIN', 'ARcare Data Breach': 'Claim ID and PIN', 'DaVita Data Breach': 'ID and PIN', 'Medstreaming (Picis) Data Breach': 'Notice ID and PIN', 'Upgrade Website Tracking': 'Class Member ID', 'DISA Global Solutions Data Breach': 'Class Member ID', 'Doctors Imaging Group Data Breach': 'ID and PIN', 'Academy Mortgage Data Breach': 'Notice ID', 'American Express Robocalls': 'Claimant Identification Number', 'LocalMed Dental Booking Privacy': 'Login ID and PIN (can be requested by email)', 'iHeartMedia Data Breach': 'Login ID and PIN (can be requested by email)', 'Costa Del Mar Sunglasses (Florida)': 'Unique ID and PIN, if you have them', 'Barton Gilman Law Firm Data Breach': 'Unique ID and PIN', 'ExpressVPN Automatic Renewals (California)': 'Notice ID', 'GoodRx Data Privacy': 'Optional', 'iPhone Siri and Apple Intelligence': 'Serial number, or your Apple Account email and phone', 'Allstate Structural Damage (Arizona)': 'Policy and claim numbers' };
   const ids = open.filter(r => need[r[0]]);
   const months = [{ ym: '2026-12', slug: 'december-2026', label: 'December 2026' }, { ym: '2027-02', slug: 'february-2027', label: 'February 2027' }, { ym: '2027-03', slug: 'march-2027', label: 'March 2027' }];
   const list = [{
@@ -114,7 +114,7 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do Travel Guard, Allianz, YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
+    desc: 'When do NCAA volunteer coach, PPL CDPAP, Travel Guard, Allianz, YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
     body: `<p>Last updated December 27, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
@@ -124,6 +124,8 @@ ${table(open.slice(0, 8))}`
 <tr><td>Werner truck drivers ($18M)</td><td>No claim needed</td><td><b>Checks going out</b> (one report, OpenClassActions, citing Werner's quarterly filing). Approved Jul 24, 2026. $20 or $40 base plus a share for weeks worked. The administrator is Atticus.</td></tr>
 <tr><td>Cencora / Lash Group data breach ($40M)</td><td>Jan 19, 2026</td><td><b>Paying</b> (one report, OpenClassActions). Electronic payments Nov 30, 2026, with paper checks planned for Dec 8. See <a href="../cencora-settlement-payout-date/">Cencora details</a>.</td></tr>
 <tr><td>Aidvantage robocalls, Knox v. Maximus ($3M)</td><td>Aug 24, 2026</td><td><b>Checks issued</b> Dec 11, 2026 (reported by OpenClassActions and ClaimDepot). One check was $1,148.77. See <a href="../aidvantage-settlement-check-knox-v-maximus/">Aidvantage details</a>.</td></tr>
+<tr><td>NCAA volunteer coaches, all sports but baseball ($303M)</td><td>Jun 2, 2026</td><td><b>First of three payments expected mid-December 2026</b>, per the <a href="https://ncaavolunteercoachlawsuit.com/home/" rel="noopener">official site</a>, which had not confirmed it was sent on Dec 27. Tax and bank forms are due <b>Jan 13, 2027</b>. See <a href="../ncaa-volunteer-coach-settlement-payout-date/">NCAA details</a>.</td></tr>
+<tr><td>PPL home care workers, New York CDPAP ($162M)</td><td>No claim needed</td><td><b>Expected early 2027</b>, per the workers' lawyers. Approved in November 2026, about $680 on average. See <a href="../ppl-cdpap-settlement-payout-date/">PPL details</a>.</td></tr>
 <tr><td>Travel Guard travel insurance fees, California and Washington ($24M)</td><td>Aug 13, 2024</td><td><b>Due by Jan 7, 2027.</b> The <a href="https://www.travelfeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended. See <a href="../travel-guard-settlement-payout-date/">Travel Guard details</a>.</td></tr>
 <tr><td>Allianz travel insurance fees (California and Washington)</td><td>Apr 11, 2024</td><td><b>Due by Jan 22, 2027.</b> The <a href="https://assistancefeesettlement.com/" rel="noopener">official site</a> says the settlement took effect Nov 23, 2026, after an appeal ended. See <a href="../allianz-settlement-payout-date/">how the amount is worked out</a>.</td></tr>
 <tr><td>Blue Cross Blue Shield subscribers ($2.67B)</td><td>Nov 5, 2021</td><td><b>First payments started</b> May 11, 2026, per the <a href="https://www.bcbssettlement.com/" rel="noopener">official site</a>, which has a claim status page. We found no date for the end of the round.</td></tr>
@@ -324,6 +326,62 @@ ${table(open.slice(0, 8))}`
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other closed settlements</a>. Owed is not a law firm and is not affiliated with these companies or the administrator.</p>
 <h2>Still open to file</h2>
 ${table(open.slice(0, 8))}`
+  }, {
+    slug: 'ncaa-volunteer-coach-settlement-payout-date',
+    title: 'NCAA volunteer coach settlement payout date: bank and tax forms due January 13, 2027',
+    desc: 'First payments in the $303 million NCAA volunteer coach settlement were expected in mid-December 2026. Bank and tax forms are due January 13, 2027. Amounts and the three payment rounds.',
+    body: `<p><b>Short answer:</b> the <a href="https://ncaavolunteercoachlawsuit.com/home/" rel="noopener">official site</a> says the court has allowed the first payment and that the administrator "expects to make the distribution in mid-December" 2026. When we read it on December 27, 2026, it did not say the money had gone out.</p>
+<div style="background:#fffdf6;border:2px solid #111110;padding:16px;margin:18px 0"><p><b>Asked for a tax form or bank details?</b> The site says documents must be in by <b>January 13, 2027</b> to be considered for this payment. Use the official <a href="https://ncaavolunteercoachlawsuit.com/bank-tax-portal/" rel="noopener">Bank and Tax Portal</a> with your Claim Number and PIN. If you already sent a document on time, the site says you do not need to do anything else for now.</p></div>
+<p>The case is Ray v. NCAA, No. 1:23-cv-00425, in federal court in the Eastern District of California. It was first filed as Colon v. NCAA, so both names mean the same $303 million settlement.</p>
+<h2>How much will I get?</h2>
+<ul><li>The court's final order puts the average at <b>$26,998.66 per class member after fees</b>, with a minimum of <b>$5,000</b>. Both are totals, not the first check.</li><li>The average assumes every coach in the class is paid. Your own share depends on your claim and on how many claims are valid.</li><li>News stories that say about $39,000 are using the figure before fees.</li><li>Final amounts will not be out until the first payment is finished, per the official site.</li></ul>
+<h2>Why the first payment is only about a third</h2>
+<p>The settlement pays in three rounds of roughly equal size. The notice says the first round comes no earlier than August 15, 2026, and the other two follow one and two years after that date. You do not file again for the later rounds, so keep your address and bank details current until all three are paid.</p>
+<h2>Who gets paid</h2>
+<ul><li>You worked for an NCAA Division I program as a "volunteer coach" at any time from March 17, 2019 to June 30, 2023.</li><li>Your sport was not baseball. FBS football and men's and women's basketball are also left out. FCS football is included.</li><li>You filed a claim by June 2, 2026.</li></ul>
+<h2>Where the case stands</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happened</th></tr></thead><tbody>
+<tr><td>May 11, 2026</td><td>Court gave final approval. The order says nobody objected</td></tr>
+<tr><td>June 2, 2026</td><td>Last day to file a claim</td></tr>
+<tr><td>Mid-December 2026</td><td>First payment expected, per the official site</td></tr>
+<tr><td><b>January 13, 2027</b></td><td><b>Tax and bank documents due for this payment</b></td></tr></tbody></table></div>
+<h2>How the money comes</h2>
+<p>The court papers say check or wire from the administrator, A.B. Data. The portal also takes direct deposit details. The site says coaches with approved claims will get an email in December. We do not know what name the payment will show.</p>
+<p>The site warns that companies may offer to help with your claim for a fee, or to buy it. Help from the administrator is free. A court order also sets rules for selling a claim, and no sale counts until you have been told what your claim is worth.</p>
+<h2>Moved, lost your PIN, or got nothing?</h2>
+<ul><li>Phone: 877-390-3148, or 414-921-2319 from outside the US and Canada</li><li>Email: info@ncaavolunteercoachlawsuit.com. Never email a Social Security or bank account number</li><li>Mail: Ray v. NCAA Volunteer Coach Settlement, c/o A.B. Data, Ltd., PO Box 173059, Milwaukee, WI 53217</li></ul>
+<h2>I coached baseball</h2>
+<p>That is a different case, Smart v. NCAA, a $49.25 million settlement approved in September 2025. ClaimDepot <a href="https://www.claimdepot.com/settlements/volunteer-baseball-coach-ncaa-settlement" rel="noopener">reports</a> that it had no claim form but needed a W-9, and that the administrator is Kroll, (833) 420-4015. We could not read its official site or confirm that it has paid.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other settlements</a>.</p>`
+  }, {
+    slug: 'ppl-cdpap-settlement-payout-date',
+    title: 'PPL CDPAP settlement payout date: payments expected in early 2027',
+    desc: 'The $162 million PPL settlement for New York CDPAP personal assistants is approved. Payments are automatic and expected in early 2027, about $680 on average. Who is paid and how.',
+    body: `<p><b>Short answer:</b> payments are expected in <b>early 2027</b>. No exact day has been announced. You do not file a claim. The workers' lawyers <a href="https://katzbanks.com/calderonpplcase/" rel="noopener">repeated that timing on December 1, 2026</a>. The official site refused our automated reader, so this page uses the lawyers' pages and news reports. Checked December 27, 2026.</p>
+<p>The case is Calderon v. Public Partnerships, LLC, No. 1:25-cv-02320, in federal court in the Eastern District of New York.</p>
+<h2>Who gets paid</h2>
+<p>About 200,000 current and former personal assistants. You are covered if all of these are true:</p>
+<ul><li>You were a personal assistant in New York's CDPAP program.</li><li>You were paid through Public Partnerships (PPL).</li><li>The work was in New York City, Nassau, Suffolk or Westchester.</li><li>You did that work at any time from March 1, 2025 to April 30, 2026.</li></ul>
+<h2>How much will I get?</h2>
+<p>The lawyers say <a href="https://katzbanks.com/news/calderon-notice/" rel="noopener">about $680 on average</a>, close to a week's pay. <a href="https://openclassactions.com/settlements/ppl-cdpap-caregivers-settlement.php" rel="noopener">OpenClassActions</a> reports that roughly 50,000 people will get between $1,000 and $1,800. Your amount depends mostly on the hours you worked. A sign-on bonus you should have had and your unused paid time off can also count.</p>
+<h2>Why "early 2027"</h2>
+<div class="t"><table><thead><tr><th>Step</th><th>When</th></tr></thead><tbody>
+<tr><td>Judge gives final approval</td><td>November 10, 2026 in court. The lawyers' later update says November 12</td></tr>
+<tr><td>Settlement takes effect, if nobody appeals</td><td>30 days later</td></tr>
+<tr><td>PPL sends the money to the administrator</td><td>Within another 30 days</td></tr>
+<tr><td>Payments go out</td><td>Early 2027</td></tr></tbody></table></div>
+<p>An appeal would push this back. We found no report of one, but we did not check the court file.</p>
+<h2>How the money comes</h2>
+<p>By direct deposit to the last bank account PPL had for you. If there is none, a check goes to your last known address, <a href="https://www.claimdepot.com/settlements/public-partnerships-settlement" rel="noopener">per ClaimDepot</a>. We do not know what name the deposit will show.</p>
+<h2>Moved, or changed banks?</h2>
+<p>Tell the settlement administrator, Atticus, now. Do not wait for the payment to go missing.</p>
+<ul><li>Phone: 800-314-2601</li><li>Email: PublicPartnershipsSettlement@atticusadmin.com</li><li>Mail: Calderon v. Public Partnerships Settlement, c/o Atticus Administration, P.O. Box 64053, St. Paul, MN 55164</li></ul>
+<h2>PPL sent me a "Dispute Resolution Agreement"</h2>
+<p>That is separate. The workers' lawyers say it does not affect your payment from this settlement. They urge workers to decline it, and say you have 30 days from the day you first saw and acknowledged it. Their <a href="https://katzbanks.com/calderonpplcase/" rel="noopener">case page</a> links to the steps. They represent the workers, so that is their side's view. PPL has its own.</p>
+<h2>Do I have to pay or sign up?</h2>
+<p>No. There is no claim form and no fee. Anyone who offers to get your payment faster for money is running a scam.</p>
+<p>PPL denies the allegations, and the settlement is not a finding that it did anything wrong.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other settlements</a>.</p>`
   }, {
     slug: 'travel-guard-settlement-payout-date',
     title: 'Travel Guard settlement payout date: payments due by January 7, 2027',

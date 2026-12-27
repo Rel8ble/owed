@@ -6,7 +6,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:equifax-credit-score-error-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Equifax Credit Score Error settlement
@@ -23,7 +23,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mixbook-advertised-discounts-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Mixbook Advertised Discounts settlement
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:goodrx-data-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: GoodRx Data Privacy settlement
@@ -56,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:john-deere-right-to-repair-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: John Deere Right to Repair settlement
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:high-5-casino-and-vegas-washington-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: High 5 Casino and Vegas (Washington) settlement
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seatgeek-ticket-fees-nevada-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: SeatGeek Ticket Fees (Nevada) settlement
@@ -108,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:puffy-mattress-discounts-california-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Puffy Mattress Discounts (California) settlement
@@ -124,8 +124,26 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nyc-central-booking-detentions-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: NYC Central Booking Detentions settlement
+DESCRIPTION:Listed payout: Up to $475 for each time you were held. Onl
+ y file if you truly qualify. Filing is free on the official site. htt
+ ps://rel8ble.github.io/owed/nyc-central-booking-detentions-settlement
+ /
+URL:https://rel8ble.github.io/owed/nyc-central-booking-detentions-sett
+ lement/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:arcare-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: ARcare Data Breach settlement
@@ -142,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lake-regional-health-patient-portal-privacy-settlement@rel8ble.git
  hub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Lake Regional Health Patient Portal Privacy settleme
@@ -161,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:washington-gastroenterology-data-breach-settlement@rel8ble.github.
  io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Washington Gastroenterology Data Breach settlement
@@ -179,7 +197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:costa-del-mar-sunglasses-florida-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Costa Del Mar Sunglasses (Florida) settlement
@@ -197,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:expressvpn-automatic-renewals-california-settlement@rel8ble.github
  .io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: ExpressVPN Automatic Renewals (California) settlemen
@@ -216,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:renkim-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: Renkim Data Breach settlement
@@ -232,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-transit-trail-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Ford Transit Trail settlement
@@ -248,7 +266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:retina-consultants-of-america-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Retina Consultants of America Privacy settlement
@@ -264,9 +282,25 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:vida-y-salud-data-breach-texas-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: Vida Y Salud Data Breach (Texas) settlement
+DESCRIPTION:Listed payout: $50\, or up to $3\,580 with documents and l
+ ost time. Only file if you truly qualify. Filing is free on the offic
+ ial site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mid-michigan-medical-billing-data-breach-settlement@rel8ble.github
  .io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline: Mid Michigan Medical Billing Data Breach settlement
@@ -282,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:davita-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: DaVita Data Breach settlement
@@ -298,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:medstreaming-picis-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Medstreaming (Picis) Data Breach settlement
@@ -315,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rtr-financial-services-robocalls-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: RTR Financial Services Robocalls settlement
@@ -331,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kisco-senior-living-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Kisco Senior Living Data Breach settlement
@@ -348,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:columbia-university-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: Columbia University Data Breach settlement
@@ -365,7 +399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:american-express-robocalls-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: American Express Robocalls settlement
@@ -383,7 +417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:marbrisa-carlsbad-hotel-fees-california-settlement@rel8ble.github.
  io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: MarBrisa Carlsbad Hotel Fees (California) settlement
@@ -399,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upgrade-website-tracking-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Upgrade Website Tracking settlement
@@ -416,7 +450,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7tabz-7-oh-products-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: 7Tabz 7-OH Products settlement
@@ -432,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:warner-music-group-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Deadline: Warner Music Group Data Breach settlement
@@ -448,7 +482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:disa-global-solutions-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: DISA Global Solutions Data Breach settlement
@@ -465,7 +499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:localmed-dental-booking-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: LocalMed Dental Booking Privacy settlement
@@ -480,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cornwell-quality-tools-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Cornwell Quality Tools Data Breach settlement
@@ -497,7 +531,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gateway-community-services-data-breach-settlement@rel8ble.github.i
  o
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Gateway Community Services Data Breach settlement
@@ -513,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doctors-imaging-group-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: Doctors Imaging Group Data Breach settlement
@@ -530,7 +564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mavis-discount-tire-pennsylvania-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: Mavis Discount Tire (Pennsylvania) settlement
@@ -546,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:academy-mortgage-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: Academy Mortgage Data Breach settlement
@@ -563,7 +597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doordash-delivery-workers-nyc-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: DoorDash Delivery Workers (NYC) settlement
@@ -580,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pediatric-ent-pohns-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: Pediatric ENT (POHNS) Data Breach settlement
@@ -596,7 +630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mosquito-squad-voicemails-ct-and-ny-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: Mosquito Squad Voicemails (CT and NY) settlement
@@ -612,7 +646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lakeside-pediatric-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: Lakeside Pediatric Data Breach settlement
@@ -630,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:allstate-structural-damage-arizona-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Allstate Structural Damage (Arizona) settlement
@@ -647,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:realpage-rent-price-fixing-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: RealPage Rent Price-Fixing settlement
@@ -664,7 +698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dothouse-health-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: DotHouse Health Data Breach settlement
@@ -681,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:genesys-hotline-privacy-california-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Genesys Hotline Privacy (California) settlement
@@ -698,7 +732,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jail-release-cards-rapid-and-axiom-bank-settlement@rel8ble.github.
  io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Jail Release Cards (Rapid and Axiom Bank) settlement
@@ -714,7 +748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bigfork-valley-hospital-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Bigfork Valley Hospital Data Breach settlement
@@ -733,7 +767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:yuma-regional-medical-center-data-breach-settlement@rel8ble.github
  .io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Yuma Regional Medical Center Data Breach settlement
@@ -750,7 +784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spokeo-name-search-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Spokeo Name Search settlement
@@ -766,7 +800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:johnson-controls-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Johnson Controls Data Breach settlement
@@ -782,7 +816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vna-of-texas-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: VNA of Texas Data Breach settlement
@@ -798,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:methodist-home-care-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Methodist Home Care Data Breach settlement
@@ -814,7 +848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:student-loan-solutions-new-york-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Student Loan Solutions (New York) settlement
@@ -830,7 +864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:quatrro-business-support-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Deadline: Quatrro Business Support Data Breach settlement
@@ -846,7 +880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winix-air-purifiers-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Deadline: Winix Air Purifiers settlement
@@ -861,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gunton-corporation-unwanted-calls-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Deadline: Gunton Corporation Unwanted Calls settlement
@@ -877,7 +911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:progressive-total-loss-colorado-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Deadline: Progressive Total Loss (Colorado) settlement
@@ -893,7 +927,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:designed-receivable-solutions-data-breach-settlement@rel8ble.githu
  b.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Designed Receivable Solutions Data Breach settlement
@@ -909,7 +943,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaa-tennis-prize-money-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: NCAA Tennis Prize Money settlement
@@ -924,7 +958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bigelow-tea-california-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Bigelow Tea (California) settlement
@@ -939,7 +973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:millcreek-pediatrics-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Millcreek Pediatrics Data Breach settlement
@@ -955,7 +989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-philly-pops-canceled-shows-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: The Philly Pops Canceled Shows settlement
@@ -970,7 +1004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fried-frank-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Fried Frank Data Breach settlement
@@ -986,7 +1020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:non-bank-atm-surcharges-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Non-Bank ATM Surcharges settlement
@@ -1002,7 +1036,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-coffee-bean-and-tea-leaf-data-breach-settlement@rel8ble.github
  .io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: The Coffee Bean & Tea Leaf Data Breach settlement
@@ -1019,7 +1053,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:north-memorial-health-mychart-tracking-settlement@rel8ble.github.i
  o
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: North Memorial Health MyChart Tracking settlement
@@ -1034,7 +1068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:adams-toyota-enviroguard-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Deadline: Adams Toyota EnviroGuard settlement
@@ -1049,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:covenant-health-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Deadline: Covenant Health Data Breach settlement
@@ -1065,7 +1099,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:krave-kratom-and-7-oh-products-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Krave Kratom and 7-OH Products settlement
@@ -1082,7 +1116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:essex-apartments-security-deposits-california-settlement@rel8ble.g
  ithub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Deadline: Essex Apartments Security Deposits (California) sett
@@ -1098,7 +1132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnhi-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: CNHI Data Breach settlement
@@ -1115,7 +1149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:greater-mental-health-of-new-york-data-breach-settlement@rel8ble.g
  ithub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Greater Mental Health of New York Data Breach settle
@@ -1132,7 +1166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:heritage-holdings-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Deadline: Heritage Holdings Data Breach settlement
@@ -1148,7 +1182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:buyalerts-unwanted-texts-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Deadline: BuyAlerts Unwanted Texts settlement
@@ -1164,7 +1198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:father-joe-s-villages-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Deadline: Father Joe's Villages Data Breach settlement
@@ -1180,7 +1214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:food-for-the-poor-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Deadline: Food for the Poor Data Breach settlement
@@ -1196,7 +1230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intelliloan-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Deadline: Intelliloan Data Breach settlement
@@ -1212,7 +1246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vanilla-prepaid-gift-cards-california-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: Vanilla Prepaid Gift Cards (California) settlement
@@ -1227,8 +1261,40 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:healthequity-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: HealthEquity Data Breach settlement
+DESCRIPTION:Listed payout: Up to $25\, or up to $2\,500 with documents
+ . Only file if you truly qualify. Filing is free on the official site
+ . https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:access-sports-medicine-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Deadline: Access Sports Medicine Data Breach settlement
+DESCRIPTION:Listed payout: $50\, or up to $2\,500 with documents. Only
+  file if you truly qualify. Filing is free on the official site. http
+ s://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:warby-parker-eye-exam-booking-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Deadline: Warby Parker Eye Exam Booking Privacy settlement
@@ -1245,7 +1311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berry-bros-general-contractors-data-breach-settlement@rel8ble.gith
  ub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Deadline: Berry Bros. General Contractors Data Breach settleme
@@ -1262,7 +1328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wear-howell-law-firm-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Deadline: Wear Howell Law Firm Data Breach settlement
@@ -1278,7 +1344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insight-partners-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Insight Partners Data Breach settlement
@@ -1294,7 +1360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ontrac-lasership-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: OnTrac (LaserShip) Data Breach settlement
@@ -1310,7 +1376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daedong-usa-kioti-tractor-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Daedong-USA (Kioti Tractor) Data Breach settlement
@@ -1326,7 +1392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:la-county-men-s-central-jail-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Deadline: LA County Men's Central Jail settlement
@@ -1342,7 +1408,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:community-counseling-of-bristol-county-data-breach-settlement@rel8
  ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Deadline: Community Counseling of Bristol County Data Breach s
@@ -1359,7 +1425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capital-one-cash-advance-fees-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Deadline: Capital One Cash Advance Fees settlement
@@ -1377,7 +1443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:generic-prescription-drug-prices-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Deadline: Generic Prescription Drug Prices settlement
@@ -1394,7 +1460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kronick-law-firm-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Deadline: Kronick Law Firm Data Breach settlement
@@ -1411,7 +1477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:business-council-of-new-york-state-data-breach-settlement@rel8ble.
  github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Deadline: Business Council of New York State Data Breach settl
@@ -1428,7 +1494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amazon-returns-and-refunds-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Deadline: Amazon Returns and Refunds settlement
@@ -1444,8 +1510,24 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:converse-university-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Deadline: Converse University Data Breach settlement
+DESCRIPTION:Listed payout: $50\, or up to $2\,575 with documents and l
+ ost time. Only file if you truly qualify. Filing is free on the offic
+ ial site. https://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tofurky-protein-claims-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: Tofurky Protein Claims settlement
@@ -1461,7 +1543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:colibri-group-data-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: Colibri Group Data Privacy settlement
@@ -1477,7 +1559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tenet-healthcare-data-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Tenet Healthcare Data Privacy settlement
@@ -1493,7 +1575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arthur-center-community-health-data-breach-settlement@rel8ble.gith
  ub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Deadline: Arthur Center Community Health Data Breach settlemen
@@ -1511,7 +1593,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crestwyn-behavioral-health-data-breach-settlement@rel8ble.github.i
  o
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Deadline: Crestwyn Behavioral Health Data Breach settlement
@@ -1527,7 +1609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cbiz-moveit-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Deadline: CBIZ MOVEit Data Breach settlement
@@ -1544,7 +1626,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liberty-mutual-and-safeco-depreciation-texas-settlement@rel8ble.gi
  thub.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Deadline: Liberty Mutual and Safeco Depreciation (Texas) settl
@@ -1562,7 +1644,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:meridian-security-insurance-texas-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Deadline: Meridian Security Insurance (Texas) settlement
@@ -1576,9 +1658,58 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:barton-gilman-law-firm-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Barton Gilman Law Firm Data Breach settlement
+DESCRIPTION:Listed payout: $37.50\, or up to $4\,000 with documents. O
+ nly file if you truly qualify. Filing is free on the official site. h
+ ttps://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:energy-capital-credit-union-data-breach-settlement@rel8ble.github.
+ io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Deadline: Energy Capital Credit Union Data Breach settlement
+DESCRIPTION:Listed payout: $50\, or up to $4\,000 with documents. Only
+  file if you truly qualify. Filing is free on the official site. http
+ s://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mbe-cpas-data-breach-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Deadline: MBE CPAs Data Breach settlement
+DESCRIPTION:Listed payout: $57.50\, or up to $5\,000 with documents. O
+ nly file if you truly qualify. Filing is free on the official site. h
+ ttps://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dovenmuehle-mortgage-pay-by-phone-fees-california-settlement@rel8b
  le.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline: Dovenmuehle Mortgage Pay-by-Phone Fees (California) 
@@ -1595,7 +1726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:merrill-lynch-retirement-accounts-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline: Merrill Lynch Retirement Accounts settlement
@@ -1609,8 +1740,24 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:harbor-data-breach-ohio-settlement@rel8ble.github.io
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Deadline: Harbor Data Breach (Ohio) settlement
+DESCRIPTION:Listed payout: $65\, or up to $4\,500 with documents. Only
+  file if you truly qualify. Filing is free on the official site. http
+ s://rel8ble.github.io/owed/
+URL:https://rel8ble.github.io/owed/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Settlement deadline in 3 days
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bigelow-tea-new-york-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Deadline: Bigelow Tea (New York) settlement
@@ -1625,7 +1772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prageru-video-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Deadline: PragerU Video Privacy settlement
@@ -1641,7 +1788,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hyundai-and-kia-vehicle-theft-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Hyundai and Kia Vehicle Theft settlement
@@ -1658,7 +1805,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:glenn-beck-cruise-thru-history-refunds-settlement@rel8ble.github.i
  o
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Deadline: Glenn Beck Cruise Thru History Refunds settlement
@@ -1674,7 +1821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iheartmedia-data-breach-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Deadline: iHeartMedia Data Breach settlement
@@ -1690,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hyundai-and-kia-airbag-control-units-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Deadline: Hyundai and Kia Airbag Control Units settlement
@@ -1706,7 +1853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chesapeake-health-care-pixel-privacy-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Deadline: Chesapeake Health Care Pixel Privacy settlement
@@ -1722,7 +1869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tec-power-grout-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Deadline: TEC Power Grout settlement
@@ -1738,7 +1885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:natera-prenatal-and-carrier-testing-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Deadline: Natera Prenatal and Carrier Testing settlement
@@ -1753,7 +1900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chi-chi-s-margarita-malt-beverages-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Deadline: Chi-Chi's Margarita Malt Beverages settlement
@@ -1769,7 +1916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amazon-prime-delivery-washington-dc-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Deadline: Amazon Prime Delivery (Washington\, DC) settlement
@@ -1785,7 +1932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ciox-medical-records-fees-maryland-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Deadline: CIOX Medical Records Fees (Maryland) settlement
@@ -1801,7 +1948,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:family-dollar-listed-prices-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Deadline: Family Dollar Listed Prices settlement
@@ -1818,7 +1965,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:extra-space-storage-restitution-fund-nyc-settlement@rel8ble.github
  .io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Deadline: Extra Space Storage Restitution Fund (NYC) settlemen
@@ -1835,7 +1982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-homeowners-association-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 SUMMARY:Deadline: Providence Homeowners Association settlement
@@ -1851,7 +1998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:breckenridge-duloxetine-refund-program-settlement@rel8ble.github.i
  o
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Deadline: Breckenridge Duloxetine Refund Program settlement
@@ -1866,7 +2013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:toyota-and-lexus-hybrid-connectors-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20280328
 DTEND;VALUE=DATE:20280329
 SUMMARY:Deadline: Toyota and Lexus Hybrid Connectors settlement
@@ -1881,7 +2028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:toyota-airbag-control-units-settlement@rel8ble.github.io
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20281211
 DTEND;VALUE=DATE:20281212
 SUMMARY:Deadline: Toyota Airbag Control Units settlement
