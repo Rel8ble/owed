@@ -7,6 +7,7 @@ const F = [
   { n: 'YouTube Face Blur', k: 'youtube you tube face blur biometric bipa illinois colombo marschke verita google', a: ['991.86', '1000'] },
   { n: 'Hetero, Aurobindo', k: 'hetero aurobindo vivimed valsartan losartan irbesartan sartan consumer medication drug camber', a: ['321.30', '514.08'], l: '"Hetero Aurobindo Vivimed Consumer Settlement"' },
   { n: 'Werner', k: 'werner enterprises abarca trucker truck driver wage atticus', a: [] },
+  { n: 'DoorDash delivery', k: 'doordash door dash dasher dashers nyc new york simpluris dcwp delivery worker', a: [] },
   { n: 'Cencora', k: 'cencora lash group amerisourcebergen patient data breach', a: ['25.58', '51.17'] },
   { n: 'SunTrust', k: 'suntrust sun trust truist overdraft bickerstaff georgia bank', a: ['63.91'] },
   { n: 'Poppi', k: 'poppi soda prebiotic drink vngr beverage litigation', a: ['1.98', '5.30'], l: '"VNGR Beverage Litigation"' },

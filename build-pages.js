@@ -110,7 +110,7 @@ li{margin:6px 0}footer{font-size:.86rem;color:#4f4c45;padding-top:26px;padding-b
 </dl>
 ${NOTES[name] ? `<p>${esc(NOTES[name])}</p>\n` : ''}<p><a class="btn" href="${esc(url)}" rel="noopener">Go to the official ${auto ? 'settlement' : 'claim'} site</a></p>
 <p><a href="../deadlines.ics">Add settlement deadlines to your calendar</a> (free)</p>
-${auto ? '<h2>How to get paid</h2>\n<ol>\n<li>Open the official site above and check the amount you were emailed.</li>\n<li>Pick your payment method there.</li>\n<li>Or do nothing, and a check is mailed to your last known address.</li>\n</ol>' : `<h2>How to file</h2>
+${auto ? '<h2>How to get paid</h2>\n<ol>\n<li>Open the official site above and check the amount you were emailed.</li>\n<li>Pick your payment method there.</li>\n<li>Or do nothing, and a check is mailed to your last known address.</li>\n</ol>\n<p>Waiting for the money? See <a href="../doordash-nyc-settlement-payout-date/">DoorDash payout dates and what to do if yours is missing</a>, also <a href="../acuerdo-doordash-nyc-fecha-de-pago/" lang="es">en español</a>.</p>' : `<h2>How to file</h2>
 <ol>
 <li>Open the official site above and read who is covered.</li>
 <li>Fill in the claim form there. Filing is free.</li>

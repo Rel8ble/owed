@@ -114,10 +114,11 @@ ${table(open.slice(0, 8))}`
   }, {
     slug: 'class-action-settlement-payout-dates',
     title: 'Class action settlement payout dates: who has paid and who is still waiting',
-    desc: 'When do NCAA volunteer coach, PPL CDPAP, Travel Guard, Allianz, YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
+    desc: 'When do DoorDash NYC, NCAA volunteer coach, PPL CDPAP, Travel Guard, Allianz, YouTube Face Blur, Aidvantage, Cencora, SunTrust, Google cellular data, T-Mobile, ATM fee, Blue Cross, AT&T, Rite Aid, Kaiser and other settlements pay? Updated December 27, 2026.',
     body: `<p>Last updated December 27, 2026, for settlements whose claim deadline has passed. Payout timing changes, so always check the official site before you rely on a date. "Reported" means we could not read the official site and the date comes from other sources, named in each line.</p>
 <div class="t"><table><thead><tr><th>Settlement</th><th>Claim deadline</th><th>Payment status</th></tr></thead><tbody>
 <tr><td>T-Mobile 2021 data breach ($350M)</td><td>Closed</td><td><b>Second payment sent</b> Nov 30, 2026 (reported). The deadline to ask for a reissue is reported as <b>Dec 30, 2026</b>. See <a href="../t-mobile-settlement-second-payment/">T-Mobile details</a>.</td></tr>
+<tr><td>DoorDash delivery workers, New York City ($131.5M)</td><td>No claim needed. Choose payment by Jan 27, 2027</td><td><b>Paying now.</b> Electronic payments began Dec 18, 2026, per the city. Checks follow in February 2027. See <a href="../doordash-nyc-settlement-payout-date/">DoorDash details</a>.</td></tr>
 <tr><td>Cash App security ($15M)</td><td>Nov 18, 2024</td><td><b>Paying now.</b> The <a href="https://cashappsecuritysettlement.com/" rel="noopener">official site</a> says payments began Oct 7, 2026 and are ongoing.</td></tr>
 <tr><td>YouTube Face Blur, Illinois ($6M)</td><td>Nov 30, 2025</td><td><b>Second payment sent</b> (reported). About $1,000 from Nov 25, 2026, after $991.86 in May. See <a href="../youtube-face-blur-settlement-second-payment/">YouTube Face Blur details</a>.</td></tr>
 <tr><td>Hetero, Aurobindo and Vivimed blood pressure pills ($15.26M)</td><td>Jun 2, 2026</td><td><b>Paying</b> since Dec 2, 2026 (reported). Two people showed $321.30 and $514.08 by Venmo. See <a href="../hetero-aurobindo-vivimed-settlement-payment/">what this payment is</a>.</td></tr>
@@ -382,6 +383,71 @@ ${table(open.slice(0, 8))}`
 <p>No. There is no claim form and no fee. Anyone who offers to get your payment faster for money is running a scam.</p>
 <p>PPL denies the allegations, and the settlement is not a finding that it did anything wrong.</p>
 <p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other settlements</a>.</p>`
+  }, {
+    slug: 'doordash-nyc-settlement-payout-date',
+    alt: 'acuerdo-doordash-nyc-fecha-de-pago',
+    title: 'DoorDash NYC settlement payout date: payments began December 18, checks come in February 2027',
+    desc: 'NYC DoorDash delivery worker payments started December 18, 2026 for people who chose electronic payment. Choose by January 27, 2027 or a check is mailed in February. What to do if yours is missing.',
+    body: `<p><b>Short answer:</b> payments <b>began December 18, 2026</b> for workers who had already sent in electronic payment details, says the <a href="https://www.nyc.gov/site/dca/workers/workersrights/doordash-delivery-workers.page" rel="noopener">city's page</a>. They go out in batches. If you do not choose an electronic payment by <b>January 27, 2027</b>, a check is mailed to you in <b>February 2027</b>, says the <a href="https://www.nycdoordashsettlement.com/faq/?lang=en" rel="noopener">official settlement site</a>. We read both on December 27, 2026.</p>
+<p><a href="../acuerdo-doordash-nyc-fecha-de-pago/" hreflang="es" lang="es">Lea esta página en español</a>.</p>
+<h2>Dates to know</h2>
+<div class="t"><table><thead><tr><th>Date</th><th>What happens</th></tr></thead><tbody>
+<tr><td>October 29, 2026</td><td>Workers who were underpaid were emailed a notice with their amount</td></tr>
+<tr><td>December 18, 2026</td><td>First electronic payments began</td></tr>
+<tr><td><b>January 27, 2027</b></td><td><b>Last day to choose an electronic payment</b></td></tr>
+<tr><td>January 29, 2027</td><td>Last day to send a tax form, only if you were told you need one</td></tr>
+<tr><td>February 2027</td><td>Checks are mailed to everyone who did not choose. Cash yours within 90 days of the mailing date</td></tr>
+<tr><td>Early 2027</td><td>A second, smaller set of payments for work from June 29 to November 29, 2026</td></tr></tbody></table></div>
+<h2>How much will I get?</h2>
+<p>Your notice shows your own amount. There is no flat payment. This is how the city works it out:</p>
+<ul><li><b>Never paid:</b> $1,000 you were owed and never got becomes $3,000.</li><li><b>Paid late:</b> $1,000 that came later than the law allows becomes $2,000.</li><li><b>Paid below the minimum rate:</b> a share based on your trip time in that pay period.</li></ul>
+<p>Many payments are small. DoorDash put the middle amount at about $48, according to <a href="https://finance.yahoo.com/small-business/articles/doordash-131-5-million-settlement-193300416.html" rel="noopener">TheStreet</a>.</p>
+<h2>I chose electronic payment and nothing came</h2>
+<ol><li>Payments go out in batches until the choice period ends, so a later payment is normal.</li><li>Look in the app or account you chose, and in your spam folder.</li><li>Contact the administrator, Simpluris: <b>(866) 675-2836</b>, live agents 9:00 a.m. to 6:00 p.m. ET. The city says to press 9 for a person. Email: info@NYCDoorDashSettlement.com.</li></ol>
+<h2>I never got a notice</h2>
+<p>Not everyone who delivered is owed money, only workers the city found were underpaid on trips in New York City. If you think you should be on the list, contact Simpluris. You do not file a claim or send proof. If you lost your LoginID and PIN, email them your full name and mailing address.</p>
+<h2>Taxes and child support</h2>
+<ul><li>Payments are not treated as wages, so no wage tax is taken out.</li><li>If your payment is over $2,000 and DoorDash has no Social Security number or ITIN for you, you may be asked for a Form W-9. Without it, 24% may be held back.</li><li>If you are not a "U.S. person" under tax rules, the form is a W-8 instead.</li><li>A payment can be sent toward a New York child support debt.</li></ul>
+<h2>What you give up by taking the money</h2>
+<p>Taking the payment means you cannot sue DoorDash over these same pay violations from April 22, 2022 to June 28, 2026. If you do not want that, do not choose a payment and do not cash the check.</p>
+<h2>Is the email real?</h2>
+<p>The city and the settlement both use <b>nycdoordashsettlement.com</b>. Type it yourself. It never costs money to get paid. See <a href="../is-my-settlement-email-real/">7 checks for a settlement email</a>.</p>
+<h2>Is this the $16.75 million DoorDash settlement?</h2>
+<p>No. That was a separate case from the New York Attorney General about tips, and its claims are closed.</p>
+<p>Waiting on another one? See <a href="../class-action-settlement-payout-dates/">payout dates for other settlements</a>.</p>
+<p>Owed is not affiliated with DoorDash, the city or Simpluris.</p>`
+  }, {
+    slug: 'acuerdo-doordash-nyc-fecha-de-pago',
+    lang: 'es', alt: 'doordash-nyc-settlement-payout-date',
+    title: 'Acuerdo de DoorDash en Nueva York: cuándo pagan y qué hacer si no le llegó',
+    desc: 'Los pagos a repartidores de DoorDash en Nueva York comenzaron el 18 de diciembre de 2026. Elija pago electrónico antes del 27 de enero de 2027 o recibirá un cheque en febrero.',
+    body: `<p><b>Respuesta corta:</b> los pagos <b>comenzaron el 18 de diciembre de 2026</b> para quienes ya habían enviado sus datos de pago electrónico, según la <a href="https://www.nyc.gov/site/dca/workers/workersrights/doordash-delivery-workers.page" rel="noopener">página de la ciudad</a>. Se envían por grupos. Si no elige un pago electrónico a más tardar el <b>27 de enero de 2027</b>, le enviarán un cheque por correo en <b>febrero de 2027</b>, según el <a href="https://www.nycdoordashsettlement.com/" rel="noopener">sitio oficial del acuerdo</a>. Leímos las dos páginas, en inglés, el 27 de diciembre de 2026.</p>
+<p><a href="../doordash-nyc-settlement-payout-date/" hreflang="en" lang="en">Read this page in English</a>.</p>
+<h2>Fechas importantes</h2>
+<div class="t"><table><thead><tr><th>Fecha</th><th>Qué pasa</th></tr></thead><tbody>
+<tr><td>29 de octubre de 2026</td><td>Los trabajadores a quienes se les pagó de menos recibieron un correo electrónico con su monto</td></tr>
+<tr><td>18 de diciembre de 2026</td><td>Comenzaron los primeros pagos electrónicos</td></tr>
+<tr><td><b>27 de enero de 2027</b></td><td><b>Último día para elegir un pago electrónico</b></td></tr>
+<tr><td>29 de enero de 2027</td><td>Último día para enviar un formulario de impuestos, solo si le avisaron que lo necesita</td></tr>
+<tr><td>Febrero de 2027</td><td>Se envían cheques a quienes no eligieron. Debe cobrarlo dentro de 90 días de la fecha de envío</td></tr>
+<tr><td>Principios de 2027</td><td>Un segundo grupo, más pequeño, por trabajo del 29 de junio al 29 de noviembre de 2026</td></tr></tbody></table></div>
+<h2>¿Cuánto me toca?</h2>
+<p>Su aviso muestra su monto. No es igual para todos. La ciudad lo calcula así:</p>
+<ul><li><b>Nunca le pagaron:</b> si le debían $1,000 y nunca los recibió, le tocan $3,000.</li><li><b>Le pagaron tarde:</b> si $1,000 llegaron después de lo que permite la ley, le tocan $2,000.</li><li><b>Le pagaron menos del mínimo:</b> una parte según su tiempo de viaje en ese período de pago.</li></ul>
+<p>Muchos pagos son pequeños. DoorDash calculó que el monto del medio es de unos $48, según <a href="https://finance.yahoo.com/small-business/articles/doordash-131-5-million-settlement-193300416.html" rel="noopener">TheStreet</a>.</p>
+<h2>Elegí pago electrónico y no me llegó</h2>
+<ol><li>Los pagos salen por grupos hasta que termine el período para elegir. Es normal que el suyo llegue después.</li><li>Revise la aplicación o cuenta que eligió y su carpeta de correo no deseado.</li><li>Comuníquese con el administrador, Simpluris: <b>(866) 675-2836</b>, de 9:00 a.m. a 6:00 p.m., hora del Este. La ciudad dice que marque 9 para hablar con una persona. Correo: info@NYCDoorDashSettlement.com.</li></ol>
+<h2>No recibí ningún aviso</h2>
+<p>No todos los que hicieron entregas reciben dinero, solo aquellos a quienes la ciudad determinó que se les pagó de menos por viajes en la ciudad de Nueva York. Si cree que debe estar en la lista, comuníquese con Simpluris. No tiene que presentar un reclamo ni enviar pruebas. Si perdió su LoginID y PIN, envíeles un correo con su nombre completo y su dirección postal.</p>
+<h2>Impuestos y manutención de hijos</h2>
+<ul><li>El pago no se considera salario, así que no le descuentan impuestos de salario.</li><li>Si su pago es de más de $2,000 y DoorDash no tiene su número de Seguro Social o ITIN, pueden pedirle un formulario W-9. Puede usar cualquiera de los dos números. Sin el formulario, pueden retener el 24%.</li><li>Si no es "U.S. person" según las reglas de impuestos, el formulario es un W-8.</li><li>El pago puede usarse para cubrir una deuda de manutención de hijos en Nueva York.</li></ul>
+<h2>A qué renuncia si acepta el dinero</h2>
+<p>Si acepta el pago, no puede demandar a DoorDash por estas mismas violaciones de pago entre el 22 de abril de 2022 y el 28 de junio de 2026. Si no quiere eso, no elija un pago y no cobre el cheque.</p>
+<h2>¿El correo es real?</h2>
+<p>La ciudad y el acuerdo usan <b>nycdoordashsettlement.com</b>. Escriba la dirección usted mismo. Nunca tiene que pagar para recibir su dinero.</p>
+<h2>¿Es el acuerdo de $16.75 millones?</h2>
+<p>No. Ese fue otro caso, de la Fiscalía General de Nueva York, sobre propinas, y ya no acepta reclamos.</p>
+<p>Owed no está afiliado con DoorDash, la ciudad ni Simpluris. Esta es nuestra propia traducción, no un documento oficial.</p>`
   }, {
     slug: 'travel-guard-settlement-payout-date',
     title: 'Travel Guard settlement payout date: payments due by January 7, 2027',
@@ -784,13 +850,15 @@ ${rows.length ? table(rows) : ''}
   for (const g of list) g.body = g.body.replace('<p>Waiting on another one? See', '<p>Got a payment you do not recognize? <a href="../what-is-this-settlement-payment/">Look it up</a>.</p>\n<p>Waiting on another one? See');
   get('class-action-settlement-payout-dates').body = '<p><b>Got money and not sure what it is for?</b> <a href="../what-is-this-settlement-payment/">Look up the name or amount</a>.</p>\n' + get('class-action-settlement-payout-dates').body;
   return list.map(g => ({ slug: g.slug, title: g.title, html: `<!DOCTYPE html>
-<html lang="en">
+<html lang="${g.lang || 'en'}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(g.title)}</title>
 <meta name="description" content="${esc(g.desc)}">
-<link rel="canonical" href="${BASE}${g.slug}/">
+<link rel="canonical" href="${BASE}${g.slug}/">${g.alt ? `
+<link rel="alternate" hreflang="${g.lang || 'en'}" href="${BASE}${g.slug}/">
+<link rel="alternate" hreflang="${g.lang ? 'en' : 'es'}" href="${BASE}${g.alt}/">` : ''}
 <meta property="og:image" content="${BASE}og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="${esc(g.title)}">
@@ -815,7 +883,16 @@ footer{font-size:.86rem;color:#4f4c45;padding-top:26px;padding-bottom:44px}
 <main>
 <h1>${esc(g.title)}</h1>
 ${g.body}
-<div class="box">
+${g.lang ? `<div class="box">
+<h2 style="margin-top:0">Otros acuerdos abiertos</h2>
+<p>Owed tiene una lista, en inglés, de ${open.length} acuerdos abiertos. Los ${FREE} que cierran primero se pueden leer gratis. La lista completa cuesta $5, un solo pago. No necesita Owed para cobrar su pago de DoorDash.</p>
+<a class="btn" href="../">Ver la lista</a>
+</div>
+</main>
+<footer>Owed es un directorio independiente. No es un bufete de abogados, ni el tribunal, ni el administrador del acuerdo, y nunca maneja reclamos ni dinero.</footer>
+</body>
+</html>
+` : `<div class="box">
 <h2 style="margin-top:0">See what else is open</h2>
 <p>Owed lists ${open.length} open settlements. The ${FREE} closing soonest are free to read. The full list is $5, one time.</p>
 <a class="btn" href="../">See the list</a>
@@ -824,5 +901,5 @@ ${g.body}
 <footer>Owed is an independent directory. It is not a law firm, the court or the settlement administrator, and it never handles claims or money. Last checked ${nice(UPDATED)}.</footer>
 </body>
 </html>
-` }));
+`}` }));
 };
